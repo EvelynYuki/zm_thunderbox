@@ -110211,8 +110211,8 @@ layer "keepclear"
 // entity 71
 {
 "classname" "script_struct"
-"origin" "744 600 20"
-"angles" "0 180 0"
+"origin" "768 600 20"
+"angles" "0 270 0"
 "targetname" "zm_perk_machine"
 "script_noteworthy" "specialty_quickrevive"
 "model" "zombie_vending_revive"
@@ -110221,8 +110221,8 @@ layer "keepclear"
 // entity 72
 {
 "classname" "script_struct"
-"origin" "1150 -460 -44"
-"angles" "0 180 0"
+"origin" "1206 -460 -44"
+"angles" "0 270 0"
 "targetname" "zm_perk_machine"
 "script_noteworthy" "specialty_armorvest"
 "model" "zombie_vending_jugg"
@@ -110231,8 +110231,8 @@ layer "keepclear"
 // entity 73
 {
 "classname" "script_struct"
-"origin" "1150 -150 -44"
-"angles" "0 180 0"
+"origin" "1206 -150 -44"
+"angles" "0.543064 271.214 -0.619226"
 "targetname" "zm_perk_machine"
 "script_noteworthy" "specialty_fastreload"
 "model" "zombie_vending_sleight"
@@ -110241,8 +110241,8 @@ layer "keepclear"
 // entity 74
 {
 "classname" "script_struct"
-"origin" "-1310 620 12"
-"angles" "0 0 0"
+"origin" "-1342 620 12"
+"angles" "0 90 0"
 "targetname" "zm_perk_machine"
 "script_noteworthy" "specialty_rof"
 "model" "zombie_vending_doubletap2"
