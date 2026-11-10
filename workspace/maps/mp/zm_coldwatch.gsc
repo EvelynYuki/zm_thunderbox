@@ -147,7 +147,8 @@ coldwatch_post_zm_init()
 
 	level.legacy_cymbal_monkey = 1;
 	maps\mp\zombies\_zm_weap_cymbal_monkey::init();
-
+	
+	flag_wait( "initial_blackscreen_passed" );
 	coldwatch_magicbox_init();
 	level thread turn_on_perks();
 

@@ -109481,11 +109481,15 @@ layer "keepclear"
 // entity 7
 {
 layer "keepclear"
-"classname" "script_struct"
+"classname" "trigger_use"
 "keepclear" "door"
 "origin" "104 416 16"
 "mins" "-104 -52 0"
 "maxs" "104 52 72"
+"script_flag" "yard_to_lodge"
+"target" "door_yard_lodge"
+"zombie_cost" "750"
+"targetname" "zombie_door"
 }
 // entity 8
 {
