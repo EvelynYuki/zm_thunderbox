@@ -15,6 +15,7 @@ First custom zombies map created for T6 using the Plutonium Editor (PlutoniumEd)
         1. `zm_nuked_patch.ff`
         1. `mp_downhill.ff`
 1. Open the `workspace` folder for the map, set the game to `T6` and then import ALL of the assets from `ZM_BASE_ASSETS` and `ZM_NUKED_DOWNHILL` in that exact order.
+1. Create a `zone/all` folder in `workspace` and then copy all of your game's `.ipak` files into it. 
 
 Optional:
 - Go to Settings, and disable automatic copying of fastfiles to the Plutonium installation directory. You should only do this if you have a different Plutonium installation folder, such as `Plutonium-staging` for test builds.
