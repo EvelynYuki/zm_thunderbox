@@ -109780,22 +109780,13 @@ layer "keepclear"
 // entity 33
 {
 "classname" "script_struct"
-"origin" "-1300 420 12"
-"angles" "0 0 0"
-"targetname" "shed_zone_spawners"
-"script_noteworthy" "riser_location"
-"script_string" "find_flesh"
-}
-// entity 34
-{
-"classname" "script_struct"
 "origin" "-1010 640 12"
 "angles" "0 77 0"
 "targetname" "shed_zone_spawners"
 "script_noteworthy" "riser_location"
 "script_string" "find_flesh"
 }
-// entity 35
+// entity 34
 {
 "classname" "actor_zm_nuked_basic_01"
 "origin" "-400 -60 64"
@@ -109807,7 +109798,7 @@ layer "keepclear"
 "script_forcespawn" "1"
 "count" "9999"
 }
-// entity 36
+// entity 35
 {
 "classname" "actor_zm_nuked_basic_02"
 "origin" "-352 -60 64"
@@ -109819,7 +109810,7 @@ layer "keepclear"
 "script_forcespawn" "1"
 "count" "9999"
 }
-// entity 37
+// entity 36
 {
 "classname" "script_struct"
 "origin" "-520 -160 3"
@@ -109829,7 +109820,7 @@ layer "keepclear"
 "script_string" "zstandard_zm_coldwatch zclassic_zm_coldwatch"
 "radius" "32"
 }
-// entity 38
+// entity 37
 {
 "classname" "script_struct"
 "origin" "-376 -160 3"
@@ -109839,7 +109830,7 @@ layer "keepclear"
 "script_string" "zstandard_zm_coldwatch zclassic_zm_coldwatch"
 "radius" "32"
 }
-// entity 39
+// entity 38
 {
 "classname" "script_struct"
 "origin" "-520 -16 3"
@@ -109849,7 +109840,7 @@ layer "keepclear"
 "script_string" "zstandard_zm_coldwatch zclassic_zm_coldwatch"
 "radius" "32"
 }
-// entity 40
+// entity 39
 {
 "classname" "script_struct"
 "origin" "-376 -16 3"
@@ -109859,7 +109850,7 @@ layer "keepclear"
 "script_string" "zstandard_zm_coldwatch zclassic_zm_coldwatch"
 "radius" "32"
 }
-// entity 41
+// entity 40
 {
 "classname" "script_struct"
 "origin" "-450 -85 3"
@@ -109871,7 +109862,7 @@ layer "keepclear"
 "radius" "300"
 "script_int" "300"
 }
-// entity 42
+// entity 41
 {
 "classname" "script_struct"
 "origin" "-600 -250 3"
@@ -109880,7 +109871,7 @@ layer "keepclear"
 "script_int" "1"
 "radius" "32"
 }
-// entity 43
+// entity 42
 {
 "classname" "script_struct"
 "origin" "-300 -250 3"
@@ -109889,7 +109880,7 @@ layer "keepclear"
 "script_int" "2"
 "radius" "32"
 }
-// entity 44
+// entity 43
 {
 "classname" "script_struct"
 "origin" "-600 80 3"
@@ -109898,7 +109889,7 @@ layer "keepclear"
 "script_int" "3"
 "radius" "32"
 }
-// entity 45
+// entity 44
 {
 "classname" "script_struct"
 "origin" "-300 80 3"
@@ -109907,7 +109898,7 @@ layer "keepclear"
 "script_int" "4"
 "radius" "32"
 }
-// entity 46
+// entity 45
 {
 "classname" "script_struct"
 "origin" "462 488 21"
@@ -109919,7 +109910,7 @@ layer "keepclear"
 "radius" "300"
 "script_int" "300"
 }
-// entity 47
+// entity 46
 {
 "classname" "script_struct"
 "origin" "250 500 21"
@@ -109928,7 +109919,7 @@ layer "keepclear"
 "script_int" "1"
 "radius" "32"
 }
-// entity 48
+// entity 47
 {
 "classname" "script_struct"
 "origin" "400 500 21"
@@ -109937,7 +109928,7 @@ layer "keepclear"
 "script_int" "2"
 "radius" "32"
 }
-// entity 49
+// entity 48
 {
 "classname" "script_struct"
 "origin" "550 500 21"
@@ -109946,7 +109937,7 @@ layer "keepclear"
 "script_int" "3"
 "radius" "32"
 }
-// entity 50
+// entity 49
 {
 "classname" "script_struct"
 "origin" "650 450 21"
@@ -109955,7 +109946,7 @@ layer "keepclear"
 "script_int" "4"
 "radius" "32"
 }
-// entity 51
+// entity 50
 {
 "classname" "script_struct"
 "origin" "700 -200 -43"
@@ -109967,7 +109958,7 @@ layer "keepclear"
 "radius" "300"
 "script_int" "300"
 }
-// entity 52
+// entity 51
 {
 "classname" "script_struct"
 "origin" "600 -300 -43"
@@ -109976,7 +109967,7 @@ layer "keepclear"
 "script_int" "1"
 "radius" "32"
 }
-// entity 53
+// entity 52
 {
 "classname" "script_struct"
 "origin" "800 -300 -43"
@@ -109985,7 +109976,7 @@ layer "keepclear"
 "script_int" "2"
 "radius" "32"
 }
-// entity 54
+// entity 53
 {
 "classname" "script_struct"
 "origin" "600 -100 -43"
@@ -109994,7 +109985,7 @@ layer "keepclear"
 "script_int" "3"
 "radius" "32"
 }
-// entity 55
+// entity 54
 {
 "classname" "script_struct"
 "origin" "800 -100 -43"
@@ -110003,7 +109994,7 @@ layer "keepclear"
 "script_int" "4"
 "radius" "32"
 }
-// entity 56
+// entity 55
 {
 "classname" "script_struct"
 "origin" "-1150 500 13"
@@ -110015,7 +110006,7 @@ layer "keepclear"
 "radius" "300"
 "script_int" "300"
 }
-// entity 57
+// entity 56
 {
 "classname" "script_struct"
 "origin" "-1250 520 13"
@@ -110024,7 +110015,7 @@ layer "keepclear"
 "script_int" "1"
 "radius" "32"
 }
-// entity 58
+// entity 57
 {
 "classname" "script_struct"
 "origin" "-1150 520 13"
@@ -110033,7 +110024,7 @@ layer "keepclear"
 "script_int" "2"
 "radius" "32"
 }
-// entity 59
+// entity 58
 {
 "classname" "script_struct"
 "origin" "-1050 520 13"
@@ -110042,7 +110033,7 @@ layer "keepclear"
 "script_int" "3"
 "radius" "32"
 }
-// entity 60
+// entity 59
 {
 "classname" "script_struct"
 "origin" "-1150 440 13"
@@ -110051,7 +110042,7 @@ layer "keepclear"
 "script_int" "4"
 "radius" "32"
 }
-// entity 61
+// entity 60
 {
 "classname" "script_struct"
 "origin" "-1100 -760 320"
@@ -110061,14 +110052,14 @@ layer "keepclear"
 "speed" "30"
 "script_string" "zm_coldwatch"
 }
-// entity 62
+// entity 61
 {
 "classname" "script_struct"
 "origin" "-300 -760 320"
 "angles" "10 60 0"
 "targetname" "cw_intermission_end"
 }
-// entity 63
+// entity 62
 {
 "classname" "script_brushmodel"
 "targetname" "door_yard_lodge"
@@ -110086,7 +110077,7 @@ layer "keepclear"
  ( 98 464 128 ) ( 98 368 128 ) ( 98 368 16 ) rus_art_plywood_light_02 128 128 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 64
+// entity 63
 {
 "classname" "trigger_use"
 "targetname" "zombie_door"
@@ -110103,7 +110094,7 @@ layer "keepclear"
  ( 40 472 112 ) ( 40 360 112 ) ( 40 360 16 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 65
+// entity 64
 {
 "classname" "script_brushmodel"
 "targetname" "door_lodge_lift"
@@ -110121,7 +110112,7 @@ layer "keepclear"
  ( 608 270 128 ) ( 608 258 128 ) ( 608 258 16 ) rus_art_plywood_light_02 128 128 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 66
+// entity 65
 {
 "classname" "trigger_use"
 "targetname" "zombie_door"
@@ -110138,7 +110129,7 @@ layer "keepclear"
  ( 600 328 112 ) ( 600 192 112 ) ( 600 192 -20 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 67
+// entity 66
 {
 "classname" "script_brushmodel"
 "targetname" "door_yard_lift"
@@ -110156,7 +110147,7 @@ layer "keepclear"
  ( 210 -192 72 ) ( 210 -320 72 ) ( 210 -320 -64 ) rus_art_plywood_light_02 128 128 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 68
+// entity 67
 {
 "classname" "trigger_use"
 "targetname" "zombie_door"
@@ -110173,7 +110164,7 @@ layer "keepclear"
  ( 152 -184 96 ) ( 152 -328 96 ) ( 152 -328 -64 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 69
+// entity 68
 {
 "classname" "script_brushmodel"
 "targetname" "door_yard_shed"
@@ -110191,7 +110182,7 @@ layer "keepclear"
  ( -1200 366 120 ) ( -1200 354 120 ) ( -1200 354 8 ) rus_art_plywood_light_02 128 128 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 70
+// entity 69
 {
 "classname" "trigger_use"
 "targetname" "zombie_door"
@@ -110208,7 +110199,7 @@ layer "keepclear"
  ( -1208 424 100 ) ( -1208 296 100 ) ( -1208 296 0 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 71
+// entity 70
 {
 "classname" "script_struct"
 "origin" "768 600 20"
@@ -110218,7 +110209,7 @@ layer "keepclear"
 "model" "zombie_vending_revive"
 "script_string" "zstandard_perks_zm_coldwatch zclassic_perks_zm_coldwatch"
 }
-// entity 72
+// entity 71
 {
 "classname" "script_struct"
 "origin" "1206 -460 -44"
@@ -110228,7 +110219,7 @@ layer "keepclear"
 "model" "zombie_vending_jugg"
 "script_string" "zstandard_perks_zm_coldwatch zclassic_perks_zm_coldwatch"
 }
-// entity 73
+// entity 72
 {
 "classname" "script_struct"
 "origin" "1206 -150 -44"
@@ -110238,7 +110229,7 @@ layer "keepclear"
 "model" "zombie_vending_sleight"
 "script_string" "zstandard_perks_zm_coldwatch zclassic_perks_zm_coldwatch"
 }
-// entity 74
+// entity 73
 {
 "classname" "script_struct"
 "origin" "-1342 620 12"
@@ -110248,7 +110239,7 @@ layer "keepclear"
 "model" "zombie_vending_doubletap2"
 "script_string" "zstandard_perks_zm_coldwatch zclassic_perks_zm_coldwatch"
 }
-// entity 75
+// entity 74
 {
 "classname" "script_struct"
 "origin" "88 560 64"
@@ -110258,7 +110249,7 @@ layer "keepclear"
 "model" "t6_wpn_ar_m14_world"
 "require_look_from" "1"
 }
-// entity 76
+// entity 75
 {
 "classname" "script_struct"
 "origin" "88 560 64"
@@ -110268,7 +110259,7 @@ layer "keepclear"
 "target" "cw_wallbuy_0"
 "require_look_from" "1"
 }
-// entity 77
+// entity 76
 {
 "classname" "script_struct"
 "origin" "-936 520 56"
@@ -110278,7 +110269,7 @@ layer "keepclear"
 "model" "t6_wpn_shotty_olympia_world"
 "require_look_from" "1"
 }
-// entity 78
+// entity 77
 {
 "classname" "script_struct"
 "origin" "-936 520 56"
@@ -110288,7 +110279,7 @@ layer "keepclear"
 "target" "cw_wallbuy_1"
 "require_look_from" "1"
 }
-// entity 79
+// entity 78
 {
 "classname" "script_struct"
 "origin" "320 682 72"
@@ -110298,7 +110289,7 @@ layer "keepclear"
 "model" "t6_wpn_smg_mp5_world"
 "require_look_from" "1"
 }
-// entity 80
+// entity 79
 {
 "classname" "script_struct"
 "origin" "320 682 72"
@@ -110308,7 +110299,7 @@ layer "keepclear"
 "target" "cw_wallbuy_2"
 "require_look_from" "1"
 }
-// entity 81
+// entity 80
 {
 "classname" "script_struct"
 "origin" "380 248 40"
@@ -110318,7 +110309,7 @@ layer "keepclear"
 "model" "t6_wpn_smg_ak74u_world"
 "require_look_from" "1"
 }
-// entity 82
+// entity 81
 {
 "classname" "script_struct"
 "origin" "380 248 40"
@@ -110328,13 +110319,13 @@ layer "keepclear"
 "target" "cw_wallbuy_3"
 "require_look_from" "1"
 }
-// entity 83
+// entity 82
 {
 "classname" "zbarrier_zmcore_MagicBox"
 "origin" "-120 -240 2"
 "angles" "0 90 0"
 "type" "zmcore_MagicBox"
-"barrieranimtime" "0"
+"barrieranimtime" "1"
 "showalternatemodel" "0"
 "showupgradedmodel" "0"
 "zbarriernumboards" "5"
@@ -110355,7 +110346,7 @@ layer "keepclear"
 "zbarrierboardanim5" "o_zombie_magic_box_teddy_rise"
 "script_noteworthy" "start_chest_zbarrier"
 }
-// entity 84
+// entity 83
 {
 "classname" "script_struct"
 "origin" "-120 -240 2"
@@ -110364,13 +110355,13 @@ layer "keepclear"
 "script_noteworthy" "start_chest"
 "zombie_cost" "950"
 }
-// entity 85
+// entity 84
 {
 "classname" "zbarrier_zmcore_MagicBox"
 "origin" "1000 -600 -44"
 "angles" "0 90 0"
 "type" "zmcore_MagicBox"
-"barrieranimtime" "0"
+"barrieranimtime" "1"
 "showalternatemodel" "0"
 "showupgradedmodel" "0"
 "zbarriernumboards" "5"
@@ -110391,7 +110382,7 @@ layer "keepclear"
 "zbarrierboardanim5" "o_zombie_magic_box_teddy_rise"
 "script_noteworthy" "lift_chest_zbarrier"
 }
-// entity 86
+// entity 85
 {
 "classname" "script_struct"
 "origin" "1000 -600 -44"
@@ -110400,13 +110391,13 @@ layer "keepclear"
 "script_noteworthy" "lift_chest"
 "zombie_cost" "950"
 }
-// entity 87
+// entity 86
 {
 "classname" "zbarrier_zmcore_MagicBox"
 "origin" "-1300 440 12"
 "angles" "0 0 0"
 "type" "zmcore_MagicBox"
-"barrieranimtime" "0"
+"barrieranimtime" "1"
 "showalternatemodel" "0"
 "showupgradedmodel" "0"
 "zbarriernumboards" "5"
@@ -110427,7 +110418,7 @@ layer "keepclear"
 "zbarrierboardanim5" "o_zombie_magic_box_teddy_rise"
 "script_noteworthy" "shed_chest_zbarrier"
 }
-// entity 88
+// entity 87
 {
 "classname" "script_struct"
 "origin" "-1300 440 12"
@@ -110436,210 +110427,210 @@ layer "keepclear"
 "script_noteworthy" "shed_chest"
 "zombie_cost" "950"
 }
-// entity 89
+// entity 88
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "1226 -548 -44"
 "angles" "0 90 0"
 }
-// entity 90
+// entity 89
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "1226 -452 -44"
 "angles" "0 90 0"
 }
-// entity 91
+// entity 90
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "1226 -356 -44"
 "angles" "0 90 0"
 }
-// entity 92
+// entity 91
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "1226 -260 -44"
 "angles" "0 90 0"
 }
-// entity 93
+// entity 92
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "1226 -164 -44"
 "angles" "0 90 0"
 }
-// entity 94
+// entity 93
 {
 "classname" "misc_model"
 "model" "dh_truss_frame"
 "origin" "1170 -450 144"
 "modelscale" "0.600000024"
 }
-// entity 95
+// entity 94
 {
 "classname" "misc_model"
 "model" "dh_truss_frame"
 "origin" "1170 -305 144"
 "modelscale" "0.600000024"
 }
-// entity 96
+// entity 95
 {
 "classname" "misc_model"
 "model" "dh_truss_frame"
 "origin" "1170 -170 144"
 "modelscale" "0.600000024"
 }
-// entity 97
+// entity 96
 {
 "classname" "misc_model"
 "model" "dh_gondola_bullwheel"
 "origin" "960 -300 147.4"
 }
-// entity 98
+// entity 97
 {
 "classname" "misc_model"
 "model" "dh_truss_frame"
 "origin" "930 -540 144"
 "modelscale" "0.600000024"
 }
-// entity 99
+// entity 98
 {
 "classname" "misc_model"
 "model" "dh_truss_frame"
 "origin" "930 -60 144"
 "modelscale" "0.600000024"
 }
-// entity 100
+// entity 99
 {
 "classname" "misc_model"
 "model" "dh_truss_frame"
 "origin" "1170 -570 144"
 "modelscale" "0.600000024"
 }
-// entity 101
+// entity 100
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "1229 -68 -44"
 "angles" "0 90 0"
 }
-// entity 102
+// entity 101
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "1229 28 -44"
 "angles" "0 90 0"
 }
-// entity 103
+// entity 102
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "384 -653 -44"
 }
-// entity 104
+// entity 103
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "480 -653 -44"
 }
-// entity 105
+// entity 104
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "576 -653 -44"
 }
-// entity 106
+// entity 105
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "672 -653 -44"
 }
-// entity 107
+// entity 106
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "768 -653 -44"
 }
-// entity 108
+// entity 107
 {
 "classname" "misc_model"
 "model" "dh_railing_exterior_metal"
 "origin" "856 -653 -44"
 }
-// entity 109
+// entity 108
 {
 "classname" "misc_model"
 "model" "dh_generator"
 "origin" "-1150 628 12"
 "angles" "0 270 0"
 }
-// entity 110
+// entity 109
 {
 "classname" "misc_model"
 "model" "global_explosive_barrel"
 "origin" "-976 470 12"
 "angles" "0 10 0"
 }
-// entity 111
+// entity 110
 {
 "classname" "misc_model"
 "model" "global_explosive_barrel"
 "origin" "-976 501 12"
 "angles" "0 80 0"
 }
-// entity 112
+// entity 111
 {
 "classname" "misc_model"
 "model" "p_glo_red_toolbox"
 "origin" "-1060 380 49"
 "angles" "0 20 0"
 }
-// entity 113
+// entity 112
 {
 "classname" "misc_model"
 "model" "p_glo_bucket_metal"
 "origin" "-1010 378 49"
 "angles" "0 0 0"
 }
-// entity 114
+// entity 113
 {
 "classname" "misc_model"
 "model" "p_glo_tools_hammer"
 "origin" "-1035 384 49"
 "angles" "0 60 0"
 }
-// entity 115
+// entity 114
 {
 "classname" "misc_model"
 "model" "p_glo_cans_single02"
 "origin" "-990 384 49"
 "angles" "0 0 90"
 }
-// entity 116
+// entity 115
 {
 "classname" "misc_model"
 "model" "dh_light_industrial_hanging"
 "origin" "-1150 520 144"
 "angles" "0 0 0"
 }
-// entity 117
+// entity 116
 {
 "classname" "misc_model"
 "model" "dh_hanging_light_off"
 "origin" "-1020 470 144"
 "angles" "0 0 0"
 }
-// entity 118
+// entity 117
 {
 "classname" "misc_model"
 "model" "dh_hanging_light_off"
 "origin" "-1290 520 144"
 "angles" "0 0 0"
 }
-// entity 119
+// entity 118
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -110647,7 +110638,7 @@ layer "keepclear"
 "angles" "0 10 0"
 "modelscale" "0.699999988"
 }
-// entity 120
+// entity 119
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -110655,245 +110646,245 @@ layer "keepclear"
 "angles" "0 170 0"
 "modelscale" "0.699999988"
 }
-// entity 121
+// entity 120
 {
 "classname" "misc_model"
 "model" "global_explosive_barrel"
 "origin" "-982.987 545.088 12"
 "angles" "0 150 0"
 }
-// entity 122
+// entity 121
 {
 "classname" "misc_model"
 "model" "global_explosive_barrel_d"
 "origin" "-989.777 595.93 12"
 "angles" "0 100 0"
 }
-// entity 123
+// entity 122
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_wood_chair_01"
 "origin" "272 340 20"
 "angles" "0 250 0"
 }
-// entity 124
+// entity 123
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_wood_chair_01"
 "origin" "322 343 20"
 "angles" "0 285 0"
 }
-// entity 125
+// entity 124
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_wood_chair_01"
 "origin" "392 338 20"
 "angles" "0 265 0"
 }
-// entity 126
+// entity 125
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_wood_chair_01"
 "origin" "450 340 20"
 "angles" "90 300 0"
 }
-// entity 127
+// entity 126
 {
 "classname" "misc_model"
 "model" "p_glo_books_single"
 "origin" "280 286 57.3"
 "angles" "0 40 0"
 }
-// entity 128
+// entity 127
 {
 "classname" "misc_model"
 "model" "p_glo_books_open"
 "origin" "318 312 57.3"
 "angles" "0 100 0"
 }
-// entity 129
+// entity 128
 {
 "classname" "misc_model"
 "model" "p_glo_cans_single02"
 "origin" "335 290 57.3"
 "angles" "90 20 0"
 }
-// entity 130
+// entity 129
 {
 "classname" "misc_model"
 "model" "p_glo_beer_bottle01"
 "origin" "296 316 57.3"
 "angles" "90 160 0"
 }
-// entity 131
+// entity 130
 {
 "classname" "misc_model"
 "model" "p_glo_books_pile"
 "origin" "400 288 57.3"
 "angles" "0 15 0"
 }
-// entity 132
+// entity 131
 {
 "classname" "misc_model"
 "model" "p_glo_cans_single03"
 "origin" "440 310 57.3"
 "angles" "90 70 0"
 }
-// entity 133
+// entity 132
 {
 "classname" "misc_model"
 "model" "p_glo_beer_bottle01"
 "origin" "425 285 57.3"
 "angles" "90 200 0"
 }
-// entity 134
+// entity 133
 {
 "classname" "misc_model"
 "model" "dh_magazines_stack_03"
 "origin" "455 300 57.3"
 "angles" "0 30 0"
 }
-// entity 135
+// entity 134
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_kitchen_counters_a"
 "origin" "113 688 20"
 "angles" "0 0 0"
 }
-// entity 136
+// entity 135
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_kitchen_counters_a"
 "origin" "191 688 20"
 "angles" "0 0 0"
 }
-// entity 137
+// entity 136
 {
 "classname" "misc_model"
 "model" "mlv/dh_vending_machine01"
 "origin" "133 292 20"
 "angles" "0 0 0"
 }
-// entity 138
+// entity 137
 {
 "classname" "misc_model"
 "model" "mlv/dh_vending_machine01"
 "origin" "133 334 20"
 "angles" "0 0 0"
 }
-// entity 139
+// entity 138
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_bookshelf"
 "origin" "124 560 20"
 "angles" "0 0 0"
 }
-// entity 140
+// entity 139
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_armoire"
 "origin" "126 640 20"
 "angles" "0 90 0"
 }
-// entity 141
+// entity 140
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_chair_01"
 "origin" "174 612 20"
 "angles" "0 130 0"
 }
-// entity 142
+// entity 141
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_wood_chair_01"
 "origin" "200 660 20"
 "angles" "80 20 0"
 }
-// entity 143
+// entity 142
 {
 "classname" "misc_model"
 "model" "p_glo_books_single"
 "origin" "230 665 20.5"
 "angles" "90 70 0"
 }
-// entity 144
+// entity 143
 {
 "classname" "misc_model"
 "model" "p_glo_bucket_metal"
 "origin" "486 675 20"
 "angles" "0 0 0"
 }
-// entity 145
+// entity 144
 {
 "classname" "misc_model"
 "model" "p_glo_cardboardboxshortopen_3"
 "origin" "440 664 20"
 "angles" "0 30 0"
 }
-// entity 146
+// entity 145
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_cardboard_box04"
 "origin" "470 652 20"
 "angles" "0 70 0"
 }
-// entity 147
+// entity 146
 {
 "classname" "misc_model"
 "model" "dh_gear_hoodie_landed_blue"
 "origin" "380 345 20"
 "angles" "0 110 0"
 }
-// entity 148
+// entity 147
 {
 "classname" "misc_model"
 "model" "dh_hanging_light_off"
 "origin" "300 480 152"
 "angles" "0 0 0"
 }
-// entity 149
+// entity 148
 {
 "classname" "misc_model"
 "model" "dh_hanging_light_off"
 "origin" "400 340 152"
 "angles" "0 0 0"
 }
-// entity 150
+// entity 149
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_painting_large_02"
 "origin" "306 272 84"
 "angles" "0 90 0"
 }
-// entity 151
+// entity 150
 {
 "classname" "misc_model"
 "model" "dh_barrier"
 "origin" "-1375.54 21.3507 -33.5287"
 "angles" "0 96 0"
 }
-// entity 152
+// entity 151
 {
 "classname" "misc_model"
 "model" "dh_barrier"
 "origin" "-1375.54 99.3507 -23.5123"
 "angles" "0 84 0"
 }
-// entity 153
+// entity 152
 {
 "classname" "misc_model"
 "model" "dh_barrier"
 "origin" "-1375.54 177.351 -7.16569"
 "angles" "0 92 0"
 }
-// entity 154
+// entity 153
 {
 "classname" "misc_model"
 "model" "dh_barrier"
 "origin" "-1375.54 255.351 6.7177"
 "angles" "0 88 0"
 }
-// entity 155
+// entity 154
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -110901,7 +110892,7 @@ layer "keepclear"
 "angles" "0 100 0"
 "modelscale" "0.319999993"
 }
-// entity 156
+// entity 155
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -110909,7 +110900,7 @@ layer "keepclear"
 "angles" "0 300 0"
 "modelscale" "0.449999988"
 }
-// entity 157
+// entity 156
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -110917,7 +110908,7 @@ layer "keepclear"
 "angles" "0 230 0"
 "modelscale" "0.419999987"
 }
-// entity 158
+// entity 157
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -110925,14 +110916,14 @@ layer "keepclear"
 "angles" "0 330 0"
 "modelscale" "0.400000006"
 }
-// entity 159
+// entity 158
 {
 "classname" "misc_model"
 "model" "dh_bed"
 "origin" "732 458 20"
 "angles" "0 90 0"
 }
-// entity 160
+// entity 159
 {
 "classname" "misc_model"
 "model" "dh_bed"
@@ -110940,7 +110931,7 @@ layer "keepclear"
 "angles" "0 270 0"
 "modelscale" "0.899999976"
 }
-// entity 161
+// entity 160
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_dresser_02"
@@ -110948,7 +110939,7 @@ layer "keepclear"
 "angles" "0 90 0"
 "modelscale" "0.600000024"
 }
-// entity 162
+// entity 161
 {
 "classname" "misc_model"
 "model" "dh_locker_door"
@@ -110956,7 +110947,7 @@ layer "keepclear"
 "angles" "0 0 0"
 "modelscale" "2.4000001"
 }
-// entity 163
+// entity 162
 {
 "classname" "misc_model"
 "model" "dh_locker_door_02"
@@ -110964,7 +110955,7 @@ layer "keepclear"
 "angles" "0 0 0"
 "modelscale" "2.4000001"
 }
-// entity 164
+// entity 163
 {
 "classname" "misc_model"
 "model" "dh_locker_door"
@@ -110972,126 +110963,126 @@ layer "keepclear"
 "angles" "0 0 0"
 "modelscale" "2.4000001"
 }
-// entity 165
+// entity 164
 {
 "classname" "misc_model"
 "model" "dh_backpack_01"
 "origin" "585 320 20"
 "angles" "0 40 0"
 }
-// entity 166
+// entity 165
 {
 "classname" "misc_model"
 "model" "dh_backpack_02_des"
 "origin" "740 520 20"
 "angles" "0 200 0"
 }
-// entity 167
+// entity 166
 {
 "classname" "misc_model"
 "model" "dh_snowboard_boots_01"
 "origin" "570 300 20"
 "angles" "0 120 0"
 }
-// entity 168
+// entity 167
 {
 "classname" "misc_model"
 "model" "dh_snowboard_boots_02"
 "origin" "575 304 20"
 "angles" "0 80 0"
 }
-// entity 169
+// entity 168
 {
 "classname" "misc_model"
 "model" "dh_snowboard_boots_03"
 "origin" "730 392 20"
 "angles" "0 15 0"
 }
-// entity 170
+// entity 169
 {
 "classname" "misc_model"
 "model" "dh_boots_box_01"
 "origin" "768 410 20"
 "angles" "0 70 0"
 }
-// entity 171
+// entity 170
 {
 "classname" "misc_model"
 "model" "dh_gear_hoodie_landed_green"
 "origin" "700 470 20"
 "angles" "0 150 0"
 }
-// entity 172
+// entity 171
 {
 "classname" "misc_model"
 "model" "dh_gear_pants_landed_grey"
 "origin" "660 650 20"
 "angles" "0 30 0"
 }
-// entity 173
+// entity 172
 {
 "classname" "misc_model"
 "model" "dh_snowboard_bag"
 "origin" "750 676 20"
 "angles" "0 5 0"
 }
-// entity 174
+// entity 173
 {
 "classname" "misc_model"
 "model" "dh_chalet_end_table_02"
 "origin" "650 678 20"
 "angles" "0 0 0"
 }
-// entity 175
+// entity 174
 {
 "classname" "misc_model"
 "model" "dh_hanging_light_off"
 "origin" "620 450 152"
 "angles" "0 0 0"
 }
-// entity 176
+// entity 175
 {
 "classname" "misc_model"
 "model" "dh_hanging_light_off"
 "origin" "700 560 152"
 "angles" "0 0 0"
 }
-// entity 177
+// entity 176
 {
 "classname" "misc_model"
 "model" "p6_zm_wood_plank_burnt_64"
 "origin" "790 320 30"
 "angles" "20 90 5"
 }
-// entity 178
+// entity 177
 {
 "classname" "misc_model"
 "model" "p6_zm_wood_plank_burnt_64"
 "origin" "790 500 30"
 "angles" "15 90 340"
 }
-// entity 179
+// entity 178
 {
 "classname" "misc_model"
 "model" "dh_danger_sign_04"
 "origin" "-1359 21 -5"
 "angles" "0 90 0"
 }
-// entity 180
+// entity 179
 {
 "classname" "misc_model"
 "model" "dh_danger_sign_02"
 "origin" "-1359 99 5"
 "angles" "0 90 0"
 }
-// entity 181
+// entity 180
 {
 "classname" "misc_model"
 "model" "dh_avalanche_sign_01"
 "origin" "-1359 177 24"
 "angles" "0 90 0"
 }
-// entity 182
+// entity 181
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -111099,7 +111090,7 @@ layer "keepclear"
 "angles" "0 100 0"
 "modelscale" "0.899999976"
 }
-// entity 183
+// entity 182
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -111107,7 +111098,7 @@ layer "keepclear"
 "angles" "0 30 0"
 "modelscale" "0.349999994"
 }
-// entity 184
+// entity 183
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -111115,7 +111106,7 @@ layer "keepclear"
 "angles" "0 70 0"
 "modelscale" "0.400000006"
 }
-// entity 185
+// entity 184
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -111123,7 +111114,7 @@ layer "keepclear"
 "angles" "0 120 0"
 "modelscale" "0.379999995"
 }
-// entity 186
+// entity 185
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -111131,7 +111122,7 @@ layer "keepclear"
 "angles" "0 10 0"
 "modelscale" "0.340000004"
 }
-// entity 187
+// entity 186
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -111139,700 +111130,700 @@ layer "keepclear"
 "angles" "0 45 0"
 "modelscale" "0.360000014"
 }
-// entity 188
+// entity 187
 {
 "classname" "misc_model"
 "model" "dh_teardrop_flag_01"
 "origin" "-738 -370 0.706612"
 "angles" "0 200 0"
 }
-// entity 189
+// entity 188
 {
 "classname" "misc_model"
 "model" "dh_teardrop_flag_03"
 "origin" "-175 175 0.00231659"
 "angles" "0 160 0"
 }
-// entity 190
+// entity 189
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "-775 230 0.929035"
 "angles" "0 20 0"
 }
-// entity 191
+// entity 190
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "-710.664 245 2.13471"
 "angles" "0 95 0"
 }
-// entity 192
+// entity 191
 {
 "classname" "misc_model"
 "model" "dh_backpack_01"
 "origin" "-800 205 0.809994"
 "angles" "0 70 80"
 }
-// entity 193
+// entity 192
 {
 "classname" "misc_model"
 "model" "dh_backpack_02_des"
 "origin" "-765 195 0.785599"
 "angles" "0 140 85"
 }
-// entity 194
+// entity 193
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "-640 -410 0.997961"
 "angles" "0 350 0"
 }
-// entity 195
+// entity 194
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "-560.664 -425 2"
 "angles" "0 60 0"
 }
-// entity 196
+// entity 195
 {
 "classname" "misc_model"
 "model" "dh_backpack_01_des"
 "origin" "-612 -388 0.998153"
 "angles" "0 200 85"
 }
-// entity 197
+// entity 196
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "-150 70 1"
 "angles" "0 100 0"
 }
-// entity 198
+// entity 197
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "-145.415 143.726 1.56385"
 "angles" "0 15 0"
 }
-// entity 199
+// entity 198
 {
 "classname" "misc_model"
 "model" "dh_backpack_02"
 "origin" "-165 95 1"
 "angles" "0 250 80"
 }
-// entity 200
+// entity 199
 {
 "classname" "misc_model"
 "model" "dh_snowboard_bag"
 "origin" "-770 -395 0.770528"
 "angles" "0 80 90"
 }
-// entity 201
+// entity 200
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "-724 -385 0.870392"
 "angles" "0 180 0"
 }
-// entity 202
+// entity 201
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "-175 -385 1"
 "angles" "0 180 0"
 }
-// entity 203
+// entity 202
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "-185 215 0.0344463"
 "angles" "0 270 0"
 }
-// entity 204
+// entity 203
 {
 "classname" "misc_model"
 "model" "dh_snowman"
 "origin" "-860 20 -0.133922"
 "angles" "0 40 0"
 }
-// entity 205
+// entity 204
 {
 "classname" "misc_model"
 "model" "dh_danger_sign_08"
 "origin" "-1349 348.8 60"
 "angles" "0 0 0"
 }
-// entity 206
+// entity 205
 {
 "classname" "misc_model"
 "model" "dh_avalanche_sign_02"
 "origin" "93.5 262 80"
 "angles" "0 90 0"
 }
-// entity 207
+// entity 206
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "-1235 295 0"
 "angles" "0 180 0"
 }
-// entity 208
+// entity 207
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "-1070 295 0"
 "angles" "0 180 0"
 }
-// entity 209
+// entity 208
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "60 335 0"
 "angles" "0 90 0"
 }
-// entity 210
+// entity 209
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "60 500 0"
 "angles" "0 90 0"
 }
-// entity 211
+// entity 210
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "-1019.2 330.197 11.4176"
 "angles" "0 -32.0053825 0"
 }
-// entity 212
+// entity 211
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "-948.904 262.688 7.61038"
 "angles" "0 -32.0053825 0"
 }
-// entity 213
+// entity 212
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "-867.497 211.808 4.5478"
 "angles" "0 -32.0053825 0"
 }
-// entity 214
+// entity 213
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "-786.089 160.928 1.36615"
 "angles" "0 -32.0053825 0"
 }
-// entity 215
+// entity 214
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "-704.681 110.048 1.32912"
 "angles" "0 -32.0053825 0"
 }
-// entity 216
+// entity 215
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-1192.28 235.552 3.801"
 "angles" "0 -32.0053825 0"
 }
-// entity 217
+// entity 216
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-1110.87 184.672 -1.32162"
 "angles" "0 -32.0053825 0"
 }
-// entity 218
+// entity 217
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-1029.46 133.792 -0.947916"
 "angles" "0 -32.0053825 0"
 }
-// entity 219
+// entity 218
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-948.056 82.9124 -0.058531"
 "angles" "0 -32.0053825 0"
 }
-// entity 220
+// entity 219
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-872.54 55.2981 1.50437"
 "angles" "0 -32.0053825 0"
 }
-// entity 221
+// entity 220
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-785.241 -18.8474 -0.0206422"
 "angles" "0 -32.0053825 0"
 }
-// entity 222
+// entity 221
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "-30 -184 1.5"
 "angles" "0 0 0"
 }
-// entity 223
+// entity 222
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "34 -184 1.5"
 "angles" "0 0 0"
 }
-// entity 224
+// entity 223
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "-30 -328 1.5"
 "angles" "0 0 0"
 }
-// entity 225
+// entity 224
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "34 -328 1.5"
 "angles" "0 0 0"
 }
-// entity 226
+// entity 225
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-180 492 0.91119"
 "angles" "0 0 0"
 }
-// entity 227
+// entity 226
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-116 492 3.71703"
 "angles" "0 0 0"
 }
-// entity 228
+// entity 227
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-52 492 11.678"
 "angles" "0 0 0"
 }
-// entity 229
+// entity 228
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "12 492 17.1047"
 "angles" "0 0 0"
 }
-// entity 230
+// entity 229
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "-180 340 1.69707"
 "angles" "0 0 0"
 }
-// entity 231
+// entity 230
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "-116 340 4.55667"
 "angles" "0 0 0"
 }
-// entity 232
+// entity 231
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "-52 340 11.9539"
 "angles" "0 0 0"
 }
-// entity 233
+// entity 232
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "14.494 343.127 17.121"
 "angles" "0 0 0"
 }
-// entity 234
+// entity 233
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_cardboard_box04"
 "origin" "1108 -620 -44"
 "angles" "0 20 0"
 }
-// entity 235
+// entity 234
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_cardboard_box04"
 "origin" "1108 -598 -44"
 "angles" "0 75 0"
 }
-// entity 236
+// entity 235
 {
 "classname" "misc_model"
 "model" "p_glo_red_toolbox"
 "origin" "1112 -575 -44"
 "angles" "0 35 0"
 }
-// entity 237
+// entity 236
 {
 "classname" "misc_model"
 "model" "p_glo_cardboardboxshortopen_3"
 "origin" "1104 -642 -44"
 "angles" "0 110 0"
 }
-// entity 238
+// entity 237
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "440 56 -44"
 "angles" "0 10 0"
 }
-// entity 239
+// entity 238
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "640 -620 -44"
 "angles" "0 355 0"
 }
-// entity 240
+// entity 239
 {
 "classname" "misc_model"
 "model" "p6_zm_cratepile"
 "origin" "520 62 -44"
 "angles" "0 195 0"
 }
-// entity 241
+// entity 240
 {
 "classname" "misc_model"
 "model" "p_glo_red_toolbox"
 "origin" "480 40 -44"
 "angles" "0 60 0"
 }
-// entity 242
+// entity 241
 {
 "classname" "misc_model"
 "model" "p_glo_red_toolbox"
 "origin" "610 -590 -44"
 "angles" "0 130 0"
 }
-// entity 243
+// entity 242
 {
 "classname" "misc_model"
 "model" "dh_ski_rack"
 "origin" "880 70 -44"
 "angles" "0 90 0"
 }
-// entity 244
+// entity 243
 {
 "classname" "misc_model"
 "model" "dh_ski_rack"
 "origin" "1000 70 -44"
 "angles" "0 90 0"
 }
-// entity 245
+// entity 244
 {
 "classname" "misc_model"
 "model" "dh_ski_single01"
 "origin" "925 60 -44"
 "angles" "0 35 0"
 }
-// entity 246
+// entity 245
 {
 "classname" "misc_model"
 "model" "dh_ski_pole"
 "origin" "860 40 -44"
 "angles" "80 120 0"
 }
-// entity 247
+// entity 246
 {
 "classname" "misc_model"
 "model" "dh_backpack_01"
 "origin" "790 -105 -44"
 "angles" "0 30 0"
 }
-// entity 248
+// entity 247
 {
 "classname" "misc_model"
 "model" "dh_backpack_02_des"
 "origin" "880 -150 -44"
 "angles" "0 250 0"
 }
-// entity 249
+// entity 248
 {
 "classname" "misc_model"
 "model" "dh_backpack_01_des_flap"
 "origin" "960 -205 -44"
 "angles" "0 110 0"
 }
-// entity 250
+// entity 249
 {
 "classname" "misc_model"
 "model" "dh_snowboard_boots_04"
 "origin" "1000 -230 -44"
 "angles" "0 70 0"
 }
-// entity 251
+// entity 250
 {
 "classname" "misc_model"
 "model" "dh_backpack_02"
 "origin" "1045 -262 -44"
 "angles" "0 320 0"
 }
-// entity 252
+// entity 251
 {
 "classname" "misc_model"
 "model" "dh_snowboard01"
 "origin" "1075 -285 -44"
 "angles" "0 25 0"
 }
-// entity 253
+// entity 252
 {
 "classname" "misc_model"
 "model" "dh_backpack_01_des"
 "origin" "1100 -312 -44"
 "angles" "0 190 0"
 }
-// entity 254
+// entity 253
 {
 "classname" "misc_model"
 "model" "dh_snowboard_bag_dest"
 "origin" "1160 -335 -44"
 "angles" "0 80 0"
 }
-// entity 255
+// entity 254
 {
 "classname" "misc_model"
 "model" "dh_gear_hoodie_flying_green"
 "origin" "1195 -350 -44"
 "angles" "0 100 0"
 }
-// entity 256
+// entity 255
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "400 -634 -44"
 "angles" "0 0 0"
 }
-// entity 257
+// entity 256
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "500 -634 -44"
 "angles" "0 10 0"
 }
-// entity 258
+// entity 257
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "600 -634 -44"
 "angles" "0 0 0"
 }
-// entity 259
+// entity 258
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "720 -634 -44"
 "angles" "0 350 0"
 }
-// entity 260
+// entity 259
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "800 -634 -44"
 "angles" "0 0 0"
 }
-// entity 261
+// entity 260
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "880 -634 -44"
 "angles" "0 0 0"
 }
-// entity 262
+// entity 261
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "1214 -300 -44"
 "angles" "0 0 0"
 }
-// entity 263
+// entity 262
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "1214 -380 -44"
 "angles" "0 0 0"
 }
-// entity 264
+// entity 263
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "1214 -230 -44"
 "angles" "0 0 0"
 }
-// entity 265
+// entity 264
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "1214 -90 -44"
 "angles" "0 0 0"
 }
-// entity 266
+// entity 265
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "594 130 -46.3891"
 "angles" "0 0 0"
 }
-// entity 267
+// entity 266
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "718 130 -46.3891"
 "angles" "0 0 0"
 }
-// entity 268
+// entity 267
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "500 -642 -44"
 "angles" "0 0 0"
 }
-// entity 269
+// entity 268
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "780 -642 -44"
 "angles" "0 0 0"
 }
-// entity 270
+// entity 269
 {
 "classname" "misc_model"
 "model" "dh_light_post"
 "origin" "450 90 -44"
 "angles" "0 180 0"
 }
-// entity 271
+// entity 270
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
 "origin" "355 80 -44"
 "angles" "0 15 0"
 }
-// entity 272
+// entity 271
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
 "origin" "360 -640 -44"
 "angles" "0 90 0"
 }
-// entity 273
+// entity 272
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
 "origin" "830 -640 -44"
 "angles" "0 340 0"
 }
-// entity 274
+// entity 273
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large"
 "origin" "140 760 18"
 "angles" "0 5 0"
 }
-// entity 275
+// entity 274
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
 "origin" "260 725 17.5"
 "angles" "0 190 0"
 }
-// entity 276
+// entity 275
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large_02"
 "origin" "560 740 18"
 "angles" "0 170 0"
 }
-// entity 277
+// entity 276
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
 "origin" "690 735 18"
 "angles" "0 20 0"
 }
-// entity 278
+// entity 277
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_01"
 "origin" "400 740 17.5"
 "angles" "0 15 0"
 }
-// entity 279
+// entity 278
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_03"
 "origin" "740 770 19"
 "angles" "0 100 0"
 }
-// entity 280
+// entity 279
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
 "origin" "330 780 18.1875"
 "angles" "0 60 0"
 }
-// entity 281
+// entity 280
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_02"
 "origin" "210 790 16.5594"
 "angles" "0 160 0"
 }
-// entity 282
+// entity 281
 {
 "classname" "misc_model"
 "model" "dh_trashcan_01"
 "origin" "470 722 17.5"
 "angles" "0 30 0"
 }
-// entity 283
+// entity 282
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "300 805 15.8193"
 "angles" "0 0 0"
 }
-// entity 284
+// entity 283
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "380 805 15.7749"
 "angles" "0 0 0"
 }
-// entity 285
+// entity 284
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "460 805 15.9447"
 "angles" "0 0 0"
 }
-// entity 286
+// entity 285
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "540 805 16.8174"
 "angles" "0 0 0"
 }
-// entity 287
+// entity 286
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -111840,7 +111831,7 @@ layer "keepclear"
 "angles" "0 40 0"
 "modelscale" "0.899999976"
 }
-// entity 288
+// entity 287
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -111848,7 +111839,7 @@ layer "keepclear"
 "angles" "0 200 0"
 "modelscale" "1.10000002"
 }
-// entity 289
+// entity 288
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -111856,7 +111847,7 @@ layer "keepclear"
 "angles" "0 120 0"
 "modelscale" "1"
 }
-// entity 290
+// entity 289
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -111864,56 +111855,56 @@ layer "keepclear"
 "angles" "0 300 0"
 "modelscale" "0.800000012"
 }
-// entity 291
+// entity 290
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large"
 "origin" "845 330 12.2613"
 "angles" "0 80 0"
 }
-// entity 292
+// entity 291
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_04"
 "origin" "850 620 17"
 "angles" "0 70 0"
 }
-// entity 293
+// entity 292
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
 "origin" "840 520 19"
 "angles" "0 30 0"
 }
-// entity 294
+// entity 293
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "860 450 17"
 "angles" "0 0 0"
 }
-// entity 295
+// entity 294
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "865 580 17"
 "angles" "0 0 0"
 }
-// entity 296
+// entity 295
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large_02"
 "origin" "1000 180 -43.7469"
 "angles" "0 0 0"
 }
-// entity 297
+// entity 296
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_01"
 "origin" "1150 260 -18.4761"
 "angles" "0 45 0"
 }
-// entity 298
+// entity 297
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -111921,28 +111912,28 @@ layer "keepclear"
 "angles" "0 10 0"
 "modelscale" "0.850000024"
 }
-// entity 299
+// entity 298
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
 "origin" "920 140 -45.7761"
 "angles" "0 300 0"
 }
-// entity 300
+// entity 299
 {
 "classname" "misc_model"
 "model" "dh_external_heater"
 "origin" "600 732 18"
 "angles" "0 0 0"
 }
-// entity 301
+// entity 300
 {
 "classname" "misc_model"
 "model" "dh_external_heater"
 "origin" "828 410 18"
 "angles" "0 270 0"
 }
-// entity 302
+// entity 301
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_02"
@@ -111950,7 +111941,7 @@ layer "keepclear"
 "angles" "0 70.0634613 0"
 "modelscale" "2.16552067"
 }
-// entity 303
+// entity 302
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -111958,7 +111949,7 @@ layer "keepclear"
 "angles" "0 100.254181 0"
 "modelscale" "3.72153664"
 }
-// entity 304
+// entity 303
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -111966,7 +111957,7 @@ layer "keepclear"
 "angles" "0 181.190826 0"
 "modelscale" "3.17429972"
 }
-// entity 305
+// entity 304
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -111974,7 +111965,7 @@ layer "keepclear"
 "angles" "0 174.118439 0"
 "modelscale" "2.79296207"
 }
-// entity 306
+// entity 305
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -111982,7 +111973,7 @@ layer "keepclear"
 "angles" "0 262.427063 0"
 "modelscale" "3.84248924"
 }
-// entity 307
+// entity 306
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_04"
@@ -111990,7 +111981,7 @@ layer "keepclear"
 "angles" "0 119.772644 0"
 "modelscale" "2.40255213"
 }
-// entity 308
+// entity 307
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -111998,7 +111989,7 @@ layer "keepclear"
 "angles" "0 205.793243 0"
 "modelscale" "2.75605726"
 }
-// entity 309
+// entity 308
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -112006,7 +111997,7 @@ layer "keepclear"
 "angles" "0 5.11322546 0"
 "modelscale" "3.18946052"
 }
-// entity 310
+// entity 309
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_01"
@@ -112014,7 +112005,7 @@ layer "keepclear"
 "angles" "0 17.8167248 0"
 "modelscale" "2.05528331"
 }
-// entity 311
+// entity 310
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_04"
@@ -112022,7 +112013,7 @@ layer "keepclear"
 "angles" "0 319.200562 0"
 "modelscale" "4.68242741"
 }
-// entity 312
+// entity 311
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -112030,7 +112021,7 @@ layer "keepclear"
 "angles" "0 149.169006 0"
 "modelscale" "2.07978797"
 }
-// entity 313
+// entity 312
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_02"
@@ -112038,7 +112029,7 @@ layer "keepclear"
 "angles" "0 38.1943588 0"
 "modelscale" "3.17131376"
 }
-// entity 314
+// entity 313
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_04"
@@ -112046,7 +112037,7 @@ layer "keepclear"
 "angles" "0 88.2831497 0"
 "modelscale" "2.16369319"
 }
-// entity 315
+// entity 314
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_02"
@@ -112054,7 +112045,7 @@ layer "keepclear"
 "angles" "0 105.632393 0"
 "modelscale" "2.65621805"
 }
-// entity 316
+// entity 315
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -112062,7 +112053,7 @@ layer "keepclear"
 "angles" "0 277.982361 0"
 "modelscale" "2.85358572"
 }
-// entity 317
+// entity 316
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_02"
@@ -112070,7 +112061,7 @@ layer "keepclear"
 "angles" "0 96.1224365 0"
 "modelscale" "2.02756834"
 }
-// entity 318
+// entity 317
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cliff_wall_01_bottom"
@@ -112078,7 +112069,7 @@ layer "keepclear"
 "angles" "0 317.545837 0"
 "modelscale" "8.17943954"
 }
-// entity 319
+// entity 318
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cliff_wall_01_bottom"
@@ -112086,7 +112077,7 @@ layer "keepclear"
 "angles" "0 151.133881 0"
 "modelscale" "5.81222439"
 }
-// entity 320
+// entity 319
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cliff_wall_01_bottom"
@@ -112094,7 +112085,7 @@ layer "keepclear"
 "angles" "0 6.76187611 0"
 "modelscale" "5.57762241"
 }
-// entity 321
+// entity 320
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112102,7 +112093,7 @@ layer "keepclear"
 "angles" "0 27.1251984 0"
 "modelscale" "0.999751568"
 }
-// entity 322
+// entity 321
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112110,7 +112101,7 @@ layer "keepclear"
 "angles" "0 24.2887421 0"
 "modelscale" "1.15152013"
 }
-// entity 323
+// entity 322
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112118,7 +112109,7 @@ layer "keepclear"
 "angles" "0 29.4427834 0"
 "modelscale" "0.939698219"
 }
-// entity 324
+// entity 323
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112126,7 +112117,7 @@ layer "keepclear"
 "angles" "0 49.5303764 0"
 "modelscale" "1.24551415"
 }
-// entity 325
+// entity 324
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112134,7 +112125,7 @@ layer "keepclear"
 "angles" "0 113.206276 0"
 "modelscale" "1.11487007"
 }
-// entity 326
+// entity 325
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112142,7 +112133,7 @@ layer "keepclear"
 "angles" "0 338.225952 0"
 "modelscale" "1.05010593"
 }
-// entity 327
+// entity 326
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112150,7 +112141,7 @@ layer "keepclear"
 "angles" "0 287.243652 0"
 "modelscale" "0.881850779"
 }
-// entity 328
+// entity 327
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112158,7 +112149,7 @@ layer "keepclear"
 "angles" "0 67.5664139 0"
 "modelscale" "1.01534176"
 }
-// entity 329
+// entity 328
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112166,7 +112157,7 @@ layer "keepclear"
 "angles" "0 29.1720638 0"
 "modelscale" "0.821049333"
 }
-// entity 330
+// entity 329
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112174,7 +112165,7 @@ layer "keepclear"
 "angles" "0 117.24498 0"
 "modelscale" "1.07005858"
 }
-// entity 331
+// entity 330
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112182,7 +112173,7 @@ layer "keepclear"
 "angles" "0 318.08078 0"
 "modelscale" "1.22100568"
 }
-// entity 332
+// entity 331
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112190,7 +112181,7 @@ layer "keepclear"
 "angles" "0 178.897003 0"
 "modelscale" "1.11818123"
 }
-// entity 333
+// entity 332
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112198,7 +112189,7 @@ layer "keepclear"
 "angles" "0 98.402092 0"
 "modelscale" "1.02648628"
 }
-// entity 334
+// entity 333
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112206,7 +112197,7 @@ layer "keepclear"
 "angles" "0 242.075165 0"
 "modelscale" "1.04282153"
 }
-// entity 335
+// entity 334
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112214,7 +112205,7 @@ layer "keepclear"
 "angles" "0 37.5082207 0"
 "modelscale" "0.922977686"
 }
-// entity 336
+// entity 335
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112222,7 +112213,7 @@ layer "keepclear"
 "angles" "0 219.151672 0"
 "modelscale" "1.19855893"
 }
-// entity 337
+// entity 336
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112230,7 +112221,7 @@ layer "keepclear"
 "angles" "0 18.1444931 0"
 "modelscale" "1.33108485"
 }
-// entity 338
+// entity 337
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112238,7 +112229,7 @@ layer "keepclear"
 "angles" "0 211.510376 0"
 "modelscale" "1.39467144"
 }
-// entity 339
+// entity 338
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112246,7 +112237,7 @@ layer "keepclear"
 "angles" "0 272.628052 0"
 "modelscale" "1.2737273"
 }
-// entity 340
+// entity 339
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112254,7 +112245,7 @@ layer "keepclear"
 "angles" "0 311.762054 0"
 "modelscale" "1.34431791"
 }
-// entity 341
+// entity 340
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112262,7 +112253,7 @@ layer "keepclear"
 "angles" "0 355.713165 0"
 "modelscale" "1.26950979"
 }
-// entity 342
+// entity 341
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112270,7 +112261,7 @@ layer "keepclear"
 "angles" "0 74.8187485 0"
 "modelscale" "0.928929329"
 }
-// entity 343
+// entity 342
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112278,7 +112269,7 @@ layer "keepclear"
 "angles" "0 309.378601 0"
 "modelscale" "1.30288386"
 }
-// entity 344
+// entity 343
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112286,7 +112277,7 @@ layer "keepclear"
 "angles" "0 135.154846 0"
 "modelscale" "0.937691689"
 }
-// entity 345
+// entity 344
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112294,7 +112285,7 @@ layer "keepclear"
 "angles" "0 114.901009 0"
 "modelscale" "1.39180374"
 }
-// entity 346
+// entity 345
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112302,7 +112293,7 @@ layer "keepclear"
 "angles" "0 109.08844 0"
 "modelscale" "0.973314047"
 }
-// entity 347
+// entity 346
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112310,7 +112301,7 @@ layer "keepclear"
 "angles" "0 219.099442 0"
 "modelscale" "0.841011047"
 }
-// entity 348
+// entity 347
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112318,7 +112309,7 @@ layer "keepclear"
 "angles" "0 110.502838 0"
 "modelscale" "1.35890341"
 }
-// entity 349
+// entity 348
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112326,7 +112317,7 @@ layer "keepclear"
 "angles" "0 28.6120701 0"
 "modelscale" "1.11484241"
 }
-// entity 350
+// entity 349
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112334,7 +112325,7 @@ layer "keepclear"
 "angles" "0 266.449738 0"
 "modelscale" "1.1688602"
 }
-// entity 351
+// entity 350
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112342,7 +112333,7 @@ layer "keepclear"
 "angles" "0 271.628082 0"
 "modelscale" "1.22336257"
 }
-// entity 352
+// entity 351
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112350,7 +112341,7 @@ layer "keepclear"
 "angles" "0 228.883789 0"
 "modelscale" "0.814620972"
 }
-// entity 353
+// entity 352
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112358,7 +112349,7 @@ layer "keepclear"
 "angles" "0 292.431427 0"
 "modelscale" "0.913772345"
 }
-// entity 354
+// entity 353
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112366,7 +112357,7 @@ layer "keepclear"
 "angles" "0 310.712708 0"
 "modelscale" "1.1358521"
 }
-// entity 355
+// entity 354
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112374,7 +112365,7 @@ layer "keepclear"
 "angles" "0 55.9764252 0"
 "modelscale" "0.918448329"
 }
-// entity 356
+// entity 355
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112382,7 +112373,7 @@ layer "keepclear"
 "angles" "0 311.14856 0"
 "modelscale" "1.1210283"
 }
-// entity 357
+// entity 356
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112390,7 +112381,7 @@ layer "keepclear"
 "angles" "0 294.188782 0"
 "modelscale" "1.02453136"
 }
-// entity 358
+// entity 357
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112398,7 +112389,7 @@ layer "keepclear"
 "angles" "0 324.454071 0"
 "modelscale" "1.39232707"
 }
-// entity 359
+// entity 358
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112406,7 +112397,7 @@ layer "keepclear"
 "angles" "0 152.007538 0"
 "modelscale" "1.15962481"
 }
-// entity 360
+// entity 359
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112414,7 +112405,7 @@ layer "keepclear"
 "angles" "0 290.64917 0"
 "modelscale" "1.27734292"
 }
-// entity 361
+// entity 360
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112422,7 +112413,7 @@ layer "keepclear"
 "angles" "0 149.719055 0"
 "modelscale" "0.941841602"
 }
-// entity 362
+// entity 361
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112430,7 +112421,7 @@ layer "keepclear"
 "angles" "0 25.9804573 0"
 "modelscale" "1.22055566"
 }
-// entity 363
+// entity 362
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112438,7 +112429,7 @@ layer "keepclear"
 "angles" "0 280.068756 0"
 "modelscale" "1.03036833"
 }
-// entity 364
+// entity 363
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112446,7 +112437,7 @@ layer "keepclear"
 "angles" "0 265.683228 0"
 "modelscale" "1.06130123"
 }
-// entity 365
+// entity 364
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112454,7 +112445,7 @@ layer "keepclear"
 "angles" "0 30.4456329 0"
 "modelscale" "0.819646895"
 }
-// entity 366
+// entity 365
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112462,7 +112453,7 @@ layer "keepclear"
 "angles" "0 210.872543 0"
 "modelscale" "1.3932271"
 }
-// entity 367
+// entity 366
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112470,7 +112461,7 @@ layer "keepclear"
 "angles" "0 152.132233 0"
 "modelscale" "1.05299091"
 }
-// entity 368
+// entity 367
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112478,7 +112469,7 @@ layer "keepclear"
 "angles" "0 63.199398 0"
 "modelscale" "1.11205924"
 }
-// entity 369
+// entity 368
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112486,7 +112477,7 @@ layer "keepclear"
 "angles" "0 295.512207 0"
 "modelscale" "1.02883089"
 }
-// entity 370
+// entity 369
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112494,7 +112485,7 @@ layer "keepclear"
 "angles" "0 308.301636 0"
 "modelscale" "0.924652576"
 }
-// entity 371
+// entity 370
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112502,7 +112493,7 @@ layer "keepclear"
 "angles" "0 203.223282 0"
 "modelscale" "1.08100879"
 }
-// entity 372
+// entity 371
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112510,7 +112501,7 @@ layer "keepclear"
 "angles" "0 254.011765 0"
 "modelscale" "0.977949202"
 }
-// entity 373
+// entity 372
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112518,7 +112509,7 @@ layer "keepclear"
 "angles" "0 89.2309418 0"
 "modelscale" "0.841806471"
 }
-// entity 374
+// entity 373
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112526,7 +112517,7 @@ layer "keepclear"
 "angles" "0 246.649872 0"
 "modelscale" "0.995063543"
 }
-// entity 375
+// entity 374
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112534,7 +112525,7 @@ layer "keepclear"
 "angles" "0 63.7417374 0"
 "modelscale" "0.977742255"
 }
-// entity 376
+// entity 375
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -112542,7 +112533,7 @@ layer "keepclear"
 "angles" "0 194.762665 0"
 "modelscale" "2.50042844"
 }
-// entity 377
+// entity 376
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_04"
@@ -112550,7 +112541,7 @@ layer "keepclear"
 "angles" "0 128.42009 0"
 "modelscale" "2.67671108"
 }
-// entity 378
+// entity 377
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112558,7 +112549,7 @@ layer "keepclear"
 "angles" "0 217.576996 0"
 "modelscale" "1.43982863"
 }
-// entity 379
+// entity 378
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112566,7 +112557,7 @@ layer "keepclear"
 "angles" "0 112.290939 0"
 "modelscale" "1.09305966"
 }
-// entity 380
+// entity 379
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112574,7 +112565,7 @@ layer "keepclear"
 "angles" "0 276.123413 0"
 "modelscale" "0.93490088"
 }
-// entity 381
+// entity 380
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112582,7 +112573,7 @@ layer "keepclear"
 "angles" "0 287.804321 0"
 "modelscale" "0.935807049"
 }
-// entity 382
+// entity 381
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112590,7 +112581,7 @@ layer "keepclear"
 "angles" "0 25.9250965 0"
 "modelscale" "0.933568239"
 }
-// entity 383
+// entity 382
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112598,7 +112589,7 @@ layer "keepclear"
 "angles" "0 60.7535706 0"
 "modelscale" "1.0295217"
 }
-// entity 384
+// entity 383
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112606,7 +112597,7 @@ layer "keepclear"
 "angles" "0 92.4541779 0"
 "modelscale" "0.97443074"
 }
-// entity 385
+// entity 384
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112614,7 +112605,7 @@ layer "keepclear"
 "angles" "0 318.95282 0"
 "modelscale" "1.07453561"
 }
-// entity 386
+// entity 385
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112622,7 +112613,7 @@ layer "keepclear"
 "angles" "0 152.835266 0"
 "modelscale" "0.900874674"
 }
-// entity 387
+// entity 386
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112630,7 +112621,7 @@ layer "keepclear"
 "angles" "0 253.570953 0"
 "modelscale" "0.939873874"
 }
-// entity 388
+// entity 387
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112638,7 +112629,7 @@ layer "keepclear"
 "angles" "0 242.879318 0"
 "modelscale" "1.19887698"
 }
-// entity 389
+// entity 388
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112646,7 +112637,7 @@ layer "keepclear"
 "angles" "0 323.968201 0"
 "modelscale" "1.47147"
 }
-// entity 390
+// entity 389
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112654,7 +112645,7 @@ layer "keepclear"
 "angles" "0 204.464432 0"
 "modelscale" "1.1869626"
 }
-// entity 391
+// entity 390
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112662,7 +112653,7 @@ layer "keepclear"
 "angles" "0 191.484741 0"
 "modelscale" "1.17188215"
 }
-// entity 392
+// entity 391
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112670,7 +112661,7 @@ layer "keepclear"
 "angles" "0 177.489609 0"
 "modelscale" "1.4950676"
 }
-// entity 393
+// entity 392
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112678,7 +112669,7 @@ layer "keepclear"
 "angles" "0 91.7395401 0"
 "modelscale" "0.987136424"
 }
-// entity 394
+// entity 393
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112686,7 +112677,7 @@ layer "keepclear"
 "angles" "0 217.595535 0"
 "modelscale" "1.06623209"
 }
-// entity 395
+// entity 394
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112694,7 +112685,7 @@ layer "keepclear"
 "angles" "0 125.902199 0"
 "modelscale" "1.1075753"
 }
-// entity 396
+// entity 395
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112702,7 +112693,7 @@ layer "keepclear"
 "angles" "0 327.595917 0"
 "modelscale" "1.21408892"
 }
-// entity 397
+// entity 396
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112710,7 +112701,7 @@ layer "keepclear"
 "angles" "0 209.187195 0"
 "modelscale" "1.27092898"
 }
-// entity 398
+// entity 397
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112718,7 +112709,7 @@ layer "keepclear"
 "angles" "0 213.277634 0"
 "modelscale" "1.03634763"
 }
-// entity 399
+// entity 398
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112726,7 +112717,7 @@ layer "keepclear"
 "angles" "0 285.351654 0"
 "modelscale" "1.02151322"
 }
-// entity 400
+// entity 399
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112734,7 +112725,7 @@ layer "keepclear"
 "angles" "0 324.885132 0"
 "modelscale" "1.06486106"
 }
-// entity 401
+// entity 400
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112742,7 +112733,7 @@ layer "keepclear"
 "angles" "0 127.866821 0"
 "modelscale" "0.942730308"
 }
-// entity 402
+// entity 401
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112750,7 +112741,7 @@ layer "keepclear"
 "angles" "0 170.321899 0"
 "modelscale" "1.40795946"
 }
-// entity 403
+// entity 402
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112758,7 +112749,7 @@ layer "keepclear"
 "angles" "0 86.7100754 0"
 "modelscale" "1.44446182"
 }
-// entity 404
+// entity 403
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112766,7 +112757,7 @@ layer "keepclear"
 "angles" "0 285.729065 0"
 "modelscale" "1.04743218"
 }
-// entity 405
+// entity 404
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112774,7 +112765,7 @@ layer "keepclear"
 "angles" "0 203.509415 0"
 "modelscale" "0.912483692"
 }
-// entity 406
+// entity 405
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112782,7 +112773,7 @@ layer "keepclear"
 "angles" "0 94.8451309 0"
 "modelscale" "1.325284"
 }
-// entity 407
+// entity 406
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112790,7 +112781,7 @@ layer "keepclear"
 "angles" "0 358.201813 0"
 "modelscale" "1.27479172"
 }
-// entity 408
+// entity 407
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112798,7 +112789,7 @@ layer "keepclear"
 "angles" "0 7.59696293 0"
 "modelscale" "1.35899687"
 }
-// entity 409
+// entity 408
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112806,7 +112797,7 @@ layer "keepclear"
 "angles" "0 281.180328 0"
 "modelscale" "1.08198762"
 }
-// entity 410
+// entity 409
 {
 "classname" "light"
 "def" "white_light"
@@ -112816,7 +112807,7 @@ layer "keepclear"
 "origin" "300 470 140"
 "light" "1.3"
 }
-// entity 411
+// entity 410
 {
 "classname" "light"
 "def" "white_light"
@@ -112826,7 +112817,7 @@ layer "keepclear"
 "origin" "660 470 140"
 "light" "1.1"
 }
-// entity 412
+// entity 411
 {
 "classname" "light"
 "def" "white_light"
@@ -112836,7 +112827,7 @@ layer "keepclear"
 "origin" "-1150 520 128"
 "light" "1.2"
 }
-// entity 413
+// entity 412
 {
 "classname" "light"
 "def" "white_light"
@@ -112846,7 +112837,7 @@ layer "keepclear"
 "origin" "960 -260 70"
 "light" "1.4"
 }
-// entity 414
+// entity 413
 {
 "classname" "light"
 "def" "white_light"
@@ -112856,7 +112847,7 @@ layer "keepclear"
 "origin" "600 -300 120"
 "light" "1.0"
 }
-// entity 415
+// entity 414
 {
 "classname" "light"
 "def" "white_light"
@@ -112866,7 +112857,7 @@ layer "keepclear"
 "origin" "-200 300 160"
 "light" "1.0"
 }
-// entity 416
+// entity 415
 {
 "classname" "light"
 "def" "white_light"
@@ -112876,32 +112867,32 @@ layer "keepclear"
 "origin" "-900 100 160"
 "light" "1.0"
 }
-// entity 417
+// entity 416
 {
 "classname" "reflection_probe"
 "origin" "-450 -90 80"
 }
-// entity 418
+// entity 417
 {
 "classname" "reflection_probe"
 "origin" "300 470 80"
 }
-// entity 419
+// entity 418
 {
 "classname" "reflection_probe"
 "origin" "660 470 80"
 }
-// entity 420
+// entity 419
 {
 "classname" "reflection_probe"
 "origin" "-1150 520 70"
 }
-// entity 421
+// entity 420
 {
 "classname" "reflection_probe"
 "origin" "800 -300 30"
 }
-// entity 422
+// entity 421
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -112909,7 +112900,7 @@ layer "keepclear"
 "angles" "0 245.159195 0"
 "modelscale" "2.69996691"
 }
-// entity 423
+// entity 422
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large_02"
@@ -112917,7 +112908,7 @@ layer "keepclear"
 "angles" "0 38.4299469 0"
 "modelscale" "2.97099447"
 }
-// entity 424
+// entity 423
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_01"
@@ -112925,7 +112916,7 @@ layer "keepclear"
 "angles" "0 78.4697037 0"
 "modelscale" "2.02587962"
 }
-// entity 425
+// entity 424
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large_02"
@@ -112933,7 +112924,7 @@ layer "keepclear"
 "angles" "0 317.542297 0"
 "modelscale" "1.90599036"
 }
-// entity 426
+// entity 425
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -112941,7 +112932,7 @@ layer "keepclear"
 "angles" "0 97.5145645 0"
 "modelscale" "1.79360461"
 }
-// entity 427
+// entity 426
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112949,7 +112940,7 @@ layer "keepclear"
 "angles" "0 62.0874214 0"
 "modelscale" "0.868245244"
 }
-// entity 428
+// entity 427
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112957,7 +112948,7 @@ layer "keepclear"
 "angles" "0 134.275513 0"
 "modelscale" "1.15348697"
 }
-// entity 429
+// entity 428
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112965,7 +112956,7 @@ layer "keepclear"
 "angles" "0 309.094025 0"
 "modelscale" "1.02975428"
 }
-// entity 430
+// entity 429
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112973,7 +112964,7 @@ layer "keepclear"
 "angles" "0 276.731232 0"
 "modelscale" "1.11708546"
 }
-// entity 431
+// entity 430
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -112981,7 +112972,7 @@ layer "keepclear"
 "angles" "0 226.159058 0"
 "modelscale" "0.847801507"
 }
-// entity 432
+// entity 431
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112989,7 +112980,7 @@ layer "keepclear"
 "angles" "0 336.838409 0"
 "modelscale" "1.29242086"
 }
-// entity 433
+// entity 432
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -112997,7 +112988,7 @@ layer "keepclear"
 "angles" "0 156.88266 0"
 "modelscale" "1.06731784"
 }
-// entity 434
+// entity 433
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113005,7 +112996,7 @@ layer "keepclear"
 "angles" "0 343.022644 0"
 "modelscale" "1.16990137"
 }
-// entity 435
+// entity 434
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113013,7 +113004,7 @@ layer "keepclear"
 "angles" "0 215.141357 0"
 "modelscale" "1.27402556"
 }
-// entity 436
+// entity 435
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113021,7 +113012,7 @@ layer "keepclear"
 "angles" "0 326.089233 0"
 "modelscale" "1.10777187"
 }
-// entity 437
+// entity 436
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113029,7 +113020,7 @@ layer "keepclear"
 "angles" "0 272.816772 0"
 "modelscale" "1.22095227"
 }
-// entity 438
+// entity 437
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113037,7 +113028,7 @@ layer "keepclear"
 "angles" "0 328.552948 0"
 "modelscale" "0.999371707"
 }
-// entity 439
+// entity 438
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113045,7 +113036,7 @@ layer "keepclear"
 "angles" "0 7.24946451 0"
 "modelscale" "0.993445933"
 }
-// entity 440
+// entity 439
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113053,7 +113044,7 @@ layer "keepclear"
 "angles" "0 167.937088 0"
 "modelscale" "1.08845162"
 }
-// entity 441
+// entity 440
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113061,7 +113052,7 @@ layer "keepclear"
 "angles" "0 128.940933 0"
 "modelscale" "1.05464315"
 }
-// entity 442
+// entity 441
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113069,7 +113060,7 @@ layer "keepclear"
 "angles" "0 297.481171 0"
 "modelscale" "0.806096673"
 }
-// entity 443
+// entity 442
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113077,7 +113068,7 @@ layer "keepclear"
 "angles" "0 102.150291 0"
 "modelscale" "1.27039528"
 }
-// entity 444
+// entity 443
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113085,7 +113076,7 @@ layer "keepclear"
 "angles" "0 325.494934 0"
 "modelscale" "1.20805216"
 }
-// entity 445
+// entity 444
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113093,7 +113084,7 @@ layer "keepclear"
 "angles" "0 337.127869 0"
 "modelscale" "0.843316317"
 }
-// entity 446
+// entity 445
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113101,7 +113092,7 @@ layer "keepclear"
 "angles" "0 150.379395 0"
 "modelscale" "1.15111089"
 }
-// entity 447
+// entity 446
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113109,7 +113100,7 @@ layer "keepclear"
 "angles" "0 153.125717 0"
 "modelscale" "0.910951257"
 }
-// entity 448
+// entity 447
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113117,7 +113108,7 @@ layer "keepclear"
 "angles" "0 122.445328 0"
 "modelscale" "0.970211446"
 }
-// entity 449
+// entity 448
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113125,7 +113116,7 @@ layer "keepclear"
 "angles" "0 13.3483658 0"
 "modelscale" "1.26914334"
 }
-// entity 450
+// entity 449
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113133,7 +113124,7 @@ layer "keepclear"
 "angles" "0 10.2617865 0"
 "modelscale" "1.04490662"
 }
-// entity 451
+// entity 450
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113141,7 +113132,7 @@ layer "keepclear"
 "angles" "0 97.8040924 0"
 "modelscale" "0.849385202"
 }
-// entity 452
+// entity 451
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113149,7 +113140,7 @@ layer "keepclear"
 "angles" "0 256.474792 0"
 "modelscale" "1.06895041"
 }
-// entity 453
+// entity 452
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113157,7 +113148,7 @@ layer "keepclear"
 "angles" "0 147.558319 0"
 "modelscale" "1.15377331"
 }
-// entity 454
+// entity 453
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113165,7 +113156,7 @@ layer "keepclear"
 "angles" "0 179.07579 0"
 "modelscale" "1.10084152"
 }
-// entity 455
+// entity 454
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113173,7 +113164,7 @@ layer "keepclear"
 "angles" "0 268.258484 0"
 "modelscale" "1.18485475"
 }
-// entity 456
+// entity 455
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113181,7 +113172,7 @@ layer "keepclear"
 "angles" "0 147.567719 0"
 "modelscale" "1.09252548"
 }
-// entity 457
+// entity 456
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113189,7 +113180,7 @@ layer "keepclear"
 "angles" "0 39.1300316 0"
 "modelscale" "1.29949427"
 }
-// entity 458
+// entity 457
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113197,7 +113188,7 @@ layer "keepclear"
 "angles" "0 288.078949 0"
 "modelscale" "1.10216057"
 }
-// entity 459
+// entity 458
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113205,7 +113196,7 @@ layer "keepclear"
 "angles" "0 185.60611 0"
 "modelscale" "1.24637938"
 }
-// entity 460
+// entity 459
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113213,7 +113204,7 @@ layer "keepclear"
 "angles" "0 86.3864517 0"
 "modelscale" "0.948753953"
 }
-// entity 461
+// entity 460
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113221,7 +113212,7 @@ layer "keepclear"
 "angles" "0 100.786026 0"
 "modelscale" "0.951802611"
 }
-// entity 462
+// entity 461
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_01"
@@ -113229,7 +113220,7 @@ layer "keepclear"
 "angles" "0 76.0188217 0"
 "modelscale" "2.14748812"
 }
-// entity 463
+// entity 462
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -113237,7 +113228,7 @@ layer "keepclear"
 "angles" "0 197.502991 0"
 "modelscale" "1.74975729"
 }
-// entity 464
+// entity 463
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113245,7 +113236,7 @@ layer "keepclear"
 "angles" "0 188.658051 0"
 "modelscale" "1.13323903"
 }
-// entity 465
+// entity 464
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113253,7 +113244,7 @@ layer "keepclear"
 "angles" "0 357.401215 0"
 "modelscale" "1.26202726"
 }
-// entity 466
+// entity 465
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113261,7 +113252,7 @@ layer "keepclear"
 "angles" "0 159.601608 0"
 "modelscale" "0.843964159"
 }
-// entity 467
+// entity 466
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113269,7 +113260,7 @@ layer "keepclear"
 "angles" "0 153.051163 0"
 "modelscale" "0.977308154"
 }
-// entity 468
+// entity 467
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113277,7 +113268,7 @@ layer "keepclear"
 "angles" "0 288.321381 0"
 "modelscale" "1.22008061"
 }
-// entity 469
+// entity 468
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113285,7 +113276,7 @@ layer "keepclear"
 "angles" "0 353.725342 0"
 "modelscale" "0.824211895"
 }
-// entity 470
+// entity 469
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113293,7 +113284,7 @@ layer "keepclear"
 "angles" "0 189.51889 0"
 "modelscale" "1.07063282"
 }
-// entity 471
+// entity 470
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113301,7 +113292,7 @@ layer "keepclear"
 "angles" "0 37.7623367 0"
 "modelscale" "1.05527449"
 }
-// entity 472
+// entity 471
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113309,7 +113300,7 @@ layer "keepclear"
 "angles" "0 281.894867 0"
 "modelscale" "0.891991913"
 }
-// entity 473
+// entity 472
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113317,7 +113308,7 @@ layer "keepclear"
 "angles" "0 36.5886574 0"
 "modelscale" "0.863665521"
 }
-// entity 474
+// entity 473
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113325,7 +113316,7 @@ layer "keepclear"
 "angles" "0 59.9036369 0"
 "modelscale" "0.875354588"
 }
-// entity 475
+// entity 474
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113333,7 +113324,7 @@ layer "keepclear"
 "angles" "0 318.778168 0"
 "modelscale" "0.989507139"
 }
-// entity 476
+// entity 475
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113341,7 +113332,7 @@ layer "keepclear"
 "angles" "0 224.06279 0"
 "modelscale" "1.2974143"
 }
-// entity 477
+// entity 476
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113349,7 +113340,7 @@ layer "keepclear"
 "angles" "0 238.60672 0"
 "modelscale" "1.12116396"
 }
-// entity 478
+// entity 477
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113357,7 +113348,7 @@ layer "keepclear"
 "angles" "0 113.037445 0"
 "modelscale" "1.14249015"
 }
-// entity 479
+// entity 478
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
@@ -113365,7 +113356,7 @@ layer "keepclear"
 "angles" "0 -167.927948 0"
 "modelscale" "4"
 }
-// entity 480
+// entity 479
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
@@ -113373,7 +113364,7 @@ layer "keepclear"
 "angles" "0 192.072 0"
 "modelscale" "4"
 }
-// entity 481
+// entity 480
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
@@ -113381,7 +113372,7 @@ layer "keepclear"
 "angles" "0 192.072 0"
 "modelscale" "4"
 }
-// entity 482
+// entity 481
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
@@ -113389,7 +113380,7 @@ layer "keepclear"
 "angles" "0 192.072 0"
 "modelscale" "4"
 }
-// entity 483
+// entity 482
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
@@ -113397,7 +113388,7 @@ layer "keepclear"
 "angles" "0 192.072 0"
 "modelscale" "4"
 }
-// entity 484
+// entity 483
 {
 "classname" "misc_model"
 "model" "dh_avalanche_sign_01"
@@ -113405,56 +113396,56 @@ layer "keepclear"
 "angles" "0 -167.927948 0"
 "modelscale" "3"
 }
-// entity 485
+// entity 484
 {
 "classname" "misc_model"
 "model" "dh_support_pulley_structure"
 "origin" "1700 -660 266"
 "angles" "0 -37.5 0"
 }
-// entity 486
+// entity 485
 {
 "classname" "misc_model"
 "model" "dh_lift_support_a"
 "origin" "2950 -1620 -3109"
 "angles" "0 -37.5 0"
 }
-// entity 487
+// entity 486
 {
 "classname" "misc_model"
 "model" "dh_lift_support_b"
 "origin" "4300 -2750 -3144.25"
 "angles" "0 -37.5 0"
 }
-// entity 488
+// entity 487
 {
 "classname" "misc_model"
 "model" "dh_cable_car"
 "origin" "2075 -948 -509"
 "angles" "0 -37.5 0"
 }
-// entity 489
+// entity 488
 {
 "classname" "misc_model"
 "model" "dh_cable_car_top_piece"
 "origin" "2075 -948 -445"
 "angles" "0 -37.5 0"
 }
-// entity 490
+// entity 489
 {
 "classname" "misc_model"
 "model" "dh_cable_car"
 "origin" "2575 -1332 -1443"
 "angles" "0 -37.5 4"
 }
-// entity 491
+// entity 490
 {
 "classname" "misc_model"
 "model" "dh_cable_car_top_piece"
 "origin" "2575 -1332 -1379"
 "angles" "0 -37.5 4"
 }
-// entity 492
+// entity 491
 {
 "classname" "misc_model"
 "model" "dh_lift_support_a"
@@ -113462,7 +113453,7 @@ layer "keepclear"
 "angles" "0 12 0"
 "modelscale" "0.600000024"
 }
-// entity 493
+// entity 492
 {
 "classname" "misc_model"
 "model" "dh_lift_support_a"
@@ -113470,7 +113461,7 @@ layer "keepclear"
 "angles" "0 12 0"
 "modelscale" "0.600000024"
 }
-// entity 494
+// entity 493
 {
 "classname" "misc_model"
 "model" "dh_lift_support_a"
@@ -113478,7 +113469,7 @@ layer "keepclear"
 "angles" "0 12 0"
 "modelscale" "0.600000024"
 }
-// entity 495
+// entity 494
 {
 "classname" "misc_model"
 "model" "dh_lift_support_a"
@@ -113486,7 +113477,7 @@ layer "keepclear"
 "angles" "0 12 0"
 "modelscale" "0.600000024"
 }
-// entity 496
+// entity 495
 {
 "classname" "misc_model"
 "model" "dh_lift_support_a"
@@ -113494,7 +113485,7 @@ layer "keepclear"
 "angles" "0 12 0"
 "modelscale" "0.600000024"
 }
-// entity 497
+// entity 496
 {
 "classname" "misc_model"
 "model" "dh_vista_mountain_1_half"
@@ -113502,7 +113493,7 @@ layer "keepclear"
 "angles" "0 270 0"
 "modelscale" "0.800000012"
 }
-// entity 498
+// entity 497
 {
 "classname" "misc_model"
 "model" "dh_vista_mountain_2_half"
@@ -113510,14 +113501,14 @@ layer "keepclear"
 "angles" "0 180 0"
 "modelscale" "0.800000012"
 }
-// entity 499
+// entity 498
 {
 "classname" "misc_model"
 "model" "dh_lift_support_c_bottom"
 "origin" "1625 -600 -3.15427"
 "angles" "0 52.5 0"
 }
-// entity 500
+// entity 499
 {
 "classname" "misc_model"
 "model" "dh_vista_mountain_1_half_flip"
@@ -113525,7 +113516,7 @@ layer "keepclear"
 "angles" "0 270 0"
 "modelscale" "0.699999988"
 }
-// entity 501
+// entity 500
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113533,7 +113524,7 @@ layer "keepclear"
 "angles" "0 62.0554657 0"
 "modelscale" "1.25301671"
 }
-// entity 502
+// entity 501
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113541,7 +113532,7 @@ layer "keepclear"
 "angles" "0 293.522278 0"
 "modelscale" "1.04315996"
 }
-// entity 503
+// entity 502
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113549,7 +113540,7 @@ layer "keepclear"
 "angles" "0 306.344635 0"
 "modelscale" "1.07337773"
 }
-// entity 504
+// entity 503
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113557,7 +113548,7 @@ layer "keepclear"
 "angles" "0 181.190826 0"
 "modelscale" "0.995716631"
 }
-// entity 505
+// entity 504
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113565,7 +113556,7 @@ layer "keepclear"
 "angles" "0 174.118439 0"
 "modelscale" "0.932160318"
 }
-// entity 506
+// entity 505
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113573,7 +113564,7 @@ layer "keepclear"
 "angles" "0 173.449768 0"
 "modelscale" "1.15334678"
 }
-// entity 507
+// entity 506
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113581,7 +113572,7 @@ layer "keepclear"
 "angles" "0 247.696671 0"
 "modelscale" "1.13758886"
 }
-// entity 508
+// entity 507
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113589,7 +113580,7 @@ layer "keepclear"
 "angles" "0 333.419861 0"
 "modelscale" "0.998719811"
 }
-// entity 509
+// entity 508
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113597,7 +113588,7 @@ layer "keepclear"
 "angles" "0 219.178238 0"
 "modelscale" "1.17893004"
 }
-// entity 510
+// entity 509
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113605,7 +113596,7 @@ layer "keepclear"
 "angles" "0 274.283875 0"
 "modelscale" "1.0608511"
 }
-// entity 511
+// entity 510
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113613,7 +113604,7 @@ layer "keepclear"
 "angles" "0 312.077118 0"
 "modelscale" "1.29578567"
 }
-// entity 512
+// entity 511
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113621,7 +113612,7 @@ layer "keepclear"
 "angles" "0 236.100174 0"
 "modelscale" "1.17473149"
 }
-// entity 513
+// entity 512
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113629,7 +113620,7 @@ layer "keepclear"
 "angles" "0 157.092728 0"
 "modelscale" "0.807101727"
 }
-// entity 514
+// entity 513
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113637,7 +113628,7 @@ layer "keepclear"
 "angles" "0 280.546509 0"
 "modelscale" "1.26043797"
 }
-// entity 515
+// entity 514
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113645,7 +113636,7 @@ layer "keepclear"
 "angles" "0 17.7756462 0"
 "modelscale" "1.21591425"
 }
-// entity 516
+// entity 515
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113653,7 +113644,7 @@ layer "keepclear"
 "angles" "0 22.8309021 0"
 "modelscale" "0.971533358"
 }
-// entity 517
+// entity 516
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113661,7 +113652,7 @@ layer "keepclear"
 "angles" "0 39.5864258 0"
 "modelscale" "0.802809596"
 }
-// entity 518
+// entity 517
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113669,7 +113660,7 @@ layer "keepclear"
 "angles" "0 180.920212 0"
 "modelscale" "1.22051167"
 }
-// entity 519
+// entity 518
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113677,7 +113668,7 @@ layer "keepclear"
 "angles" "0 218.324524 0"
 "modelscale" "1.25881708"
 }
-// entity 520
+// entity 519
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113685,7 +113676,7 @@ layer "keepclear"
 "angles" "0 177.765121 0"
 "modelscale" "0.877705991"
 }
-// entity 521
+// entity 520
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113693,7 +113684,7 @@ layer "keepclear"
 "angles" "0 55.4865189 0"
 "modelscale" "1.28510165"
 }
-// entity 522
+// entity 521
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113701,7 +113692,7 @@ layer "keepclear"
 "angles" "0 33.6644096 0"
 "modelscale" "0.897430956"
 }
-// entity 523
+// entity 522
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113709,7 +113700,7 @@ layer "keepclear"
 "angles" "0 358.104462 0"
 "modelscale" "1.00993776"
 }
-// entity 524
+// entity 523
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113717,7 +113708,7 @@ layer "keepclear"
 "angles" "0 321.360107 0"
 "modelscale" "1.13450718"
 }
-// entity 525
+// entity 524
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113725,7 +113716,7 @@ layer "keepclear"
 "angles" "0 149.274826 0"
 "modelscale" "1.1585207"
 }
-// entity 526
+// entity 525
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113733,7 +113724,7 @@ layer "keepclear"
 "angles" "0 359.003296 0"
 "modelscale" "0.907717228"
 }
-// entity 527
+// entity 526
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113741,7 +113732,7 @@ layer "keepclear"
 "angles" "0 242.937988 0"
 "modelscale" "1.10061455"
 }
-// entity 528
+// entity 527
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113749,7 +113740,7 @@ layer "keepclear"
 "angles" "0 242.509232 0"
 "modelscale" "1.09643817"
 }
-// entity 529
+// entity 528
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113757,7 +113748,7 @@ layer "keepclear"
 "angles" "0 317.144775 0"
 "modelscale" "0.923981667"
 }
-// entity 530
+// entity 529
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113765,7 +113756,7 @@ layer "keepclear"
 "angles" "0 71.7876205 0"
 "modelscale" "0.972885489"
 }
-// entity 531
+// entity 530
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113773,7 +113764,7 @@ layer "keepclear"
 "angles" "0 308.735596 0"
 "modelscale" "1.20495808"
 }
-// entity 532
+// entity 531
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113781,7 +113772,7 @@ layer "keepclear"
 "angles" "0 207.010284 0"
 "modelscale" "1.18065619"
 }
-// entity 533
+// entity 532
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113789,7 +113780,7 @@ layer "keepclear"
 "angles" "0 190.562149 0"
 "modelscale" "1.23387098"
 }
-// entity 534
+// entity 533
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113797,7 +113788,7 @@ layer "keepclear"
 "angles" "0 67.4289703 0"
 "modelscale" "0.979995966"
 }
-// entity 535
+// entity 534
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113805,7 +113796,7 @@ layer "keepclear"
 "angles" "0 243.140778 0"
 "modelscale" "0.973894835"
 }
-// entity 536
+// entity 535
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113813,7 +113804,7 @@ layer "keepclear"
 "angles" "0 121.346268 0"
 "modelscale" "1.21727264"
 }
-// entity 537
+// entity 536
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113821,7 +113812,7 @@ layer "keepclear"
 "angles" "0 332.853943 0"
 "modelscale" "0.924130797"
 }
-// entity 538
+// entity 537
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113829,7 +113820,7 @@ layer "keepclear"
 "angles" "0 243.730057 0"
 "modelscale" "1.26565981"
 }
-// entity 539
+// entity 538
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113837,7 +113828,7 @@ layer "keepclear"
 "angles" "0 236.314148 0"
 "modelscale" "0.880799592"
 }
-// entity 540
+// entity 539
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113845,7 +113836,7 @@ layer "keepclear"
 "angles" "0 277.982361 0"
 "modelscale" "0.942264318"
 }
-// entity 541
+// entity 540
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113853,7 +113844,7 @@ layer "keepclear"
 "angles" "0 292.840363 0"
 "modelscale" "0.909054458"
 }
-// entity 542
+// entity 541
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113861,7 +113852,7 @@ layer "keepclear"
 "angles" "0 167.495331 0"
 "modelscale" "0.945021272"
 }
-// entity 543
+// entity 542
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113869,7 +113860,7 @@ layer "keepclear"
 "angles" "0 35.2689781 0"
 "modelscale" "1.11096954"
 }
-// entity 544
+// entity 543
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113877,7 +113868,7 @@ layer "keepclear"
 "angles" "0 162.053604 0"
 "modelscale" "0.961527407"
 }
-// entity 545
+// entity 544
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113885,7 +113876,7 @@ layer "keepclear"
 "angles" "0 87.3816223 0"
 "modelscale" "0.927219331"
 }
-// entity 546
+// entity 545
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113893,7 +113884,7 @@ layer "keepclear"
 "angles" "0 224.590332 0"
 "modelscale" "0.971685767"
 }
-// entity 547
+// entity 546
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113901,7 +113892,7 @@ layer "keepclear"
 "angles" "0 251.538345 0"
 "modelscale" "1.17729008"
 }
-// entity 548
+// entity 547
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113909,7 +113900,7 @@ layer "keepclear"
 "angles" "0 137.452911 0"
 "modelscale" "1.32754505"
 }
-// entity 549
+// entity 548
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113917,7 +113908,7 @@ layer "keepclear"
 "angles" "0 345.978149 0"
 "modelscale" "0.901215434"
 }
-// entity 550
+// entity 549
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113925,7 +113916,7 @@ layer "keepclear"
 "angles" "0 315.3638 0"
 "modelscale" "1.03486538"
 }
-// entity 551
+// entity 550
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113933,7 +113924,7 @@ layer "keepclear"
 "angles" "0 268.353027 0"
 "modelscale" "1.41682291"
 }
-// entity 552
+// entity 551
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113941,7 +113932,7 @@ layer "keepclear"
 "angles" "0 299.822754 0"
 "modelscale" "1.07363474"
 }
-// entity 553
+// entity 552
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113949,7 +113940,7 @@ layer "keepclear"
 "angles" "0 277.59317 0"
 "modelscale" "1.13889885"
 }
-// entity 554
+// entity 553
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113957,7 +113948,7 @@ layer "keepclear"
 "angles" "0 84.2146835 0"
 "modelscale" "1.27885175"
 }
-// entity 555
+// entity 554
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113965,7 +113956,7 @@ layer "keepclear"
 "angles" "0 290.644989 0"
 "modelscale" "1.09148967"
 }
-// entity 556
+// entity 555
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113973,7 +113964,7 @@ layer "keepclear"
 "angles" "0 215.16098 0"
 "modelscale" "1.45961452"
 }
-// entity 557
+// entity 556
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113981,7 +113972,7 @@ layer "keepclear"
 "angles" "0 136.577438 0"
 "modelscale" "1.04607952"
 }
-// entity 558
+// entity 557
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -113989,7 +113980,7 @@ layer "keepclear"
 "angles" "0 199.451447 0"
 "modelscale" "0.959276319"
 }
-// entity 559
+// entity 558
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -113997,7 +113988,7 @@ layer "keepclear"
 "angles" "0 130.138489 0"
 "modelscale" "1.04614186"
 }
-// entity 560
+// entity 559
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114005,7 +113996,7 @@ layer "keepclear"
 "angles" "0 296.878998 0"
 "modelscale" "1.20813942"
 }
-// entity 561
+// entity 560
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114013,7 +114004,7 @@ layer "keepclear"
 "angles" "0 176.445068 0"
 "modelscale" "1.46471953"
 }
-// entity 562
+// entity 561
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114021,7 +114012,7 @@ layer "keepclear"
 "angles" "0 347.268005 0"
 "modelscale" "1.27775168"
 }
-// entity 563
+// entity 562
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114029,7 +114020,7 @@ layer "keepclear"
 "angles" "0 197.985367 0"
 "modelscale" "1.06079578"
 }
-// entity 564
+// entity 563
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114037,7 +114028,7 @@ layer "keepclear"
 "angles" "0 79.3280487 0"
 "modelscale" "1.35927916"
 }
-// entity 565
+// entity 564
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114045,7 +114036,7 @@ layer "keepclear"
 "angles" "0 248.083618 0"
 "modelscale" "0.965992153"
 }
-// entity 566
+// entity 565
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114053,7 +114044,7 @@ layer "keepclear"
 "angles" "0 262.764038 0"
 "modelscale" "1.46415401"
 }
-// entity 567
+// entity 566
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114061,7 +114052,7 @@ layer "keepclear"
 "angles" "0 279.18927 0"
 "modelscale" "1.2281971"
 }
-// entity 568
+// entity 567
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114069,7 +114060,7 @@ layer "keepclear"
 "angles" "0 90.0533142 0"
 "modelscale" "1.44057512"
 }
-// entity 569
+// entity 568
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114077,7 +114068,7 @@ layer "keepclear"
 "angles" "0 91.5486526 0"
 "modelscale" "0.911034763"
 }
-// entity 570
+// entity 569
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114085,7 +114076,7 @@ layer "keepclear"
 "angles" "0 99.1367874 0"
 "modelscale" "1.40315008"
 }
-// entity 571
+// entity 570
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114093,7 +114084,7 @@ layer "keepclear"
 "angles" "0 288.255157 0"
 "modelscale" "1.25004625"
 }
-// entity 572
+// entity 571
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114101,7 +114092,7 @@ layer "keepclear"
 "angles" "0 163.997375 0"
 "modelscale" "1.20050836"
 }
-// entity 573
+// entity 572
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114109,7 +114100,7 @@ layer "keepclear"
 "angles" "0 167.063446 0"
 "modelscale" "1.2513746"
 }
-// entity 574
+// entity 573
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114117,7 +114108,7 @@ layer "keepclear"
 "angles" "0 345.104767 0"
 "modelscale" "1.19548035"
 }
-// entity 575
+// entity 574
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114125,7 +114116,7 @@ layer "keepclear"
 "angles" "0 31.0302582 0"
 "modelscale" "1.20919037"
 }
-// entity 576
+// entity 575
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114133,7 +114124,7 @@ layer "keepclear"
 "angles" "0 1.16649854 0"
 "modelscale" "1.41341114"
 }
-// entity 577
+// entity 576
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114141,7 +114132,7 @@ layer "keepclear"
 "angles" "0 311.598236 0"
 "modelscale" "1.29892612"
 }
-// entity 578
+// entity 577
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114149,7 +114140,7 @@ layer "keepclear"
 "angles" "0 104.710823 0"
 "modelscale" "1.34777176"
 }
-// entity 579
+// entity 578
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114157,7 +114148,7 @@ layer "keepclear"
 "angles" "0 5.91942978 0"
 "modelscale" "1.16724622"
 }
-// entity 580
+// entity 579
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114165,7 +114156,7 @@ layer "keepclear"
 "angles" "0 167.807343 0"
 "modelscale" "1.23259568"
 }
-// entity 581
+// entity 580
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114173,7 +114164,7 @@ layer "keepclear"
 "angles" "0 289.832031 0"
 "modelscale" "1.42797542"
 }
-// entity 582
+// entity 581
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114181,7 +114172,7 @@ layer "keepclear"
 "angles" "0 110.741882 0"
 "modelscale" "1.09716022"
 }
-// entity 583
+// entity 582
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114189,7 +114180,7 @@ layer "keepclear"
 "angles" "0 158.487152 0"
 "modelscale" "1.44412518"
 }
-// entity 584
+// entity 583
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114197,7 +114188,7 @@ layer "keepclear"
 "angles" "0 139.830231 0"
 "modelscale" "1.36047399"
 }
-// entity 585
+// entity 584
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114205,7 +114196,7 @@ layer "keepclear"
 "angles" "0 116.440025 0"
 "modelscale" "1.49209452"
 }
-// entity 586
+// entity 585
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114213,7 +114204,7 @@ layer "keepclear"
 "angles" "0 309.523621 0"
 "modelscale" "1.02678061"
 }
-// entity 587
+// entity 586
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114221,7 +114212,7 @@ layer "keepclear"
 "angles" "0 278.732635 0"
 "modelscale" "1.41754043"
 }
-// entity 588
+// entity 587
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114229,7 +114220,7 @@ layer "keepclear"
 "angles" "0 9.3201952 0"
 "modelscale" "1.28847051"
 }
-// entity 589
+// entity 588
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114237,7 +114228,7 @@ layer "keepclear"
 "angles" "0 150.001816 0"
 "modelscale" "0.967501521"
 }
-// entity 590
+// entity 589
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114245,7 +114236,7 @@ layer "keepclear"
 "angles" "0 330.502594 0"
 "modelscale" "1.38681579"
 }
-// entity 591
+// entity 590
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114253,7 +114244,7 @@ layer "keepclear"
 "angles" "0 206.842239 0"
 "modelscale" "1.33933699"
 }
-// entity 592
+// entity 591
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114261,7 +114252,7 @@ layer "keepclear"
 "angles" "0 169.636841 0"
 "modelscale" "0.992189527"
 }
-// entity 593
+// entity 592
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114269,7 +114260,7 @@ layer "keepclear"
 "angles" "0 60.2595711 0"
 "modelscale" "1.24724245"
 }
-// entity 594
+// entity 593
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114277,7 +114268,7 @@ layer "keepclear"
 "angles" "0 313.124359 0"
 "modelscale" "1.05082023"
 }
-// entity 595
+// entity 594
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114285,7 +114276,7 @@ layer "keepclear"
 "angles" "0 322.291718 0"
 "modelscale" "1.19538438"
 }
-// entity 596
+// entity 595
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114293,7 +114284,7 @@ layer "keepclear"
 "angles" "0 18.4347534 0"
 "modelscale" "0.988870502"
 }
-// entity 597
+// entity 596
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114301,7 +114292,7 @@ layer "keepclear"
 "angles" "0 152.500702 0"
 "modelscale" "0.942970753"
 }
-// entity 598
+// entity 597
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114309,7 +114300,7 @@ layer "keepclear"
 "angles" "0 74.7408142 0"
 "modelscale" "1.42456794"
 }
-// entity 599
+// entity 598
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114317,7 +114308,7 @@ layer "keepclear"
 "angles" "0 244.586975 0"
 "modelscale" "1.48002279"
 }
-// entity 600
+// entity 599
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114325,7 +114316,7 @@ layer "keepclear"
 "angles" "0 228.034729 0"
 "modelscale" "1.26200604"
 }
-// entity 601
+// entity 600
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114333,7 +114324,7 @@ layer "keepclear"
 "angles" "0 139.910721 0"
 "modelscale" "1.03269553"
 }
-// entity 602
+// entity 601
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114341,7 +114332,7 @@ layer "keepclear"
 "angles" "0 11.7056961 0"
 "modelscale" "1.35477924"
 }
-// entity 603
+// entity 602
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114349,7 +114340,7 @@ layer "keepclear"
 "angles" "0 42.4143524 0"
 "modelscale" "1.46163654"
 }
-// entity 604
+// entity 603
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114357,7 +114348,7 @@ layer "keepclear"
 "angles" "0 32.3985329 0"
 "modelscale" "0.944045186"
 }
-// entity 605
+// entity 604
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114365,7 +114356,7 @@ layer "keepclear"
 "angles" "0 82.6797409 0"
 "modelscale" "1.18323505"
 }
-// entity 606
+// entity 605
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114373,7 +114364,7 @@ layer "keepclear"
 "angles" "0 108.646591 0"
 "modelscale" "0.965782642"
 }
-// entity 607
+// entity 606
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114381,7 +114372,7 @@ layer "keepclear"
 "angles" "0 98.9874725 0"
 "modelscale" "1.37410998"
 }
-// entity 608
+// entity 607
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114389,7 +114380,7 @@ layer "keepclear"
 "angles" "0 309.122894 0"
 "modelscale" "1.20772707"
 }
-// entity 609
+// entity 608
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114397,7 +114388,7 @@ layer "keepclear"
 "angles" "0 269.950012 0"
 "modelscale" "0.914157987"
 }
-// entity 610
+// entity 609
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114405,7 +114396,7 @@ layer "keepclear"
 "angles" "0 107.349915 0"
 "modelscale" "1.32796299"
 }
-// entity 611
+// entity 610
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114413,7 +114404,7 @@ layer "keepclear"
 "angles" "0 267.208069 0"
 "modelscale" "1.20800853"
 }
-// entity 612
+// entity 611
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114421,7 +114412,7 @@ layer "keepclear"
 "angles" "0 109.094704 0"
 "modelscale" "1.49489594"
 }
-// entity 613
+// entity 612
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114429,7 +114420,7 @@ layer "keepclear"
 "angles" "0 0.368647993 0"
 "modelscale" "1.17370152"
 }
-// entity 614
+// entity 613
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114437,7 +114428,7 @@ layer "keepclear"
 "angles" "0 17.8042545 0"
 "modelscale" "1.1208626"
 }
-// entity 615
+// entity 614
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114445,7 +114436,7 @@ layer "keepclear"
 "angles" "0 142.454468 0"
 "modelscale" "1.28814554"
 }
-// entity 616
+// entity 615
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114453,7 +114444,7 @@ layer "keepclear"
 "angles" "0 211.81575 0"
 "modelscale" "1.2659328"
 }
-// entity 617
+// entity 616
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114461,7 +114452,7 @@ layer "keepclear"
 "angles" "0 287.592804 0"
 "modelscale" "1.29291117"
 }
-// entity 618
+// entity 617
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114469,7 +114460,7 @@ layer "keepclear"
 "angles" "0 26.544281 0"
 "modelscale" "1.44176328"
 }
-// entity 619
+// entity 618
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114477,7 +114468,7 @@ layer "keepclear"
 "angles" "0 119.349396 0"
 "modelscale" "1.05108976"
 }
-// entity 620
+// entity 619
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114485,7 +114476,7 @@ layer "keepclear"
 "angles" "0 335.736053 0"
 "modelscale" "1.44127667"
 }
-// entity 621
+// entity 620
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114493,7 +114484,7 @@ layer "keepclear"
 "angles" "0 106.500229 0"
 "modelscale" "1.32981086"
 }
-// entity 622
+// entity 621
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114501,7 +114492,7 @@ layer "keepclear"
 "angles" "0 184.858429 0"
 "modelscale" "1.1340152"
 }
-// entity 623
+// entity 622
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114509,7 +114500,7 @@ layer "keepclear"
 "angles" "0 164.157318 0"
 "modelscale" "1.48521733"
 }
-// entity 624
+// entity 623
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114517,7 +114508,7 @@ layer "keepclear"
 "angles" "0 303.46106 0"
 "modelscale" "1.18812466"
 }
-// entity 625
+// entity 624
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114525,7 +114516,7 @@ layer "keepclear"
 "angles" "0 259.329041 0"
 "modelscale" "1.17311621"
 }
-// entity 626
+// entity 625
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114533,7 +114524,7 @@ layer "keepclear"
 "angles" "0 36.2323227 0"
 "modelscale" "1.28094602"
 }
-// entity 627
+// entity 626
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114541,7 +114532,7 @@ layer "keepclear"
 "angles" "0 328.335388 0"
 "modelscale" "1.45313811"
 }
-// entity 628
+// entity 627
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114549,7 +114540,7 @@ layer "keepclear"
 "angles" "0 353.36673 0"
 "modelscale" "1.34527767"
 }
-// entity 629
+// entity 628
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114557,7 +114548,7 @@ layer "keepclear"
 "angles" "0 269.450592 0"
 "modelscale" "1.39081824"
 }
-// entity 630
+// entity 629
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114565,7 +114556,7 @@ layer "keepclear"
 "angles" "0 317.431549 0"
 "modelscale" "1.18596458"
 }
-// entity 631
+// entity 630
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114573,7 +114564,7 @@ layer "keepclear"
 "angles" "0 355.547241 0"
 "modelscale" "1.33578026"
 }
-// entity 632
+// entity 631
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114581,7 +114572,7 @@ layer "keepclear"
 "angles" "0 120.299042 0"
 "modelscale" "0.971556067"
 }
-// entity 633
+// entity 632
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114589,7 +114580,7 @@ layer "keepclear"
 "angles" "0 0.808550417 0"
 "modelscale" "1.07362807"
 }
-// entity 634
+// entity 633
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114597,7 +114588,7 @@ layer "keepclear"
 "angles" "0 0.805757523 0"
 "modelscale" "1.23919284"
 }
-// entity 635
+// entity 634
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114605,7 +114596,7 @@ layer "keepclear"
 "angles" "0 339.861664 0"
 "modelscale" "1.4648329"
 }
-// entity 636
+// entity 635
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114613,7 +114604,7 @@ layer "keepclear"
 "angles" "0 92.7590332 0"
 "modelscale" "0.930334985"
 }
-// entity 637
+// entity 636
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114621,7 +114612,7 @@ layer "keepclear"
 "angles" "0 57.952446 0"
 "modelscale" "1.13158572"
 }
-// entity 638
+// entity 637
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114629,7 +114620,7 @@ layer "keepclear"
 "angles" "0 17.7828808 0"
 "modelscale" "0.979919553"
 }
-// entity 639
+// entity 638
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114637,7 +114628,7 @@ layer "keepclear"
 "angles" "0 114.195328 0"
 "modelscale" "1.35055113"
 }
-// entity 640
+// entity 639
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114645,7 +114636,7 @@ layer "keepclear"
 "angles" "0 193.598175 0"
 "modelscale" "1.1201092"
 }
-// entity 641
+// entity 640
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114653,7 +114644,7 @@ layer "keepclear"
 "angles" "0 246.28923 0"
 "modelscale" "1.33316636"
 }
-// entity 642
+// entity 641
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114661,7 +114652,7 @@ layer "keepclear"
 "angles" "0 214.584457 0"
 "modelscale" "1.48060656"
 }
-// entity 643
+// entity 642
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114669,7 +114660,7 @@ layer "keepclear"
 "angles" "0 352.134674 0"
 "modelscale" "1.49915147"
 }
-// entity 644
+// entity 643
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114677,7 +114668,7 @@ layer "keepclear"
 "angles" "0 100.712135 0"
 "modelscale" "1.17849267"
 }
-// entity 645
+// entity 644
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114685,7 +114676,7 @@ layer "keepclear"
 "angles" "0 288.550842 0"
 "modelscale" "1.29732931"
 }
-// entity 646
+// entity 645
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114693,7 +114684,7 @@ layer "keepclear"
 "angles" "0 334.421509 0"
 "modelscale" "1.0680331"
 }
-// entity 647
+// entity 646
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114701,7 +114692,7 @@ layer "keepclear"
 "angles" "0 249.841675 0"
 "modelscale" "1.07055509"
 }
-// entity 648
+// entity 647
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114709,7 +114700,7 @@ layer "keepclear"
 "angles" "0 73.5877533 0"
 "modelscale" "1.14262843"
 }
-// entity 649
+// entity 648
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114717,7 +114708,7 @@ layer "keepclear"
 "angles" "0 153.124695 0"
 "modelscale" "1.35577404"
 }
-// entity 650
+// entity 649
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114725,7 +114716,7 @@ layer "keepclear"
 "angles" "0 183.515686 0"
 "modelscale" "0.933643341"
 }
-// entity 651
+// entity 650
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114733,7 +114724,7 @@ layer "keepclear"
 "angles" "0 222.341095 0"
 "modelscale" "1.4425776"
 }
-// entity 652
+// entity 651
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114741,7 +114732,7 @@ layer "keepclear"
 "angles" "0 338.529266 0"
 "modelscale" "1.2962718"
 }
-// entity 653
+// entity 652
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114749,7 +114740,7 @@ layer "keepclear"
 "angles" "0 223.663239 0"
 "modelscale" "1.27155292"
 }
-// entity 654
+// entity 653
 {
 "classname" "misc_model"
 "model" "mlv/foliage_tree_pine_snow_tall"
@@ -114757,7 +114748,7 @@ layer "keepclear"
 "angles" "0 113.595749 0"
 "modelscale" "1.14679825"
 }
-// entity 655
+// entity 654
 {
 "classname" "misc_model"
 "model" "dh_foliage_tree_snow_covered_2"
@@ -114765,7 +114756,7 @@ layer "keepclear"
 "angles" "0 127.546242 0"
 "modelscale" "1.26417542"
 }
-// entity 656
+// entity 655
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -114773,7 +114764,7 @@ layer "keepclear"
 "angles" "0 194.762665 0"
 "modelscale" "0.700061202"
 }
-// entity 657
+// entity 656
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_01"
@@ -114781,7 +114772,7 @@ layer "keepclear"
 "angles" "0 251.77948 0"
 "modelscale" "1.19454145"
 }
-// entity 658
+// entity 657
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_03"
@@ -114789,7 +114780,7 @@ layer "keepclear"
 "angles" "0 153.262695 0"
 "modelscale" "1.03653097"
 }
-// entity 659
+// entity 658
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -114797,7 +114788,7 @@ layer "keepclear"
 "angles" "0 233.962387 0"
 "modelscale" "0.767019212"
 }
-// entity 660
+// entity 659
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_01"
@@ -114805,7 +114796,7 @@ layer "keepclear"
 "angles" "0 305.942383 0"
 "modelscale" "1.19843578"
 }
-// entity 661
+// entity 660
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cover_boulder"
@@ -114813,7 +114804,7 @@ layer "keepclear"
 "angles" "0 280.215698 0"
 "modelscale" "0.738810182"
 }
-// entity 662
+// entity 661
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_02"
@@ -114821,7 +114812,7 @@ layer "keepclear"
 "angles" "0 259.047394 0"
 "modelscale" "0.704249263"
 }
-// entity 663
+// entity 662
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cluster_02"
@@ -114829,7 +114820,7 @@ layer "keepclear"
 "angles" "0 3.92896461 0"
 "modelscale" "1.17983198"
 }
-// entity 664
+// entity 663
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -114837,7 +114828,7 @@ layer "keepclear"
 "angles" "0 251.754181 0"
 "modelscale" "1.08754086"
 }
-// entity 665
+// entity 664
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large"
@@ -114845,7 +114836,7 @@ layer "keepclear"
 "angles" "0 258.564423 0"
 "modelscale" "1.22600746"
 }
-// entity 666
+// entity 665
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -114853,7 +114844,7 @@ layer "keepclear"
 "angles" "0 89.3798141 0"
 "modelscale" "0.985420942"
 }
-// entity 667
+// entity 666
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large_02"
@@ -114861,7 +114852,7 @@ layer "keepclear"
 "angles" "0 336.883911 0"
 "modelscale" "1.07744539"
 }
-// entity 668
+// entity 667
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -114869,7 +114860,7 @@ layer "keepclear"
 "angles" "0 247.400452 0"
 "modelscale" "0.927167058"
 }
-// entity 669
+// entity 668
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -114877,7 +114868,7 @@ layer "keepclear"
 "angles" "0 290.119995 0"
 "modelscale" "1.38341808"
 }
-// entity 670
+// entity 669
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -114885,7 +114876,7 @@ layer "keepclear"
 "angles" "0 151.693298 0"
 "modelscale" "1.33327961"
 }
-// entity 671
+// entity 670
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -114893,7 +114884,7 @@ layer "keepclear"
 "angles" "0 47.1545563 0"
 "modelscale" "1.09962499"
 }
-// entity 672
+// entity 671
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_small"
@@ -114901,1260 +114892,1260 @@ layer "keepclear"
 "angles" "0 109.787865 0"
 "modelscale" "1.1971761"
 }
-// entity 673
+// entity 672
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_b"
 "origin" "-25.382 -1389.18 3.10052"
 "angles" "0 141.965134 0"
 }
-// entity 674
+// entity 673
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "1069.34 -1276.93 1.16691"
 "angles" "0 196.568314 0"
 }
-// entity 675
+// entity 674
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "-422.172 -1219.14 -5.33044"
 "angles" "0 97.4562454 0"
 }
-// entity 676
+// entity 675
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_c"
 "origin" "-823.436 -1192.48 3.99289"
 "angles" "0 274.167816 0"
 }
-// entity 677
+// entity 676
 {
 "classname" "misc_model"
 "model" "dh_trail_marker_a"
 "origin" "709.156 -1273.92 -0.884225"
 "angles" "0 262.045715 0"
 }
-// entity 678
+// entity 677
 {
 "classname" "misc_model"
 "model" "dh_avalanche_sign_01"
 "origin" "-500 -1540 0"
 "angles" "0 90 0"
 }
-// entity 679
+// entity 678
 {
 "classname" "misc_model"
 "model" "dh_danger_sign_02"
 "origin" "-100 -1700 0"
 "angles" "0 90 0"
 }
-// entity 680
+// entity 679
 {
 "classname" "misc_model"
 "model" "dh_avalanche_sign_02"
 "origin" "300 -1740 0"
 "angles" "0 90 0"
 }
-// entity 681
+// entity 680
 {
 "classname" "misc_model"
 "model" "dh_danger_sign_04"
 "origin" "750 -1640 0.75"
 "angles" "0 100 0"
 }
-// entity 682
+// entity 681
 {
 "classname" "misc_model"
 "model" "dh_danger_sign_08"
 "origin" "1150 -1380 0"
 "angles" "0 120 0"
 }
-// entity 683
+// entity 682
 {
 "classname" "misc_model"
 "model" "dh_avalanche_sign_01"
 "origin" "-850 -1400 0.95907"
 "angles" "0 70 0"
 }
-// entity 684
+// entity 683
 {
 "classname" "misc_model"
 "model" "dh_vista_mountain_2_half"
 "origin" "-6500 -16000 -2519.99"
 "angles" "0 0 0"
 }
-// entity 685
+// entity 684
 {
 "classname" "misc_model"
 "model" "dh_vista_mountain_2_flip_half"
 "origin" "6500 -15500 -93.593"
 "angles" "0 0 0"
 }
-// entity 686
+// entity 685
 {
 "classname" "misc_model"
 "model" "dh_vista_mountain_2_half"
 "origin" "14500 -9000 -3235.34"
 "angles" "0 90 0"
 }
-// entity 687
+// entity 686
 {
 "classname" "node_pathnode"
 "origin" "-1344 64 -26.4"
 }
-// entity 688
+// entity 687
 {
 "classname" "node_pathnode"
 "origin" "-1216 -192 -20.5"
 }
-// entity 689
+// entity 688
 {
 "classname" "node_pathnode"
 "origin" "-1216 -64 -18.9"
 }
-// entity 690
+// entity 689
 {
 "classname" "node_pathnode"
 "origin" "-1216 64 -16.2"
 }
-// entity 691
+// entity 690
 {
 "classname" "node_pathnode"
 "origin" "-1216 192 0.3"
 }
-// entity 692
+// entity 691
 {
 "classname" "node_pathnode"
 "origin" "-1216 448 14"
 }
-// entity 693
+// entity 692
 {
 "classname" "node_pathnode"
 "origin" "-1216 576 14"
 }
-// entity 694
+// entity 693
 {
 "classname" "node_pathnode"
 "origin" "-1088 -320 -6.4"
 }
-// entity 695
+// entity 694
 {
 "classname" "node_pathnode"
 "origin" "-1088 -192 -7.6"
 }
-// entity 696
+// entity 695
 {
 "classname" "node_pathnode"
 "origin" "-1088 -64 -6.2"
 }
-// entity 697
+// entity 696
 {
 "classname" "node_pathnode"
 "origin" "-1088 64 -4.7"
 }
-// entity 698
+// entity 697
 {
 "classname" "node_pathnode"
 "origin" "-1088 192 3.4"
 }
-// entity 699
+// entity 698
 {
 "classname" "node_pathnode"
 "origin" "-1088 448 14"
 }
-// entity 700
+// entity 699
 {
 "classname" "node_pathnode"
 "origin" "-1088 576 14"
 }
-// entity 701
+// entity 700
 {
 "classname" "node_pathnode"
 "origin" "-960 -448 3.7"
 }
-// entity 702
+// entity 701
 {
 "classname" "node_pathnode"
 "origin" "-960 -64 1.6"
 }
-// entity 703
+// entity 702
 {
 "classname" "node_pathnode"
 "origin" "-960 64 1.7"
 }
-// entity 704
+// entity 703
 {
 "classname" "node_pathnode"
 "origin" "-960 192 5.4"
 }
-// entity 705
+// entity 704
 {
 "classname" "node_pathnode"
 "origin" "-960 320 11.8"
 }
-// entity 706
+// entity 705
 {
 "classname" "node_pathnode"
 "origin" "-832 -448 3.9"
 }
-// entity 707
+// entity 706
 {
 "classname" "node_pathnode"
 "origin" "-832 -64 1.8"
 }
-// entity 708
+// entity 707
 {
 "classname" "node_pathnode"
 "origin" "-832 64 2"
 }
-// entity 709
+// entity 708
 {
 "classname" "node_pathnode"
 "origin" "-832 192 4.4"
 }
-// entity 710
+// entity 709
 {
 "classname" "node_pathnode"
 "origin" "-832 320 10.6"
 }
-// entity 711
+// entity 710
 {
 "classname" "node_pathnode"
 "origin" "-832 448 10.9"
 }
-// entity 712
+// entity 711
 {
 "classname" "node_pathnode"
 "origin" "-832 576 11.2"
 }
-// entity 713
+// entity 712
 {
 "classname" "node_pathnode"
 "origin" "-832 704 11.9"
 }
-// entity 714
+// entity 713
 {
 "classname" "node_pathnode"
 "origin" "-704 -576 3.5"
 }
-// entity 715
+// entity 714
 {
 "classname" "node_pathnode"
 "origin" "-704 -320 6.5"
 }
-// entity 716
+// entity 715
 {
 "classname" "node_pathnode"
 "origin" "-704 -192 6.5"
 }
-// entity 717
+// entity 716
 {
 "classname" "node_pathnode"
 "origin" "-704 -64 6.5"
 }
-// entity 718
+// entity 717
 {
 "classname" "node_pathnode"
 "origin" "-704 64 6.5"
 }
-// entity 719
+// entity 718
 {
 "classname" "node_pathnode"
 "origin" "-704 192 5.7"
 }
-// entity 720
+// entity 719
 {
 "classname" "node_pathnode"
 "origin" "-704 320 4"
 }
-// entity 721
+// entity 720
 {
 "classname" "node_pathnode"
 "origin" "-704 448 4"
 }
-// entity 722
+// entity 721
 {
 "classname" "node_pathnode"
 "origin" "-704 576 5.4"
 }
-// entity 723
+// entity 722
 {
 "classname" "node_pathnode"
 "origin" "-704 704 8.5"
 }
-// entity 724
+// entity 723
 {
 "classname" "node_pathnode"
 "origin" "-704 832 6.5"
 }
-// entity 725
+// entity 724
 {
 "classname" "node_pathnode"
 "origin" "-576 -576 3.4"
 }
-// entity 726
+// entity 725
 {
 "classname" "node_pathnode"
 "origin" "-576 -320 6.5"
 }
-// entity 727
+// entity 726
 {
 "classname" "node_pathnode"
 "origin" "-576 -192 6.5"
 }
-// entity 728
+// entity 727
 {
 "classname" "node_pathnode"
 "origin" "-576 -64 6.5"
 }
-// entity 729
+// entity 728
 {
 "classname" "node_pathnode"
 "origin" "-576 64 6.5"
 }
-// entity 730
+// entity 729
 {
 "classname" "node_pathnode"
 "origin" "-576 192 4"
 }
-// entity 731
+// entity 730
 {
 "classname" "node_pathnode"
 "origin" "-576 320 4"
 }
-// entity 732
+// entity 731
 {
 "classname" "node_pathnode"
 "origin" "-576 448 4"
 }
-// entity 733
+// entity 732
 {
 "classname" "node_pathnode"
 "origin" "-576 576 1.4"
 }
-// entity 734
+// entity 733
 {
 "classname" "node_pathnode"
 "origin" "-576 704 2"
 }
-// entity 735
+// entity 734
 {
 "classname" "node_pathnode"
 "origin" "-576 832 1.4"
 }
-// entity 736
+// entity 735
 {
 "classname" "node_pathnode"
 "origin" "-448 -576 3.6"
 }
-// entity 737
+// entity 736
 {
 "classname" "node_pathnode"
 "origin" "-448 -448 3.5"
 }
-// entity 738
+// entity 737
 {
 "classname" "node_pathnode"
 "origin" "-448 -320 6.5"
 }
-// entity 739
+// entity 738
 {
 "classname" "node_pathnode"
 "origin" "-448 -192 6.5"
 }
-// entity 740
+// entity 739
 {
 "classname" "node_pathnode"
 "origin" "-448 -64 6.5"
 }
-// entity 741
+// entity 740
 {
 "classname" "node_pathnode"
 "origin" "-448 64 6.5"
 }
-// entity 742
+// entity 741
 {
 "classname" "node_pathnode"
 "origin" "-448 192 4.9"
 }
-// entity 743
+// entity 742
 {
 "classname" "node_pathnode"
 "origin" "-448 320 3.5"
 }
-// entity 744
+// entity 743
 {
 "classname" "node_pathnode"
 "origin" "-448 448 3.5"
 }
-// entity 745
+// entity 744
 {
 "classname" "node_pathnode"
 "origin" "-448 576 5"
 }
-// entity 746
+// entity 745
 {
 "classname" "node_pathnode"
 "origin" "-448 704 3.5"
 }
-// entity 747
+// entity 746
 {
 "classname" "node_pathnode"
 "origin" "-448 832 -2.1"
 }
-// entity 748
+// entity 747
 {
 "classname" "node_pathnode"
 "origin" "-320 -704 5.4"
 }
-// entity 749
+// entity 748
 {
 "classname" "node_pathnode"
 "origin" "-320 -576 3.5"
 }
-// entity 750
+// entity 749
 {
 "classname" "node_pathnode"
 "origin" "-320 -448 3.5"
 }
-// entity 751
+// entity 750
 {
 "classname" "node_pathnode"
 "origin" "-320 -320 6.5"
 }
-// entity 752
+// entity 751
 {
 "classname" "node_pathnode"
 "origin" "-320 -192 6.5"
 }
-// entity 753
+// entity 752
 {
 "classname" "node_pathnode"
 "origin" "-320 -64 6.5"
 }
-// entity 754
+// entity 753
 {
 "classname" "node_pathnode"
 "origin" "-320 64 6.5"
 }
-// entity 755
+// entity 754
 {
 "classname" "node_pathnode"
 "origin" "-320 192 4.3"
 }
-// entity 756
+// entity 755
 {
 "classname" "node_pathnode"
 "origin" "-320 320 3.5"
 }
-// entity 757
+// entity 756
 {
 "classname" "node_pathnode"
 "origin" "-320 448 3.5"
 }
-// entity 758
+// entity 757
 {
 "classname" "node_pathnode"
 "origin" "-320 576 4.5"
 }
-// entity 759
+// entity 758
 {
 "classname" "node_pathnode"
 "origin" "-320 704 1.1"
 }
-// entity 760
+// entity 759
 {
 "classname" "node_pathnode"
 "origin" "-320 832 -2.3"
 }
-// entity 761
+// entity 760
 {
 "classname" "node_pathnode"
 "origin" "-192 -704 1.9"
 }
-// entity 762
+// entity 761
 {
 "classname" "node_pathnode"
 "origin" "-192 -576 3.1"
 }
-// entity 763
+// entity 762
 {
 "classname" "node_pathnode"
 "origin" "-192 -320 6.5"
 }
-// entity 764
+// entity 763
 {
 "classname" "node_pathnode"
 "origin" "-192 -192 6.5"
 }
-// entity 765
+// entity 764
 {
 "classname" "node_pathnode"
 "origin" "-192 -64 6.5"
 }
-// entity 766
+// entity 765
 {
 "classname" "node_pathnode"
 "origin" "-192 64 6.5"
 }
-// entity 767
+// entity 766
 {
 "classname" "node_pathnode"
 "origin" "-192 320 3.5"
 }
-// entity 768
+// entity 767
 {
 "classname" "node_pathnode"
 "origin" "-192 448 3.5"
 }
-// entity 769
+// entity 768
 {
 "classname" "node_pathnode"
 "origin" "-192 576 -1.5"
 }
-// entity 770
+// entity 769
 {
 "classname" "node_pathnode"
 "origin" "-192 704 -2.4"
 }
-// entity 771
+// entity 770
 {
 "classname" "node_pathnode"
 "origin" "-192 832 -1.1"
 }
-// entity 772
+// entity 771
 {
 "classname" "node_pathnode"
 "origin" "-64 -704 6.2"
 }
-// entity 773
+// entity 772
 {
 "classname" "node_pathnode"
 "origin" "-64 -576 3.3"
 }
-// entity 774
+// entity 773
 {
 "classname" "node_pathnode"
 "origin" "-64 -448 3.5"
 }
-// entity 775
+// entity 774
 {
 "classname" "node_pathnode"
 "origin" "-64 -320 3.5"
 }
-// entity 776
+// entity 775
 {
 "classname" "node_pathnode"
 "origin" "-64 -192 3.5"
 }
-// entity 777
+// entity 776
 {
 "classname" "node_pathnode"
 "origin" "-64 -64 3.5"
 }
-// entity 778
+// entity 777
 {
 "classname" "node_pathnode"
 "origin" "-64 64 3.8"
 }
-// entity 779
+// entity 778
 {
 "classname" "node_pathnode"
 "origin" "-64 192 10.2"
 }
-// entity 780
+// entity 779
 {
 "classname" "node_pathnode"
 "origin" "-64 320 11.5"
 }
-// entity 781
+// entity 780
 {
 "classname" "node_pathnode"
 "origin" "-64 448 11.5"
 }
-// entity 782
+// entity 781
 {
 "classname" "node_pathnode"
 "origin" "-64 576 8.9"
 }
-// entity 783
+// entity 782
 {
 "classname" "node_pathnode"
 "origin" "-64 704 10.5"
 }
-// entity 784
+// entity 783
 {
 "classname" "node_pathnode"
 "origin" "-64 832 8.2"
 }
-// entity 785
+// entity 784
 {
 "classname" "node_pathnode"
 "origin" "64 -704 8.4"
 }
-// entity 786
+// entity 785
 {
 "classname" "node_pathnode"
 "origin" "64 -576 3.4"
 }
-// entity 787
+// entity 786
 {
 "classname" "node_pathnode"
 "origin" "64 -448 3.5"
 }
-// entity 788
+// entity 787
 {
 "classname" "node_pathnode"
 "origin" "64 -320 3.5"
 }
-// entity 789
+// entity 788
 {
 "classname" "node_pathnode"
 "origin" "64 -192 3.5"
 }
-// entity 790
+// entity 789
 {
 "classname" "node_pathnode"
 "origin" "64 -64 3.5"
 }
-// entity 791
+// entity 790
 {
 "classname" "node_pathnode"
 "origin" "64 64 8.2"
 }
-// entity 792
+// entity 791
 {
 "classname" "node_pathnode"
 "origin" "64 192 19.5"
 }
-// entity 793
+// entity 792
 {
 "classname" "node_pathnode"
 "origin" "64 448 19.5"
 }
-// entity 794
+// entity 793
 {
 "classname" "node_pathnode"
 "origin" "64 576 19.5"
 }
-// entity 795
+// entity 794
 {
 "classname" "node_pathnode"
 "origin" "64 704 19.5"
 }
-// entity 796
+// entity 795
 {
 "classname" "node_pathnode"
 "origin" "64 832 17.7"
 }
-// entity 797
+// entity 796
 {
 "classname" "node_pathnode"
 "origin" "192 320 22"
 }
-// entity 798
+// entity 797
 {
 "classname" "node_pathnode"
 "origin" "192 448 22"
 }
-// entity 799
+// entity 798
 {
 "classname" "node_pathnode"
 "origin" "192 576 22"
 }
-// entity 800
+// entity 799
 {
 "classname" "node_pathnode"
 "origin" "192 832 16.6"
 }
-// entity 801
+// entity 800
 {
 "classname" "node_pathnode"
 "origin" "320 -704 -44.5"
 }
-// entity 802
+// entity 801
 {
 "classname" "node_pathnode"
 "origin" "320 -576 -44.5"
 }
-// entity 803
+// entity 802
 {
 "classname" "node_pathnode"
 "origin" "320 -448 -44.5"
 }
-// entity 804
+// entity 803
 {
 "classname" "node_pathnode"
 "origin" "320 -320 -44.5"
 }
-// entity 805
+// entity 804
 {
 "classname" "node_pathnode"
 "origin" "320 -192 -44.5"
 }
-// entity 806
+// entity 805
 {
 "classname" "node_pathnode"
 "origin" "320 -64 -44.5"
 }
-// entity 807
+// entity 806
 {
 "classname" "node_pathnode"
 "origin" "320 64 -44.5"
 }
-// entity 808
+// entity 807
 {
 "classname" "node_pathnode"
 "origin" "320 192 -39.6"
 }
-// entity 809
+// entity 808
 {
 "classname" "node_pathnode"
 "origin" "320 448 22"
 }
-// entity 810
+// entity 809
 {
 "classname" "node_pathnode"
 "origin" "320 576 22"
 }
-// entity 811
+// entity 810
 {
 "classname" "node_pathnode"
 "origin" "320 832 16.5"
 }
-// entity 812
+// entity 811
 {
 "classname" "node_pathnode"
 "origin" "448 -704 -44.5"
 }
-// entity 813
+// entity 812
 {
 "classname" "node_pathnode"
 "origin" "448 -576 -42"
 }
-// entity 814
+// entity 813
 {
 "classname" "node_pathnode"
 "origin" "448 -448 -42"
 }
-// entity 815
+// entity 814
 {
 "classname" "node_pathnode"
 "origin" "448 -320 -42"
 }
-// entity 816
+// entity 815
 {
 "classname" "node_pathnode"
 "origin" "448 -192 -42"
 }
-// entity 817
+// entity 816
 {
 "classname" "node_pathnode"
 "origin" "448 -64 -42"
 }
-// entity 818
+// entity 817
 {
 "classname" "node_pathnode"
 "origin" "448 192 -40.5"
 }
-// entity 819
+// entity 818
 {
 "classname" "node_pathnode"
 "origin" "448 448 22"
 }
-// entity 820
+// entity 819
 {
 "classname" "node_pathnode"
 "origin" "448 576 22"
 }
-// entity 821
+// entity 820
 {
 "classname" "node_pathnode"
 "origin" "448 832 16.7"
 }
-// entity 822
+// entity 821
 {
 "classname" "node_pathnode"
 "origin" "576 -832 -16.3"
 }
-// entity 823
+// entity 822
 {
 "classname" "node_pathnode"
 "origin" "576 -704 -44.5"
 }
-// entity 824
+// entity 823
 {
 "classname" "node_pathnode"
 "origin" "576 -576 -42"
 }
-// entity 825
+// entity 824
 {
 "classname" "node_pathnode"
 "origin" "576 -448 -42"
 }
-// entity 826
+// entity 825
 {
 "classname" "node_pathnode"
 "origin" "576 -320 -42"
 }
-// entity 827
+// entity 826
 {
 "classname" "node_pathnode"
 "origin" "576 -192 -42"
 }
-// entity 828
+// entity 827
 {
 "classname" "node_pathnode"
 "origin" "576 -64 -42"
 }
-// entity 829
+// entity 828
 {
 "classname" "node_pathnode"
 "origin" "576 64 -42"
 }
-// entity 830
+// entity 829
 {
 "classname" "node_pathnode"
 "origin" "576 192 -40.5"
 }
-// entity 831
+// entity 830
 {
 "classname" "node_pathnode"
 "origin" "576 448 22"
 }
-// entity 832
+// entity 831
 {
 "classname" "node_pathnode"
 "origin" "576 576 22"
 }
-// entity 833
+// entity 832
 {
 "classname" "node_pathnode"
 "origin" "576 832 17.8"
 }
-// entity 834
+// entity 833
 {
 "classname" "node_pathnode"
 "origin" "704 -832 -11.3"
 }
-// entity 835
+// entity 834
 {
 "classname" "node_pathnode"
 "origin" "704 -704 -44.5"
 }
-// entity 836
+// entity 835
 {
 "classname" "node_pathnode"
 "origin" "704 -576 -42"
 }
-// entity 837
+// entity 836
 {
 "classname" "node_pathnode"
 "origin" "704 -448 -42"
 }
-// entity 838
+// entity 837
 {
 "classname" "node_pathnode"
 "origin" "704 -320 -42"
 }
-// entity 839
+// entity 838
 {
 "classname" "node_pathnode"
 "origin" "704 -192 -42"
 }
-// entity 840
+// entity 839
 {
 "classname" "node_pathnode"
 "origin" "704 -64 -42"
 }
-// entity 841
+// entity 840
 {
 "classname" "node_pathnode"
 "origin" "704 64 -42"
 }
-// entity 842
+// entity 841
 {
 "classname" "node_pathnode"
 "origin" "704 320 22"
 }
-// entity 843
+// entity 842
 {
 "classname" "node_pathnode"
 "origin" "704 576 22"
 }
-// entity 844
+// entity 843
 {
 "classname" "node_pathnode"
 "origin" "832 -704 -44.5"
 }
-// entity 845
+// entity 844
 {
 "classname" "node_pathnode"
 "origin" "832 -576 -42"
 }
-// entity 846
+// entity 845
 {
 "classname" "node_pathnode"
 "origin" "832 -448 -42"
 }
-// entity 847
+// entity 846
 {
 "classname" "node_pathnode"
 "origin" "832 -320 -42"
 }
-// entity 848
+// entity 847
 {
 "classname" "node_pathnode"
 "origin" "832 -192 -42"
 }
-// entity 849
+// entity 848
 {
 "classname" "node_pathnode"
 "origin" "832 -64 -42"
 }
-// entity 850
+// entity 849
 {
 "classname" "node_pathnode"
 "origin" "832 192 -40.5"
 }
-// entity 851
+// entity 850
 {
 "classname" "node_pathnode"
 "origin" "832 448 19.5"
 }
-// entity 852
+// entity 851
 {
 "classname" "node_pathnode"
 "origin" "960 -576 -42"
 }
-// entity 853
+// entity 852
 {
 "classname" "node_pathnode"
 "origin" "960 -448 -42"
 }
-// entity 854
+// entity 853
 {
 "classname" "node_pathnode"
 "origin" "960 -320 -42"
 }
-// entity 855
+// entity 854
 {
 "classname" "node_pathnode"
 "origin" "960 -192 -42"
 }
-// entity 856
+// entity 855
 {
 "classname" "node_pathnode"
 "origin" "960 -64 -42"
 }
-// entity 857
+// entity 856
 {
 "classname" "node_pathnode"
 "origin" "960 320 7.8"
 }
-// entity 858
+// entity 857
 {
 "classname" "node_pathnode"
 "origin" "960 448 11.8"
 }
-// entity 859
+// entity 858
 {
 "classname" "node_pathnode"
 "origin" "960 576 9.2"
 }
-// entity 860
+// entity 859
 {
 "classname" "node_pathnode"
 "origin" "960 704 14"
 }
-// entity 861
+// entity 860
 {
 "classname" "node_pathnode"
 "origin" "1088 -448 -42"
 }
-// entity 862
+// entity 861
 {
 "classname" "node_pathnode"
 "origin" "1088 -320 -42"
 }
-// entity 863
+// entity 862
 {
 "classname" "node_pathnode"
 "origin" "1088 -192 -42"
 }
-// entity 864
+// entity 863
 {
 "classname" "node_pathnode"
 "origin" "1088 -64 -42"
 }
-// entity 865
+// entity 864
 {
 "classname" "node_pathnode"
 "origin" "1088 64 -42"
 }
-// entity 866
+// entity 865
 {
 "classname" "node_pathnode"
 "origin" "1088 448 7.7"
 }
-// entity 867
+// entity 866
 {
 "classname" "node_pathnode"
 "origin" "1088 576 3.9"
 }
-// entity 868
+// entity 867
 {
 "classname" "node_pathnode"
 "origin" "1216 -192 -42"
 }
-// entity 869
+// entity 868
 {
 "classname" "node_pathnode"
 "origin" "1216 320 3.3"
 }
-// entity 870
+// entity 869
 {
 "classname" "node_pathnode"
 "origin" "1216 448 0.9"
 }
-// entity 871
+// entity 870
 {
 "classname" "node_pathnode"
 "origin" "176 336 22"
 }
-// entity 872
+// entity 871
 {
 "classname" "node_pathnode"
 "origin" "176 432 22"
 }
-// entity 873
+// entity 872
 {
 "classname" "node_pathnode"
 "origin" "176 528 22"
 }
-// entity 874
+// entity 873
 {
 "classname" "node_pathnode"
 "origin" "272 432 22"
 }
-// entity 875
+// entity 874
 {
 "classname" "node_pathnode"
 "origin" "272 528 22"
 }
-// entity 876
+// entity 875
 {
 "classname" "node_pathnode"
 "origin" "272 624 22"
 }
-// entity 877
+// entity 876
 {
 "classname" "node_pathnode"
 "origin" "368 432 22"
 }
-// entity 878
+// entity 877
 {
 "classname" "node_pathnode"
 "origin" "368 528 22"
 }
-// entity 879
+// entity 878
 {
 "classname" "node_pathnode"
 "origin" "368 624 22"
 }
-// entity 880
+// entity 879
 {
 "classname" "node_pathnode"
 "origin" "464 432 22"
 }
-// entity 881
+// entity 880
 {
 "classname" "node_pathnode"
 "origin" "464 528 22"
 }
-// entity 882
+// entity 881
 {
 "classname" "node_pathnode"
 "origin" "464 624 22"
 }
-// entity 883
+// entity 882
 {
 "classname" "node_pathnode"
 "origin" "560 432 22"
 }
-// entity 884
+// entity 883
 {
 "classname" "node_pathnode"
 "origin" "560 528 22"
 }
-// entity 885
+// entity 884
 {
 "classname" "node_pathnode"
 "origin" "560 624 22"
 }
-// entity 886
+// entity 885
 {
 "classname" "node_pathnode"
 "origin" "656 336 22"
 }
-// entity 887
+// entity 886
 {
 "classname" "node_pathnode"
 "origin" "656 432 22"
 }
-// entity 888
+// entity 887
 {
 "classname" "node_pathnode"
 "origin" "656 528 22"
 }
-// entity 889
+// entity 888
 {
 "classname" "node_pathnode"
 "origin" "656 624 22"
 }
-// entity 890
+// entity 889
 {
 "classname" "node_pathnode"
 "origin" "752 336 22"
 }
-// entity 891
+// entity 890
 {
 "classname" "node_pathnode"
 "origin" "752 528 22"
 }
-// entity 892
+// entity 891
 {
 "classname" "node_pathnode"
 "origin" "752 624 22"
 }
-// entity 893
+// entity 892
 {
 "classname" "node_pathnode"
 "origin" "-1296 432 14"
 }
-// entity 894
+// entity 893
 {
 "classname" "node_pathnode"
 "origin" "-1296 528 14"
 }
-// entity 895
+// entity 894
 {
 "classname" "node_pathnode"
 "origin" "-1296 624 14"
 }
-// entity 896
+// entity 895
 {
 "classname" "node_pathnode"
 "origin" "-1200 432 14"
 }
-// entity 897
+// entity 896
 {
 "classname" "node_pathnode"
 "origin" "-1200 528 14"
 }
-// entity 898
+// entity 897
 {
 "classname" "node_pathnode"
 "origin" "-1104 432 14"
 }
-// entity 899
+// entity 898
 {
 "classname" "node_pathnode"
 "origin" "-1104 528 14"
 }
-// entity 900
+// entity 899
 {
 "classname" "node_pathnode"
 "origin" "-1008 432 14"
 }
-// entity 901
+// entity 900
 {
 "classname" "node_pathnode"
 "origin" "40 416 19.5"
 }
-// entity 902
+// entity 901
 {
 "classname" "node_pathnode"
 "origin" "176 416 22"
 }
-// entity 903
+// entity 902
 {
 "classname" "node_pathnode"
 "origin" "656 120 -44.5"
 }
-// entity 904
+// entity 903
 {
 "classname" "node_pathnode"
 "origin" "656 320 22"
 }
-// entity 905
+// entity 904
 {
 "classname" "node_pathnode"
 "origin" "150 -256 -5.8"
 }
-// entity 906
+// entity 905
 {
 "classname" "node_pathnode"
 "origin" "290 -256 -44.5"
 }
-// entity 907
+// entity 906
 {
 "classname" "node_pathnode"
 "origin" "-1152 296 11.9"
 }
-// entity 908
+// entity 907
 {
 "classname" "node_pathnode"
 "origin" "-1152 432 14"
 }
-// entity 909
+// entity 908
 {
 "classname" "node_pathnode"
 "origin" "440 496 22"
 }
-// entity 910
+// entity 909
 {
 "classname" "node_pathnode"
 "origin" "568 496 22"
 }
-// entity 911
+// entity 910
 {
 "classname" "misc_model"
 "model" "p_jun_officetable"
 "origin" "-1035 371 27.5"
 "angles" "0 270 0"
 }
-// entity 912
+// entity 911
 {
 "classname" "misc_model"
 "model" "p_jun_officetable"
 "origin" "300 300 35.5"
 "angles" "0 90 0"
 }
-// entity 913
+// entity 912
 {
 "classname" "misc_model"
 "model" "p_jun_officetable"
 "origin" "420 298 35.5"
 "angles" "0 90 0"
 }
-// entity 914
+// entity 913
 {
 "classname" "misc_model"
 "model" "dh_snow_pile_large_02"
 "origin" "-1350 -90 -34.2687"
 "angles" "0 30 0"
 }
-// entity 915
+// entity 914
 {
 "classname" "misc_model"
 "model" "dh_barrier"
 "origin" "-1300 -170 -30.3742"
 "angles" "0 90 0"
 }
-// entity 916
+// entity 915
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cliff_wall_02_bottom"
@@ -116162,7 +116153,7 @@ layer "keepclear"
 "angles" "0 20 0"
 "modelscale" "2.5"
 }
-// entity 917
+// entity 916
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cliff_wall_02_bottom"
@@ -116170,7 +116161,7 @@ layer "keepclear"
 "angles" "0 75 0"
 "modelscale" "2.5"
 }
-// entity 918
+// entity 917
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cliff_wall_02_bottom"
@@ -116178,7 +116169,7 @@ layer "keepclear"
 "angles" "0 140 0"
 "modelscale" "2.5"
 }
-// entity 919
+// entity 918
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cliff_wall_02_bottom"
@@ -116186,7 +116177,7 @@ layer "keepclear"
 "angles" "0 200 0"
 "modelscale" "2.5"
 }
-// entity 920
+// entity 919
 {
 "classname" "misc_model"
 "model" "dh_rocks_snow_cliff_wall_02_bottom"
