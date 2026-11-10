@@ -1,0 +1,33 @@
+terrain 2
+name Coldwatch saddle
+size 40000 40000
+res 64
+seed 23
+base -3200
+noise fbm amp=320 scale=7000 oct=5 warp=0.5
+# north massif rising behind the saddle
+mountain @-400,9500 r=9500 h=6000 rough=0.45 sharp=1.0 name=north_peak
+ridge M-300,1100 C-400,3200 -400,6000 -400,8500 w=4200 h=3500..5200 rough=0.35 name=north_shoulder
+hill @2000,2300 r=1700 h=1300 shape=dome rough=0.4 name=mast_spur
+ridge M-15000,-3600 C-9000,-2400 -4500,-700 -600,0 w=3400 h=1600..3220 rough=0.3 name=west_spur
+ridge M15000,-3400 C9000,-1800 4500,-700 1400,-100 w=2400 h=1200..2950 rough=0.35 name=east_spur
+# far ridges across the valley (south) and to the east
+mountain @2000,-17000 r=9000 h=6800 rough=0.5 sharp=1.0 name=south_range
+mountain @-11000,-14500 r=6500 h=4600 rough=0.5 name=south_west_peak
+mountain @13000,-12500 r=5500 h=3800 rough=0.5 name=south_east_peak
+# valley floor and its stream
+river M-20000,-7600 C-9000,-8800 2000,-7000 20000,-8600 w=700 d=120 bank=1800 name=valley_stream
+erode hydraulic drops=150000
+erode thermal iter=8 talus=38
+# rocks rising straight behind the bunkhouse, and the mast spur
+hill @-100,2700 r=2200 h=1900 shape=dome rough=0.45 name=north_rocks
+hill @1900,2100 r=1300 h=900 shape=cone rough=0.4 name=mast_knoll
+# the saddle shelf the station stands on
+plateau @100,-250 r=1700 h=0 edge=800 rough=0.25 name=saddle
+noise fbm amp=22 scale=320 oct=3 @100,-250 r=1600 falloff=400
+# made ground
+pad @-400,-50 size=1000,850 h=0 falloff=160 name=yard
+pad @450,480 size=740,500 h=16 falloff=96 name=lodge
+pad @-1150,515 size=440,360 h=8 falloff=96 name=shed
+pad @780,-280 size=900,760 h=-48 falloff=128 name=lift
+road M-950,-80 C-1800,-160 -2800,-380 -4600,-860 C-6000,-1250 -7400,-1500 -8800,-1900 w=320 grade=10 falloff=240 name=access_road
