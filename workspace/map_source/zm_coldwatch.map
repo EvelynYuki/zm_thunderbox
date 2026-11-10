@@ -110799,7 +110799,7 @@ layer "keepclear"
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_chair_01"
-"origin" "150 612 20"
+"origin" "174 612 20"
 "angles" "0 130 0"
 }
 // entity 142
@@ -110820,14 +110820,14 @@ layer "keepclear"
 {
 "classname" "misc_model"
 "model" "p_glo_bucket_metal"
-"origin" "470 675 20"
+"origin" "486 675 20"
 "angles" "0 0 0"
 }
 // entity 145
 {
 "classname" "misc_model"
 "model" "p_glo_cardboardboxshortopen_3"
-"origin" "448 672 20"
+"origin" "440 664 20"
 "angles" "0 30 0"
 }
 // entity 146
@@ -110862,8 +110862,8 @@ layer "keepclear"
 {
 "classname" "misc_model"
 "model" "p6_zm_nuked_painting_large_02"
-"origin" "114 440 100"
-"angles" "0 0 0"
+"origin" "306 272 84"
+"angles" "0 90 0"
 }
 // entity 151
 {
