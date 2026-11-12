@@ -12,10 +12,7 @@ Snowy custom zombies map for Black Ops II, using PlutoniumEd.
     - `zm_nuked.ff`
     - `zm_nuked_patch.ff`
     - `mp_downhill.ff`
-2. Create a `zone/all` folder in `workspace` and then copy all of your game's `.ipak` files into it. 
-
-Optional:
-- Go to Settings, and disable automatic copying of fastfiles to the Plutonium installation directory. You should only do this if you have a different Plutonium installation folder, such as `Plutonium-staging` for test builds.
+2. Create a `zone/all` folder in `workspace` and then copy all of your game's `.ipak` files into it.
 
 ## Building
 1. Open `map_source/zm_coldwatch.map` and then go to the `Build` tab at the bottom and click on the `Compile` task.
