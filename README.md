@@ -1,18 +1,18 @@
 # zm_coldwatch
-First custom zombies map created for T6 using the Plutonium Editor (PlutoniumEd).
+Snowy custom zombies map for Black Ops II, using PlutoniumEd.
 
 ## Setup
 1. Open the `workspace` folder in the editor, set the game to `T6` and dump all of the fastfiles in this order:
-        1. `code_pre_gfx_zm.ff`
-        1. `code_post_gfx_zm.ff`
-        1. `common_zm.ff`
-        1. `ui_zm.ff`
-        1. `patch_ui_zm.ff`
-        1. `patch_zm.ff`
-        1. `zm_nuked.ff`
-        1. `zm_nuked_patch.ff`
-        1. `mp_downhill.ff`
-1. Create a `zone/all` folder in `workspace` and then copy all of your game's `.ipak` files into it. 
+    - `code_pre_gfx_zm.ff`
+    - `code_post_gfx_zm.ff`
+    - `common_zm.ff`
+    - `ui_zm.ff`
+    - `patch_ui_zm.ff`
+    - `patch_zm.ff`
+    - `zm_nuked.ff`
+    - `zm_nuked_patch.ff`
+    - `mp_downhill.ff`
+2. Create a `zone/all` folder in `workspace` and then copy all of your game's `.ipak` files into it. 
 
 Optional:
 - Go to Settings, and disable automatic copying of fastfiles to the Plutonium installation directory. You should only do this if you have a different Plutonium installation folder, such as `Plutonium-staging` for test builds.
