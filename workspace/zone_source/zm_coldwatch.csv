@@ -1,5 +1,6 @@
 // fastfile kind,map
 // fastfile maptype,zm
+// fastfile archive,on
 keyvaluepairs,zm_coldwatch
 skinnedvertsdef,skinnedverts
 comworld,maps/mp/zm_coldwatch.d3dbsp
