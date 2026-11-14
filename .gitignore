@@ -1,2 +1,5 @@
-workspace/zone
 *.d3dbsp
+*.ipak
+*.ff
+*.iwd
+*.bak

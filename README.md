@@ -1,23 +1,12 @@
-# zm_coldwatch
-Snowy custom zombies map for Black Ops II, using PlutoniumEd.
+# t6zm-customs
+My collection of T6 custom zombies maps.
 
-## Setup
-1. Open the `workspace` folder in the editor, set the game to `T6` and dump all of the fastfiles in this order:
-    - `code_pre_gfx_zm.ff`
-    - `code_post_gfx_zm.ff`
-    - `common_zm.ff`
-    - `ui_zm.ff`
-    - `patch_ui_zm.ff`
-    - `patch_zm.ff`
-    - `zm_nuked.ff`
-    - `zm_nuked_patch.ff`
-    - `mp_downhill.ff`
-2. Create a `zone/all` folder in `workspace` and then copy all of your game's `.ipak` files into it.
+Each map depends on different assets, each will have its own readme.
+
+## Downloads
+Currently, no maps are available for download, this will change over time.
 
 ## Building
-1. Open `map_source/zm_coldwatch.map` and then go to the `Build` tab at the bottom and click on the `Compile` task.
-1. Open `zone_source/zm_coldwatch.csv` and click the `Build` button.
-1. Build the mod by running the `compile.py` script.
-
-## Disclaimer
-The map was initially designed by Claude, however after the initial map was created I realized that it might be better to do this by hand, so anything after the initial commit is human made.
+1. Open `map_source/mapname.map` and then go to the `Build` tab at the bottom and click on the `Compile` task.
+2. Open `zone_source/mapname.csv` and click the `Build` button.
+3. Build the mod by running the `compile.py` script.
