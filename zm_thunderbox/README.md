@@ -6,8 +6,8 @@
     - `ui_zm.ff`
     - `patch_ui_zm.ff`
     - `patch_zm.ff`
-    - `zm_transit.ff`
-    - `zm_transit_patch.ff`
+    - `zm_nuked.ff`
+    - `zm_nuked_patch.ff`
 2. Create a `zone/all` folder in `workspace` and then copy all of your game's `.ipak` files into it.
 
 ## Building

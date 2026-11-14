@@ -1,7 +1,3 @@
-// zm_thunderbox - thunderbox Station (T6 zombies usermap)
-// Built on JezuzLizard's t6-map-templates usermap framework (maps/mp/maptypes/_zm_usermap).
-// Zombies, weapons, perks and the box are Nuketown Zombies' assets.
-
 #include common_scripts\utility;
 #include maps\mp\_utility;
 #include maps\mp\gametypes_zm\_zm_gametype;
@@ -12,7 +8,7 @@
 main()
 {
 	maps\mp\maptypes\_zm_usermap::setup_zombie_defaults();
-	level.raygun2_included = 0; // the Nuketown assets carry no Ray Gun Mark II
+	level.raygun2_included = 0;
 
 	maps\mp\maptypes\_zm_usermap::include_powerups(); // zm/include_powerups.csv
 	maps\mp\maptypes\_zm_usermap::include_fx(); // zm/include_fx.csv
@@ -42,8 +38,6 @@ main()
 	level.fx_exclude_tesla_head_light = true;
 	level.disable_fx_zmb_tranzit_shield_explo = true;
 
-	// setculldist() sets the far clip plane: any value cuts off the skybox model (tens of thousands of units out)
-	// and the valley vista, which drew the sky black. 0 turns culling off, as the stock devgui does.
 	level.culldist = 0;
 	level.zombie_ai_limit = 24;
 
@@ -120,30 +114,30 @@ thunderbox_setup_zones()
 	level.zones = [];
 
 	init_zones = [];
-	init_zones[0] = "start_zone";
 	maps\mp\maptypes\_zm_usermap::start_zombie_mode( init_zones );
 }
 
 thunderbox_zone_init()
 {
-	add_adjacent_zone( "start_zone", "lodge_zone", "yard_to_lodge" );
-	add_adjacent_zone( "lodge_zone", "lift_zone", "lodge_to_lift" );
-	add_adjacent_zone( "start_zone", "lift_zone", "yard_to_lift" );
-	add_adjacent_zone( "start_zone", "shed_zone", "yard_to_shed" );
+	//add_adjacent_zone( "start_zone", "lodge_zone", "yard_to_lodge" );
 }
 
 thunderbox_magicbox_init()
 {
 	level.chests = [];
-	level.chests[level.chests.size] = getstruct( "start_chest", "script_noteworthy" );
-	level.chests[level.chests.size] = getstruct( "lift_chest", "script_noteworthy" );
-	level.chests[level.chests.size] = getstruct( "shed_chest", "script_noteworthy" );
-	maps\mp\zombies\_zm_magicbox::treasure_chest_init( "start_chest" );
+	//maps\mp\zombies\_zm_magicbox::treasure_chest_init( "start_chest" );
 }
 
 thunderbox_post_zm_init()
 {
-	maps\mp\maptypes\_zm_usermap::post_zm_init_overrides();
+	level.player_out_of_playable_area_monitor = false;
+	level.player_too_many_weapons_monitor = true;
+	level._use_choke_weapon_hints = true;
+	level._use_choke_blockers = true;
+	level.calc_closest_player_using_paths = false;
+	level.zombie_melee_in_water = true;
+	level.put_timed_out_zombies_back_in_queue = true;
+	level.use_alternate_poi_positioning = true;
 
 	level.legacy_cymbal_monkey = 1;
 	maps\mp\zombies\_zm_weap_cymbal_monkey::init();

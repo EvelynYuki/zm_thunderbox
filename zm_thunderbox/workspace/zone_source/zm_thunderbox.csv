@@ -9,20 +9,8 @@ gameworldmp,maps/mp/zm_thunderbox.d3dbsp
 clipmap,maps/mp/zm_thunderbox.d3dbsp
 
 // level and client scripts (raw source, compiled by Plutonium at load)
-scriptparsetree,maps/mp/zm_thunderbox.gsc
-scriptparsetree,clientscripts/mp/zm_thunderbox.csc
 
 // usermap framework (JezuzLizard's t6-map-templates)
-scriptparsetree,maps/mp/maptypes/_zm_usermap.gsc
-scriptparsetree,maps/mp/maptypes/_zm_usermap_utility.gsc
-scriptparsetree,maps/mp/gametypes_zm/zstandard.gsc
-scriptparsetree,maps/mp/gametypes_zm/zclassic.gsc
-scriptparsetree,maps/mp/teams/_teamset_cdc.gsc
-scriptparsetree,clientscripts/mp/maptypes/_zm_usermap.csc
-scriptparsetree,clientscripts/mp/maptypes/_zm_usermap_utility.csc
-scriptparsetree,clientscripts/mp/gametypes/zstandard.csc
-scriptparsetree,clientscripts/mp/gametypes/zclassic.csc
-scriptparsetree,clientscripts/mp/_teamset_cdc.csc
 
 stringtable,zm/zm_weapons.csv
 stringtable,zm/include_fx.csv

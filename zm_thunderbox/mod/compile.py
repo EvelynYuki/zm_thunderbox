@@ -5,12 +5,23 @@ import zipfile
 MAP_NAME = "zm_thunderbox"
 CWD = os.path.dirname(os.path.abspath(__file__))
 LOCALAPPDATA = os.environ.get("LOCALAPPDATA") or ""
-PLUTO_MODS_DIR = os.path.join(LOCALAPPDATA, "Plutonium", "storage", "t6", "mods")
+PLUTO_MODS_DIR = os.path.join(LOCALAPPDATA, "Plutonium-oldstable", "storage", "t6", "mods")
 
 IWD_FILES = [
-    "maps\\mp\\zm_thunderbox.d3dbsp.paths",
+    "maps\\mp\\zm_thunderbox.gsc",
+    "clientscripts\\mp\\zm_thunderbox.csc",
+
     "maps\\mp\\gametypes_zm\\zclassic.gsc",
     "maps\\mp\\gametypes_zm\\zstandard.gsc",
+
+    "maps\\mp\\maptypes\\_zm_usermap_utility.gsc",
+    "maps\\mp\\maptypes\\_zm_usermap.gsc",
+    "maps\\mp\\teams\\_teamset_cdc.gsc",
+
+    "clientscripts\\mp\\maptypes\\_zm_usermap_utility.csc",
+    "clientscripts\\mp\\maptypes\\_zm_usermap.csc",
+    "clientscripts\\mp\\_teamset_cdc.csc",
+
     "clientscripts\\mp\\gametypes\\zclassic.csc",
     "clientscripts\\mp\\gametypes\\zstandard.csc",
 ]
