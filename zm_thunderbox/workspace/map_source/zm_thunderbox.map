@@ -67,14 +67,14 @@ iwmap 4
 "classname" "light"
 "def" "white_light"
 "radius" "200"
-"_color" "1 1 1"
+"_color" "1 0.902 0"
 "intensity" "1"
-"origin" "1400 -13024 -4568"
+"origin" "1712 -12992 -4568"
 }
 // entity 2
 {
 "classname" "reflection_probe"
-"origin" "1432 -13280 -4704"
+"origin" "1904 -12920 -4704"
 }
 // entity 3
 {
@@ -91,12 +91,12 @@ iwmap 4
 "lightingoriginrange" "0.5"
 // brush 0
 {
- ( 2479.9993 -12200 -4808 ) ( -856.00043 -12200 -4808 ) ( -856.00043 -15168 -4808 ) afr_ground_grass_01 128 128 24 0 0 0 lightmap_gray 16384 16384 0 0 0 0
- ( -856.00043 -15168 -4792 ) ( -856.00043 -12200 -4792 ) ( 2479.9993 -12200 -4792 ) afr_ground_grass_01 128 128 24 0 0 0 lightmap_gray 16384 16384 0 0 0 0
- ( -856.00043 -15168 -4792 ) ( 2479.9993 -15168 -4792 ) ( 2479.9993 -15168 -4808 ) afr_ground_grass_01 128 128 24 0 0 0 lightmap_gray 16384 16384 0 0 0 0
- ( 2479.9993 -15168 -4792 ) ( 2479.9993 -12200 -4792 ) ( 2479.9993 -12200 -4808 ) afr_ground_grass_01 128 128 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
- ( 2479.9993 -12200 -4792 ) ( -856.00043 -12200 -4792 ) ( -856.00043 -12200 -4808 ) afr_ground_grass_01 128 128 24 0 0 0 lightmap_gray 16384 16384 0 0 0 0
- ( -856.00043 -12200 -4792 ) ( -856.00043 -15168 -4792 ) ( -856.00043 -15168 -4808 ) afr_ground_grass_01 128 128 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 2131.9998 -12600.5 -4803.125 ) ( 1560.0001 -12600.5 -4803.125 ) ( 1560.0001 -13175.5 -4803.125 ) afr_ground_grass_01 128 128 16 -48 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 1560.0001 -13175.5 -4796.875 ) ( 1560.0001 -12600.5 -4796.875 ) ( 2131.9998 -12600.5 -4796.875 ) afr_ground_grass_01 128 128 16 -48 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 1560.0001 -13175.5 -4796.875 ) ( 2131.9998 -13175.5 -4796.875 ) ( 2131.9998 -13175.5 -4803.125 ) afr_ground_grass_01 128 128 16 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 2131.9998 -13175.5 -4796.875 ) ( 2131.9998 -12600.5 -4796.875 ) ( 2131.9998 -12600.5 -4803.125 ) afr_ground_grass_01 128 128 48 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 2131.9998 -12600.5 -4796.875 ) ( 1560.0001 -12600.5 -4796.875 ) ( 1560.0001 -12600.5 -4803.125 ) afr_ground_grass_01 128 128 16 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 1560.0001 -12600.5 -4796.875 ) ( 1560.0001 -13175.5 -4796.875 ) ( 1560.0001 -13175.5 -4803.125 ) afr_ground_grass_01 128 128 48 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
 // entity 5
@@ -118,8 +118,60 @@ iwmap 4
 "classname" "script_struct"
 "origin" "1992 -12784 -4784"
 "targetname" "initial_spawn_points"
-"script_int" "1"
 "script_noteworthy" "initial_spawn"
 "script_string" "zstandard_zm_thunderbox zclassic_zm_thunderbox"
 "radius" "32"
+"angles" "0 90 0"
+}
+// entity 7
+{
+"classname" "info_player_start"
+"origin" "1944 -12848 -4788.88"
+}
+// entity 8
+{
+"classname" "script_struct"
+"origin" "1888 -12784 -4784"
+"targetname" "initial_spawn_points"
+"script_noteworthy" "initial_spawn"
+"script_string" "zstandard_zm_thunderbox zclassic_zm_thunderbox"
+"radius" "32"
+"angles" "0 90 0"
+}
+// entity 9
+{
+"classname" "info_volume"
+"script_noteworthy" "player_volume"
+"targetname" "start_zone"
+"target" "start_zone_spawners"
+// brush 0
+{
+  contents nonColliding;
+ ( 2176 -12576 -4816 ) ( 1520 -12576 -4816 ) ( 1520 -13208 -4816 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 1520 -13208 -4472 ) ( 1520 -12576 -4472 ) ( 2176 -12576 -4472 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 1520 -13208 -4472 ) ( 2176 -13208 -4472 ) ( 2176 -13208 -4816 ) trigger 64 64 0 16 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 2176 -13208 -4472 ) ( 2176 -12576 -4472 ) ( 2176 -12576 -4816 ) trigger 64 64 0 16 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 2176 -12576 -4472 ) ( 1520 -12576 -4472 ) ( 1520 -12576 -4816 ) trigger 64 64 0 16 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 1520 -12576 -4472 ) ( 1520 -13208 -4472 ) ( 1520 -13208 -4816 ) trigger 64 64 0 16 0 0 lightmap_gray 16384 16384 0 0 0 0
+}
+}
+// entity 10
+{
+"classname" "script_struct"
+"origin" "1992 -12912 -4784"
+"targetname" "initial_spawn_points"
+"script_noteworthy" "initial_spawn"
+"script_string" "zstandard_zm_thunderbox zclassic_zm_thunderbox"
+"radius" "32"
+"angles" "0 90 0"
+}
+// entity 11
+{
+"classname" "script_struct"
+"origin" "1888 -12904 -4784"
+"targetname" "initial_spawn_points"
+"script_noteworthy" "initial_spawn"
+"script_string" "zstandard_zm_thunderbox zclassic_zm_thunderbox"
+"radius" "32"
+"angles" "0 90 0"
 }
