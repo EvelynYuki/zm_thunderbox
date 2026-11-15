@@ -3289,3 +3289,4 @@ reference,image,fxt_debris_plume_dirt
 reference,material,gfx_fxt_fx_distortion_ring_heavy
 reference,image,fxt_debris_plume_smoke
 reference,material,gfx_fxt_exp_glow_z60
+rawfile,sun/zm_thunderbox.sun
