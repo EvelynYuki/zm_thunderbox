@@ -11,7 +11,7 @@ iwmap 4
 "ambient" "0.12"
 "_color" "0.55 0.65 0.95"
 "classname" "worldspawn"
-"skyboxmodel" "skybox_mp_downhill"
+"skyboxmodel" "skybox_zm_thunderbox"
 "northyaw" "90"
 "sunRadiosity" "1.2"
 "radiosityScale" "1.2"
@@ -66,17 +66,13 @@ iwmap 4
 {
 "classname" "light"
 "def" "white_light"
-"radius" "200"
-"_color" "1 0.902 0"
+"radius" "500"
+"_color" "1 1 1"
 "intensity" "1"
-"origin" "1712 -12992 -4568"
+"origin" "1992 -12896 -4568"
+"light" "1.0"
 }
 // entity 2
-{
-"classname" "reflection_probe"
-"origin" "1904 -12920 -4704"
-}
-// entity 3
 {
 "classname" "light"
 "def" "white_light"
@@ -85,7 +81,7 @@ iwmap 4
 "intensity" "1"
 "origin" "-6824 -9328 -785.87"
 }
-// entity 4
+// entity 3
 {
 "classname" "lightgrid_sky"
 "lightingoriginrange" "0.5"
@@ -99,7 +95,7 @@ iwmap 4
  ( 1560.0001 -12600.5 -4796.875 ) ( 1560.0001 -13175.5 -4796.875 ) ( 1560.0001 -13175.5 -4803.125 ) afr_ground_grass_01 128 128 48 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 5
+// entity 4
 {
 "classname" "lightgrid_sky"
 "lightingoriginrange" "0.5"
@@ -113,7 +109,7 @@ iwmap 4
  ( -17896 -22992 -14208 ) ( -17896 -22992 3456 ) ( -17896 8768 3456 ) caulk 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 6
+// entity 5
 {
 "classname" "script_struct"
 "origin" "1992 -12784 -4784"
@@ -123,12 +119,12 @@ iwmap 4
 "radius" "32"
 "angles" "0 90 0"
 }
-// entity 7
+// entity 6
 {
 "classname" "info_player_start"
 "origin" "1944 -12848 -4788.88"
 }
-// entity 8
+// entity 7
 {
 "classname" "script_struct"
 "origin" "1888 -12784 -4784"
@@ -138,7 +134,7 @@ iwmap 4
 "radius" "32"
 "angles" "0 90 0"
 }
-// entity 9
+// entity 8
 {
 "classname" "info_volume"
 "script_noteworthy" "player_volume"
@@ -155,7 +151,7 @@ iwmap 4
  ( 1520 -12576 -4472 ) ( 1520 -13208 -4472 ) ( 1520 -13208 -4816 ) trigger 64 64 0 16 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
 }
-// entity 10
+// entity 9
 {
 "classname" "script_struct"
 "origin" "1992 -12912 -4784"
@@ -165,7 +161,7 @@ iwmap 4
 "radius" "32"
 "angles" "0 90 0"
 }
-// entity 11
+// entity 10
 {
 "classname" "script_struct"
 "origin" "1888 -12904 -4784"
@@ -174,4 +170,19 @@ iwmap 4
 "script_string" "zstandard_zm_thunderbox zclassic_zm_thunderbox"
 "radius" "32"
 "angles" "0 90 0"
+}
+// entity 11
+{
+"classname" "reflection_probe"
+"origin" "1848 -12816 -4639.82"
+}
+// entity 12
+{
+"classname" "light"
+"def" "white_light"
+"radius" "500"
+"_color" "1 1 1"
+"intensity" "1"
+"origin" "1704 -12896 -4568"
+"light" "1.0"
 }
