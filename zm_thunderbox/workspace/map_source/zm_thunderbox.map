@@ -205,5 +205,5 @@ iwmap 4
 // entity 9
 {
 "classname" "reflection_probe"
-"origin" "1848 -12976 -4759.82"
+"origin" "1712 -13072 -4759.82"
 }
