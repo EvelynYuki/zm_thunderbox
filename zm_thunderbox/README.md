@@ -8,9 +8,11 @@
     - `patch_zm.ff`
     - `zm_nuked.ff`
     - `zm_nuked_patch.ff`
+    - `zm_transit.ff`
+    - `zm_transit_patch.ff`
 2. Create a `zone/all` folder in `workspace` and then copy all of your game's `.ipak` files into it.
 
 ## Building
-1. Open `map_source/zm_thunderbox.map` and then go to the `Build` tab at the bottom and click on the `Compile` task.
+1. Open `map_source/zm_thunderbox.map` and then go to the `Build` tab at the bottom and click on the `Compile` task, then `Bake Probes` for lighting.
 1. Open `zone_source/zm_thunderbox.csv` and click the `Build` button.
 1. Build the mod by running the `compile.py` script.
