@@ -14,5 +14,8 @@
 
 ## Building
 1. Open `map_source/zm_thunderbox.map` and then go to the `Build` tab at the bottom and click on the `Compile` task, then `Bake Probes` for lighting.
-1. Open `zone_source/zm_thunderbox.csv` and click the `Build` button.
-1. Build the mod by running the `compile.py` script.
+2. Open `zone_source/zm_thunderbox.csv` and click the `Build` button.
+3. Build the map's mod by running the `compile.py` script, then build Zi0's Scavenger mod and merge the two `mod.iwd` together.
+
+## Credits
+- Zi0 for porting the Scavenger to T6.

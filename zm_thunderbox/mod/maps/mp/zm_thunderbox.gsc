@@ -4,6 +4,7 @@
 #include maps\mp\zombies\_zm_utility;
 #include maps\mp\zombies\_zm_weapons;
 #include maps\mp\zombies\_zm_zonemgr;
+#include maps\mp\_zm_b2_sniperexplosive_zm;
 
 main()
 {
@@ -105,7 +106,9 @@ give_team_characters()
 thunderbox_connected()
 {
 	if ( getdvarint( "zombie_unlock_all" ) > 0 )
+	{
 		self.score = 500000;
+	}
 }
 
 thunderbox_setup_zones()
@@ -141,6 +144,7 @@ thunderbox_post_zm_init()
 
 	level.legacy_cymbal_monkey = 1;
 	maps\mp\zombies\_zm_weap_cymbal_monkey::init();
+	maps\mp\_zm_b2_sniperexplosive_zm::init();
 	
 	flag_wait( "initial_blackscreen_passed" );
 	thunderbox_magicbox_init();
