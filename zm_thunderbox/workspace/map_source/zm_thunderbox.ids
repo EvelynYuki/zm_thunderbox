@@ -1,24 +1,32 @@
 // PlutoniumEd: the ids its MCP tools give the map's entities, brushes and patches, in the file's order, while the map is the file hashed here
-sha256 CD04080510BDA504816D2D5E2FBB79796D98C622B2111114F61E853D19D7FCAF
-next 102
+sha256 B7F0B7E89C9AA0D85D7E1E9F6D8F4CF8B661E9E6E09DAB2962518CE1AE6B173A
+next 173
 b88
-b90
 b91
-b92
-b93
 b97
 b98
 b99
 b100
 b101
 b102
+b149
+b150
+b151
+b152
+b153
+b154
+b155
+b156
+b157
+b158
+b159
+b160
+b172
 e63
 e64
 e65
-e66
-b67
 e68
 e69
 e70
 e71
-e80
+e173
