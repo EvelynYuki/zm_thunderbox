@@ -8,6 +8,8 @@
 
 main()
 {
+	replaceFunc( getFunction( "maps/mp/zombies/_zm", "round_think" ), ::thunderbox_round_think );
+
 	maps\mp\maptypes\_zm_usermap::setup_zombie_defaults();
 	level.raygun2_included = 0;
 
@@ -182,4 +184,135 @@ thunderbox_offhand_weapon_override()
 	register_melee_weapon_for_level( "knife_zm" );
 	level.zombie_melee_weapon_player_init = "knife_zm";
 	level.zombie_equipment_player_init = undefined;
+}
+
+thunderbox_round_think( restart )
+{
+    if ( !isdefined( restart ) )
+        restart = 0;
+
+/#
+    println( "ZM >> round_think start" );
+#/
+    level endon( "end_round_think" );
+
+    if ( !( isdefined( restart ) && restart ) )
+    {
+        if ( isdefined( level.initial_round_wait_func ) )
+            [[ level.initial_round_wait_func ]]();
+
+        if ( !( isdefined( level.host_ended_game ) && level.host_ended_game ) )
+        {
+            players = get_players();
+
+            foreach ( player in players )
+            {
+                if ( !( isdefined( player.hostmigrationcontrolsfrozen ) && player.hostmigrationcontrolsfrozen ) )
+                {
+                    player freezecontrols( 0 );
+/#
+                    println( " Unfreeze controls 8" );
+#/
+                }
+
+                player maps\mp\zombies\_zm_stats::set_global_stat( "rounds", level.round_number );
+            }
+        }
+    }
+
+    setroundsplayed( level.round_number );
+
+    for (;;)
+    {
+        maxreward = 50 * level.round_number;
+
+        if ( maxreward > 500 )
+            maxreward = 500;
+
+        level.zombie_vars["rebuild_barrier_cap_per_round"] = maxreward;
+        level.pro_tips_start_time = gettime();
+        level.zombie_last_run_time = gettime();
+
+        if ( isdefined( level.zombie_round_change_custom ) )
+            [[ level.zombie_round_change_custom ]]();
+        else
+        {
+            level thread maps\mp\zombies\_zm_audio::change_zombie_music( "round_start" );
+            maps\mp\zombies\_zm::round_one_up();
+        }
+
+        maps\mp\zombies\_zm_powerups::powerup_round_start();
+        players = get_players();
+        array_thread( players, maps\mp\zombies\_zm_blockers::rebuild_barrier_reward_reset );
+
+        if ( !( isdefined( level.headshots_only ) && level.headshots_only ) && !restart )
+            level thread maps\mp\zombies\_zm::award_grenades_for_survivors();
+
+        bbprint( "zombie_rounds", "round %d player_count %d", level.round_number, players.size );
+/#
+        println( "ZM >> round_think, round=" + level.round_number + ", player_count=" + players.size );
+#/
+        level.round_start_time = gettime();
+
+        while ( level.zombie_spawn_locations.size <= 0 )
+            wait 0.1;
+
+        level thread [[ level.round_spawn_func ]]();
+        level notify( "start_of_round" );
+        recordzombieroundstart();
+        players = getplayers();
+
+        for ( index = 0; index < players.size; index++ )
+        {
+            zonename = players[index] get_current_zone();
+
+            if ( isdefined( zonename ) )
+                players[index] recordzombiezone( "startingZone", zonename );
+        }
+
+        if ( isdefined( level.round_start_custom_func ) )
+            [[ level.round_start_custom_func ]]();
+
+        [[ level.round_wait_func ]]();
+        level.first_round = 0;
+        level notify( "end_of_round" );
+        level thread maps\mp\zombies\_zm_audio::change_zombie_music( "round_end" );
+        uploadstats();
+
+        if ( isdefined( level.round_end_custom_logic ) )
+            [[ level.round_end_custom_logic ]]();
+
+        players = get_players();
+
+        if ( isdefined( level.no_end_game_check ) && level.no_end_game_check )
+        {
+            level thread maps\mp\zombies\_zm::last_stand_revive();
+            level thread maps\mp\zombies\_zm::spectators_respawn();
+        }
+        else if ( 1 != players.size )
+            level thread maps\mp\zombies\_zm::spectators_respawn();
+
+        players = get_players();
+        array_thread( players, maps\mp\zombies\_zm_pers_upgrades_system::round_end );
+
+        level.round_number++;
+
+        setroundsplayed( level.round_number );
+        matchutctime = getutc();
+        players = get_players();
+
+        foreach ( player in players )
+        {
+            if ( level.curr_gametype_affects_rank && level.round_number > 3 + level.start_round )
+                player maps\mp\zombies\_zm_stats::add_client_stat( "weighted_rounds_played", level.round_number );
+
+            player maps\mp\zombies\_zm_stats::set_global_stat( "rounds", level.round_number );
+            player maps\mp\zombies\_zm_stats::update_playing_utc_time( matchutctime );
+        }
+
+        maps\mp\zombies\_zm::check_quickrevive_for_hotjoin();
+        level maps\mp\zombies\_zm::round_over();
+        level notify( "between_round_over" );
+        restart = 0;
+    }
 }
