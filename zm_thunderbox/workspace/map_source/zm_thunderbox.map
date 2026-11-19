@@ -331,6 +331,42 @@ iwmap 4
  ( -38272.004 31657.145 31407.91 ) ( -38272.004 -34425.145 31407.91 ) ( -38272.004 -34425.145 -35687.914 ) caulk 64 64 0 -40 0 0 lightmap_gray 16384 16384 0 0 0 0
  ( -38264 -34425.145 -35687.914 ) ( -38264 -34425.145 31407.91 ) ( -38264 31657.145 31407.91 ) caulk 64 64 0 -40 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
+// brush 35
+{
+ ( 191.99998 -1640 -1448 ) ( 191.99998 -1544 -1448 ) ( 152 -1544 -1448 ) clip 0.25 0.25 0.06640625 0.088256836 270 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 152 -1544 -1248 ) ( 191.99998 -1544 -1248 ) ( 191.99998 -1640 -1248 ) clip 0.25 0.25 0.06640625 0.088256836 270 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 152 -1544 -1248 ) ( 152 -1640 -1248 ) ( 152 -1640 -1448 ) clip -0.25 0.25 -0.06640625 0 0 -0 lightmap_gray 16384 16384 0 0 0 0
+ ( 152 -1640 -1248 ) ( 191.99998 -1640 -1248 ) ( 191.99998 -1640 -1448 ) clip 0.25 0.25 -0.088134766 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 191.99998 -1640 -1248 ) ( 191.99998 -1544 -1248 ) ( 191.99998 -1544 -1448 ) clip -0.25 0.25 -0.06640625 0 0 -0 lightmap_gray 16384 16384 0 0 0 0
+ ( 191.99998 -1544 -1248 ) ( 152 -1544 -1248 ) ( 152 -1544 -1448 ) clip 0.25 0.25 -0.088134766 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+}
+// brush 36
+{
+ ( -8 -1880 -1408 ) ( -128 -1880 -1408 ) ( -128 -1902.824 -1408 ) clip 0.25 0.25 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -128 -1902.824 -1296 ) ( -128 -1880 -1296 ) ( -8 -1880 -1296 ) clip 0.25 0.25 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -128 -1902.824 -1296 ) ( -8 -1902.824 -1296 ) ( -8 -1902.824 -1408 ) clip 0.25 0.25 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -8 -1902.824 -1296 ) ( -8 -1880 -1296 ) ( -8 -1880 -1408 ) clip 0.25 0.25 -0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -8 -1880 -1296 ) ( -128 -1880 -1296 ) ( -128 -1880 -1408 ) clip 0.25 0.25 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -128 -1880 -1296 ) ( -128 -1902.824 -1296 ) ( -128 -1902.824 -1408 ) clip 0.25 0.25 -0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+}
+// brush 37
+{
+ ( -328.58801 -1663.412 -1408 ) ( -328.58801 -1543.412 -1408 ) ( -351.41199 -1543.412 -1408 ) clip 0.25 0.25 -0.088012695 -0.16174316 270 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -351.41199 -1543.412 -1296 ) ( -328.58801 -1543.412 -1296 ) ( -328.58801 -1663.412 -1296 ) clip 0.25 0.25 -0.088012695 -0.16174316 270 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -351.41199 -1543.412 -1296 ) ( -351.41199 -1663.412 -1296 ) ( -351.41199 -1663.412 -1408 ) clip -0.25 0.25 0.088012695 0 0 -0 lightmap_gray 16384 16384 0 0 0 0
+ ( -351.41199 -1663.412 -1296 ) ( -328.58801 -1663.412 -1296 ) ( -328.58801 -1663.412 -1408 ) clip 0.25 0.25 0.16186523 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -328.58801 -1663.412 -1296 ) ( -328.58801 -1543.412 -1296 ) ( -328.58801 -1543.412 -1408 ) clip -0.25 0.25 0.088012695 0 0 -0 lightmap_gray 16384 16384 0 0 0 0
+ ( -328.58801 -1543.412 -1296 ) ( -351.41199 -1543.412 -1296 ) ( -351.41199 -1543.412 -1408 ) clip 0.25 0.25 0.16186523 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+}
+// brush 38
+{
+ ( -8 -1312.2338 -1408 ) ( -128 -1312.2338 -1408 ) ( -128 -1335.0577 -1408 ) clip 0.25 0.25 -0 0.23376465 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -128 -1335.0577 -1296 ) ( -128 -1312.2338 -1296 ) ( -8 -1312.2338 -1296 ) clip 0.25 0.25 -0 0.23376465 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -128 -1335.0577 -1296 ) ( -8 -1335.0577 -1296 ) ( -8 -1335.0577 -1408 ) clip 0.25 0.25 -0 -0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -8 -1335.0577 -1296 ) ( -8 -1312.2338 -1296 ) ( -8 -1312.2338 -1408 ) clip 0.25 0.25 -0.23376465 -0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -8 -1312.2338 -1296 ) ( -128 -1312.2338 -1296 ) ( -128 -1312.2338 -1408 ) clip 0.25 0.25 -0 -0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -128 -1312.2338 -1296 ) ( -128 -1335.0577 -1296 ) ( -128 -1335.0577 -1408 ) clip 0.25 0.25 -0.23376465 -0 0 0 lightmap_gray 16384 16384 0 0 0 0
+}
 }
 // entity 1
 {
@@ -832,5 +868,41 @@ iwmap 4
 "count" "9999"
 "script_forcespawn" "1"
 "script_disable_bleeder" "1"
+"angles" "0 90 0"
+}
+// entity 64
+{
+"classname" "zbarrier_zmcore_MagicBox"
+"origin" "168 -1592 -1448"
+"angles" "0 90 0"
+"barrieranimtime" "1"
+"script_noteworthy" "start_chest_zbarrier"
+"showalternatemodel" "0"
+"showupgradedmodel" "0"
+"type" "zmcore_MagicBox"
+"zbarrierboardanim1" "o_zombie_magic_box_fake_idle_twitch_a"
+"zbarrierboardanim2" "o_zombie_magic_box_leave"
+"zbarrierboardanim3" "o_zombie_magic_box_close"
+"zbarrierboardanim4" "o_zombie_magic_box_teddy_rise"
+"zbarrierboardanim5" "o_zombie_magic_box_teddy_rise"
+"zbarrierboardmodel1" "p6_anim_zm_magic_box_fake"
+"zbarrierboardmodel2" "p6_anim_zm_magic_box"
+"zbarrierboardmodel3" "p6_anim_zm_magic_box"
+"zbarrierboardmodel4" "tag_origin"
+"zbarrierboardmodel5" "tag_origin"
+"zbarriernumboards" "5"
+"zbarriertearanim1" "o_zombie_magic_box_fake_idle_twitch_b"
+"zbarriertearanim2" "o_zombie_magic_box_arrive"
+"zbarriertearanim3" "o_zombie_magic_box_open"
+"zbarriertearanim4" "o_zombie_magic_box_weapon_rise"
+"zbarriertearanim5" "o_zombie_magic_box_weapon_dual_rise"
+}
+// entity 65
+{
+"classname" "script_struct"
+"origin" "168 -1592 -1448"
+"targetname" "treasure_chest_use"
+"script_noteworthy" "start_chest"
+"zombie_cost" "950"
 "angles" "0 90 0"
 }
