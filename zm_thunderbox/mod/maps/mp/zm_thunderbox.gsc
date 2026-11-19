@@ -111,18 +111,12 @@ thunderbox_connected()
 	}
 }
 
-thunderbox_magicbox_init()
-{
-    start_chest = getstruct( "start_chest", "script_noteworthy" );
-    level.chests = [];
-    level.chests[level.chests.size] = start_chest;
-	
-	maps\mp\zombies\_zm_magicbox::treasure_chest_init( "start_chest" );
-}
-
 thunderbox_post_zm_init()
 {
-	level.player_out_of_playable_area_monitor = false;
+	SetDvar( "magic_chest_movable", 0 );
+	set_zombie_var( "below_world_check", -1500 );
+
+	level.player_out_of_playable_area_monitor = true;
 	level.player_too_many_weapons_monitor = true;
 	level._use_choke_weapon_hints = true;
 	level._use_choke_blockers = true;
@@ -135,16 +129,30 @@ thunderbox_post_zm_init()
 	maps\mp\zombies\_zm_weap_cymbal_monkey::init();
 	maps\mp\_zm_b2_sniperexplosive_zm::init();
 	
-	//thunderbox_magicbox_init();
 	level thread turn_on_perks();
-
-	// the saddle is at z 0 and the valley floor 3 300 below it
-	set_zombie_var( "below_world_check", -1500 );
 
 	if ( getdvarint( "zombie_unlock_all" ) > 0 )
 	{
-		level.round_number = 15;
+		level.round_number = 100;
 		level.first_round = 0;
+	}
+
+	// speedy gameplay
+	level.zombie_move_speed = 75;
+	for ( i = 1; i <= 70; i++ )
+	{
+		timer = level.zombie_vars["zombie_spawn_delay"];
+
+		if ( timer > 0.08 )
+		{
+			level.zombie_vars["zombie_spawn_delay"] = timer * 0.95;
+			continue;
+		}
+
+		if ( timer < 0.08 )
+		{
+			level.zombie_vars["zombie_spawn_delay"] = 0.08;
+		}
 	}
 }
 
