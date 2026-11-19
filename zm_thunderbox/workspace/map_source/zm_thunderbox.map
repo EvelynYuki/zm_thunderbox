@@ -822,7 +822,7 @@ iwmap 4
 // entity 59
 {
 "classname" "script_struct"
-"origin" "-1008 -1592 -1440"
+"origin" "-1008 -1600 -1440"
 "targetname" "start_zone_spawners"
 "script_string" "find_flesh"
 "script_noteworthy" "riser_location"
@@ -831,7 +831,7 @@ iwmap 4
 // entity 60
 {
 "classname" "script_struct"
-"origin" "-48 -544 -1440"
+"origin" "-72 -544 -1440"
 "targetname" "start_zone_spawners"
 "script_string" "find_flesh"
 "script_noteworthy" "riser_location"
@@ -840,7 +840,7 @@ iwmap 4
 // entity 61
 {
 "classname" "script_struct"
-"origin" "-48 -2720 -1440"
+"origin" "-72 -2720 -1440"
 "targetname" "start_zone_spawners"
 "script_string" "find_flesh"
 "script_noteworthy" "riser_location"
@@ -905,4 +905,279 @@ iwmap 4
 "script_noteworthy" "start_chest"
 "zombie_cost" "950"
 "angles" "0 90 0"
+}
+// entity 66
+{
+"classname" "node_negotiation_begin"
+"origin" "-72 -1936 -1440"
+"target" "pf389_auto2110"
+"animscript" "zm_mantle_over_40"
+"angles" "0 90 0"
+}
+// entity 67
+{
+"classname" "node_negotiation_end"
+"origin" "-72 -1848 -1440"
+"targetname" "pf389_auto2110"
+"angles" "0 90 0"
+}
+// entity 68
+{
+"classname" "node_pathnode"
+"origin" "-72 -1112 -1440"
+}
+// entity 69
+{
+"classname" "node_pathnode"
+"origin" "-72 -856 -1440"
+}
+// entity 70
+{
+"classname" "node_pathnode"
+"origin" "-72 -640 -1440"
+}
+// entity 71
+{
+"classname" "node_negotiation_begin"
+"origin" "-388 -1604 -1440"
+"target" "pf389_auto2109"
+"animscript" "zm_mantle_over_40"
+"angles" "0 0 0"
+}
+// entity 72
+{
+"classname" "node_negotiation_end"
+"origin" "-300 -1604 -1440"
+"targetname" "pf389_auto2109"
+"angles" "0 0 0"
+}
+// entity 73
+{
+"classname" "node_negotiation_end"
+"origin" "-72 -1368 -1440"
+"targetname" "pf389_auto2108"
+"angles" "0 270 0"
+}
+// entity 74
+{
+"classname" "node_negotiation_begin"
+"origin" "-72 -1280 -1440"
+"target" "pf389_auto2108"
+"animscript" "zm_mantle_over_40"
+"angles" "0 270 0"
+}
+// entity 75
+{
+"classname" "node_pathnode"
+"origin" "-504 -1600 -1440"
+}
+// entity 76
+{
+"classname" "node_pathnode"
+"origin" "-840 -1600 -1440"
+}
+// entity 77
+{
+"classname" "node_pathnode"
+"origin" "-680 -1600 -1440"
+}
+// entity 78
+{
+"classname" "node_pathnode"
+"origin" "-72 -2232 -1440"
+}
+// entity 79
+{
+"classname" "node_pathnode"
+"origin" "-72 -2040 -1440"
+}
+// entity 80
+{
+"classname" "node_pathnode"
+"origin" "-72 -2408 -1440"
+}
+// entity 81
+{
+"classname" "node_pathnode"
+"origin" "-72 -2592 -1440"
+}
+// entity 82
+{
+"classname" "node_pathnode"
+"origin" "-232 -1600 -1440"
+}
+// entity 83
+{
+"classname" "node_pathnode"
+"origin" "-232 -1432 -1440"
+}
+// entity 84
+{
+"classname" "node_pathnode"
+"origin" "-232 -1520 -1440"
+}
+// entity 85
+{
+"classname" "node_pathnode"
+"origin" "-232 -1680 -1440"
+}
+// entity 86
+{
+"classname" "node_pathnode"
+"origin" "-232 -1768 -1440"
+}
+// entity 87
+{
+"classname" "node_pathnode"
+"origin" "-120 -1680 -1440"
+}
+// entity 88
+{
+"classname" "node_pathnode"
+"origin" "-120 -1768 -1440"
+}
+// entity 89
+{
+"classname" "node_pathnode"
+"origin" "-120 -1600 -1440"
+}
+// entity 90
+{
+"classname" "node_pathnode"
+"origin" "-120 -1520 -1440"
+}
+// entity 91
+{
+"classname" "node_pathnode"
+"origin" "-120 -1432 -1440"
+}
+// entity 92
+{
+"classname" "node_pathnode"
+"origin" "-32 -1680 -1440"
+}
+// entity 93
+{
+"classname" "node_pathnode"
+"origin" "-32 -1768 -1440"
+}
+// entity 94
+{
+"classname" "node_pathnode"
+"origin" "-32 -1600 -1440"
+}
+// entity 95
+{
+"classname" "node_pathnode"
+"origin" "-32 -1520 -1440"
+}
+// entity 96
+{
+"classname" "node_pathnode"
+"origin" "-32 -1432 -1440"
+}
+// entity 97
+{
+"classname" "node_pathnode"
+"origin" "56 -1680 -1440"
+}
+// entity 98
+{
+"classname" "node_pathnode"
+"origin" "56 -1768 -1440"
+}
+// entity 99
+{
+"classname" "node_pathnode"
+"origin" "56 -1600 -1440"
+}
+// entity 100
+{
+"classname" "node_pathnode"
+"origin" "56 -1520 -1440"
+}
+// entity 101
+{
+"classname" "node_pathnode"
+"origin" "56 -1432 -1440"
+}
+// entity 102
+{
+"classname" "node_pathnode"
+"origin" "120 -1680 -1440"
+}
+// entity 103
+{
+"classname" "node_pathnode"
+"origin" "120 -1768 -1440"
+}
+// entity 104
+{
+"classname" "node_pathnode"
+"origin" "120 -1600 -1440"
+}
+// entity 105
+{
+"classname" "node_pathnode"
+"origin" "120 -1520 -1440"
+}
+// entity 106
+{
+"classname" "node_pathnode"
+"origin" "120 -1432 -1440"
+}
+// entity 107
+{
+"classname" "node_pathnode"
+"origin" "88 -1824 -1440"
+}
+// entity 108
+{
+"classname" "node_pathnode"
+"origin" "8 -1824 -1440"
+}
+// entity 109
+{
+"classname" "node_pathnode"
+"origin" "-192 -1824 -1440"
+}
+// entity 110
+{
+"classname" "node_pathnode"
+"origin" "-80 -1808 -1440"
+}
+// entity 111
+{
+"classname" "node_pathnode"
+"origin" "-272 -1824 -1440"
+}
+// entity 112
+{
+"classname" "node_pathnode"
+"origin" "-280 -1728 -1440"
+}
+// entity 113
+{
+"classname" "node_pathnode"
+"origin" "-280 -1472 -1440"
+}
+// entity 114
+{
+"classname" "node_pathnode"
+"origin" "-272 -1392 -1440"
+}
+// entity 115
+{
+"classname" "node_pathnode"
+"origin" "-176 -1392 -1440"
+}
+// entity 116
+{
+"classname" "node_pathnode"
+"origin" "24 -1392 -1440"
+}
+// entity 117
+{
+"classname" "node_pathnode"
+"origin" "88 -1376 -1440"
 }

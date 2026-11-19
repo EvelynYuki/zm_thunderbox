@@ -26,6 +26,7 @@ IWD_FILES = [
     "clientscripts\\mp\\gametypes\\zstandard.csc",
 
     "maps\\mp\\_zm_b2_sniperexplosive_zm.gsc",
+    "maps\\mp\\zm_thunderbox.d3dbsp.paths",
 ]
 
 def create_mod_iwd():
