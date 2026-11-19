@@ -43,7 +43,7 @@ main()
 	level.zombie_ai_limit = 24;
 
 	setup_characters();
-	thunderbox_setup_zones();
+	maps\mp\maptypes\_zm_usermap::start_zombie_mode( "start_zone" );
 }
 
 givecustomloadout( takeallweapons, alreadyspawned )
@@ -111,24 +111,13 @@ thunderbox_connected()
 	}
 }
 
-thunderbox_setup_zones()
-{
-	level.zone_manager_init_func = ::thunderbox_zone_init;
-	level.zones = [];
-
-	init_zones = [];
-	maps\mp\maptypes\_zm_usermap::start_zombie_mode( init_zones );
-}
-
-thunderbox_zone_init()
-{
-	//add_adjacent_zone( "start_zone", "lodge_zone", "yard_to_lodge" );
-}
-
 thunderbox_magicbox_init()
 {
-	level.chests = [];
-	//maps\mp\zombies\_zm_magicbox::treasure_chest_init( "start_chest" );
+    start_chest = getstruct( "start_chest", "script_noteworthy" );
+    level.chests = [];
+    level.chests[level.chests.size] = start_chest;
+	
+	maps\mp\zombies\_zm_magicbox::treasure_chest_init( "start_chest" );
 }
 
 thunderbox_post_zm_init()
@@ -146,8 +135,7 @@ thunderbox_post_zm_init()
 	maps\mp\zombies\_zm_weap_cymbal_monkey::init();
 	maps\mp\_zm_b2_sniperexplosive_zm::init();
 	
-	flag_wait( "initial_blackscreen_passed" );
-	thunderbox_magicbox_init();
+	//thunderbox_magicbox_init();
 	level thread turn_on_perks();
 
 	// the saddle is at z 0 and the valley floor 3 300 below it

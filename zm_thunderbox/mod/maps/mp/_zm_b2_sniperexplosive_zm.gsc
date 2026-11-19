@@ -37,9 +37,9 @@ b2_scavenger_bolt_is_damage( mod )
     return self.damageweapon == "b2_t5_sniper_explosive_bolt_zm" || self.damageweapon == "b2_t5_sniper_explosive_bolt_upgraded_zm";
 }
 
-b2_scavenger_bolt_damage_response()
+b2_scavenger_bolt_damage_response( mod, hit_location, hit_origin, player, amount )
 {
-    if ( self b2_scavenger_bolt_is_damage( self.damagemod ) )
+    if ( self b2_scavenger_bolt_is_damage( mod ) )
     {
         self.no_powerups = 1;
         self thread b2_scavenger_bolt_mist();

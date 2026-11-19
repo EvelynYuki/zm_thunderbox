@@ -28,5 +28,5 @@ index,weapon_name,upgrade_name,hint,cost,weapon_voice_over,weapon_voice_over_res
 26,usrpg_zm,usrpg_upgraded_zm,ZOMBIE_WEAPON_USRPG,3000,wpck_rpg,,,,true,,
 27,m32_zm,m32_upgraded_zm,ZOMBIE_WEAPON_M32,3000,wpck_m32,,,,true,,
 28,knife_ballistic_zm,knife_ballistic_upgraded_zm,ZOMBIE_WEAPON_KNIFE_BALLISTIC,10,sickle,,,,true,1,
-29,b2_t5_sniper_explosive_zm,b2_t5_sniper_explosive_upgraded_zm,B2_74FDAF7E_ZOMBIE_WEAPON_SNIPER_EXPLOSIVE,2000,,,,true,1,
-30,b2_t5_sniper_explosive_upgraded_zm,,B2_62C6B296_ZOMBIE_WEAPON_SNIPER_EXPLOSIVE_UPGRADED,5000,,,,true,1,
+29,b2_t5_sniper_explosive_zm,b2_t5_sniper_explosive_upgraded_zm,B2_74FDAF7E_ZOMBIE_WEAPON_SNIPER_EXPLOSIVE,2000,,,,true,true,
+30,b2_t5_sniper_explosive_upgraded_zm,,B2_62C6B296_ZOMBIE_WEAPON_SNIPER_EXPLOSIVE_UPGRADED,5000,,,,true,true,
