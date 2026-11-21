@@ -1290,12 +1290,3 @@ iwmap 4
 "model" "prefabs/zm_wood_barrier.map"
 "origin" "-64 -1888 -1456"
 }
-// entity 123
-{
-"classname" "script_struct"
-"model" "zombie_vending_revive"
-"origin" "-317.344 -1856 -1448"
-"angles" "0 90 0"
-"targetname" "zstandard_perks_zm_thunderbox zclassic_perks_zm_thunderbox"
-"script_noteworthy" "specialty_quickrevive"
-}
