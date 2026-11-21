@@ -3,15 +3,15 @@ iwmap 4
 "keepclear" flags 
 // entity 0
 {
-"sunlight" "0.35"
-"sundirection" "-14 225 0"
-"suncolor" "1 0.72 0.52"
-"sundiffusecolor" "0.55 0.65 0.95"
-"diffusefraction" "0.45"
-"ambient" "0.12"
-"_color" "0.55 0.65 0.95"
+"sunlight" "0.5"
+"sundirection" "-30 212 0"
+"suncolor" "0.62 0.72 1"
+"sundiffusecolor" "0.2 0.27 0.5"
+"diffusefraction" "0.6"
+"ambient" "0.16"
+"_color" "0.42 0.52 0.85"
 "classname" "worldspawn"
-"skyboxmodel" "skybox_dlc0_zm_nuketown"
+"skyboxmodel" "skybox_zm_thunderbox_nt"
 "northyaw" "90"
 "sunRadiosity" "1.2"
 "radiosityScale" "1.2"
@@ -367,6 +367,15 @@ iwmap 4
  ( -8 -1312.2338 -1296 ) ( -128 -1312.2338 -1296 ) ( -128 -1312.2338 -1408 ) clip 0.25 0.25 -0 -0 0 0 lightmap_gray 16384 16384 0 0 0 0
  ( -128 -1312.2338 -1296 ) ( -128 -1335.0577 -1296 ) ( -128 -1335.0577 -1408 ) clip 0.25 0.25 -0.23376465 -0 0 0 lightmap_gray 16384 16384 0 0 0 0
 }
+// brush 39
+{
+ ( 320 -384 -1456 ) ( -1216 -384 -1456 ) ( -1216 -2944 -1456 ) lightgrid_volume 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -1216 -2944 -1136 ) ( -1216 -384 -1136 ) ( 320 -384 -1136 ) lightgrid_volume 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -1216 -2944 -1136 ) ( 320 -2944 -1136 ) ( 320 -2944 -1456 ) lightgrid_volume 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 320 -2944 -1136 ) ( 320 -384 -1136 ) ( 320 -384 -1456 ) lightgrid_volume 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 320 -384 -1136 ) ( -1216 -384 -1136 ) ( -1216 -384 -1456 ) lightgrid_volume 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -1216 -384 -1136 ) ( -1216 -2944 -1136 ) ( -1216 -2944 -1456 ) lightgrid_volume 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+}
 }
 // entity 1
 {
@@ -416,15 +425,15 @@ iwmap 4
 // entity 6
 {
 "classname" "reflection_probe"
-"origin" "-320 -1689.24 -1431.82"
+"origin" "-240 -1689.24 -1387.82"
 }
 // entity 7
 {
 "classname" "light"
 "def" "white_light"
-"radius" "100"
+"radius" "220"
 "_color" "0.42 0.345 0.204"
-"intensity" "0.7"
+"intensity" "1.0"
 "origin" "-317.073 -1687.84 -1312"
 "light" "1.0"
 }
@@ -527,60 +536,60 @@ iwmap 4
 // entity 22
 {
 "classname" "reflection_probe"
-"origin" "-320 -1521.24 -1431.82"
+"origin" "-240 -1521.24 -1387.82"
 }
 // entity 23
 {
 "classname" "light"
 "def" "white_light"
-"radius" "100"
+"radius" "220"
 "_color" "0.42 0.345 0.204"
-"intensity" "0.7"
+"intensity" "1.0"
 "origin" "-317.073 -1519.84 -1312"
 "light" "1.0"
 }
 // entity 24
 {
 "classname" "reflection_probe"
-"origin" "-153.912 -1345.24 -1431.82"
+"origin" "-153.912 -1425.24 -1387.82"
 }
 // entity 25
 {
 "classname" "light"
 "def" "white_light"
-"radius" "100"
+"radius" "220"
 "_color" "0.42 0.345 0.204"
-"intensity" "0.7"
+"intensity" "1.0"
 "origin" "-151.393 -1343.84 -1312"
 "light" "1.0"
 }
 // entity 26
 {
 "classname" "reflection_probe"
-"origin" "14.088 -1345.24 -1431.82"
+"origin" "14.088 -1425.24 -1387.82"
 }
 // entity 27
 {
 "classname" "light"
 "def" "white_light"
-"radius" "100"
+"radius" "220"
 "_color" "0.42 0.345 0.204"
-"intensity" "0.7"
+"intensity" "1.0"
 "origin" "16.607 -1343.84 -1312"
 "light" "1.0"
 }
 // entity 28
 {
 "classname" "reflection_probe"
-"origin" "14.088 -1873.24 -1431.82"
+"origin" "14.088 -1793.24 -1387.82"
 }
 // entity 29
 {
 "classname" "light"
 "def" "white_light"
-"radius" "100"
+"radius" "220"
 "_color" "0.42 0.345 0.204"
-"intensity" "0.7"
+"intensity" "1.0"
 "origin" "16.607 -1871.84 -1312"
 "light" "1.0"
 }
@@ -588,16 +597,16 @@ iwmap 4
 {
 "classname" "light"
 "def" "white_light"
-"radius" "100"
+"radius" "220"
 "_color" "0.42 0.345 0.204"
-"intensity" "0.7"
+"intensity" "1.0"
 "origin" "-151.393 -1871.84 -1312"
 "light" "1.0"
 }
 // entity 31
 {
 "classname" "reflection_probe"
-"origin" "-153.912 -1873.24 -1431.82"
+"origin" "-153.912 -1793.24 -1387.82"
 }
 // entity 32
 {
@@ -848,7 +857,7 @@ iwmap 4
 }
 // entity 62
 {
-"classname" "actor_zm_nuked_basic_02"
+"classname" "actor_zm_transit_basic_05"
 "origin" "-136 -1480 -1272"
 "spawnflags" "3"
 "script_noteworthy" "zombie_spawner"
@@ -860,7 +869,7 @@ iwmap 4
 }
 // entity 63
 {
-"classname" "actor_zm_nuked_basic_01"
+"classname" "actor_zm_transit_basic_01"
 "origin" "-136 -1560 -1272"
 "spawnflags" "3"
 "script_noteworthy" "zombie_spawner"
@@ -1289,4 +1298,119 @@ iwmap 4
 "classname" "misc_prefab"
 "model" "prefabs/zm_wood_barrier.map"
 "origin" "-64 -1888 -1456"
+}
+// entity 123
+{
+"classname" "actor_zm_transit_basic_08"
+"origin" "-136 -1320 -1272"
+"spawnflags" "3"
+"script_noteworthy" "zombie_spawner"
+"export" "3"
+"count" "9999"
+"script_forcespawn" "1"
+"script_disable_bleeder" "1"
+"angles" "0 90 0"
+}
+// entity 124
+{
+"classname" "script_struct"
+"origin" "-232 -1862 -1448"
+"angles" "0 180 0"
+"targetname" "zm_perk_machine"
+"script_noteworthy" "specialty_armorvest"
+"model" "zombie_vending_jugg"
+}
+// entity 125
+{
+"classname" "script_struct"
+"origin" "72 -1867 -1448"
+"angles" "0 180 0"
+"targetname" "zm_perk_machine"
+"script_noteworthy" "specialty_fastreload"
+"model" "zombie_vending_sleight"
+}
+// entity 126
+{
+"classname" "script_struct"
+"origin" "-232 -1336 -1448"
+"angles" "0 0 0"
+"targetname" "zm_perk_machine"
+"script_noteworthy" "specialty_rof"
+"model" "zombie_vending_doubletap2"
+}
+// entity 127
+{
+"classname" "script_struct"
+"origin" "72 -1344 -1448"
+"angles" "0 0 0"
+"targetname" "zm_perk_machine"
+"script_noteworthy" "specialty_longersprint"
+"model" "zombie_vending_marathon"
+}
+// entity 128
+{
+"classname" "script_struct"
+"origin" "-317 -1780 -1448"
+"angles" "0 90 0"
+"targetname" "zm_perk_machine"
+"script_noteworthy" "specialty_quickrevive"
+"model" "zombie_vending_revive"
+}
+// entity 129
+{
+"classname" "script_struct"
+"origin" "-308 -1432 -1448"
+"angles" "0 90 0"
+"targetname" "zm_perk_machine"
+"script_noteworthy" "specialty_weapupgrade"
+"model" "p6_anim_zm_buildable_pap"
+"target" "tb_pap_flag"
+}
+// entity 130
+{
+"classname" "script_struct"
+"origin" "-321.5 -1403 -1398.5"
+"angles" "0 270 180"
+"targetname" "tb_pap_flag"
+"model" "zombie_sign_please_wait"
+}
+// entity 131
+{
+"classname" "light"
+"def" "white_light"
+"radius" "340"
+"_color" "1 0.86 0.66"
+"intensity" "0.75"
+"origin" "-200 -1740 -1272"
+"light" "1.0"
+}
+// entity 132
+{
+"classname" "light"
+"def" "white_light"
+"radius" "340"
+"_color" "1 0.86 0.66"
+"intensity" "0.75"
+"origin" "60 -1740 -1272"
+"light" "1.0"
+}
+// entity 133
+{
+"classname" "light"
+"def" "white_light"
+"radius" "340"
+"_color" "1 0.86 0.66"
+"intensity" "0.75"
+"origin" "-200 -1476 -1272"
+"light" "1.0"
+}
+// entity 134
+{
+"classname" "light"
+"def" "white_light"
+"radius" "340"
+"_color" "1 0.86 0.66"
+"intensity" "0.75"
+"origin" "60 -1476 -1272"
+"light" "1.0"
 }

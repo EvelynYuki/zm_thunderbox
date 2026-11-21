@@ -28,11 +28,11 @@ main()
 	onplayerconnect_callback( ::thunderbox_connected );
 
 	// perks the Nuketown assets carry
-	level.zombiemode_using_pack_a_punch = 0;
+	level.zombiemode_using_pack_a_punch = 1;
 	level.zombiemode_reusing_pack_a_punch = 0;
 	level.zombiemode_using_revive_perk = 1;
 	level.zombiemode_using_juggernaut_perk = 1;
-	level.zombiemode_using_marathon_perk = 0;
+	level.zombiemode_using_marathon_perk = 1;
 	level.zombiemode_using_doubletap_perk = 1;
 	level.zombiemode_using_sleightofhand_perk = 1;
 	level.zombiemode_using_tombstone_perk = 0;
@@ -170,6 +170,10 @@ turn_on_perks()
 	level notify( "juggernog_on" );
 	wait_network_frame();
 	level notify( "sleight_on" );
+	wait_network_frame();
+	level notify( "marathon_on" );
+	wait_network_frame();
+	level notify( "Pack_A_Punch_on" );
 }
 
 thunderbox_offhand_weapon_override()
