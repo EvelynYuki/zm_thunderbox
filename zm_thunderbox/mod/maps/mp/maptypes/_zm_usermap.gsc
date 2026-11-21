@@ -116,6 +116,21 @@ setup_zombie_defaults()
 	level._post_zm_overrides_func = ::post_zm_init_overrides;
 }
 
+is_exterior_goal_id( barrier_id )
+{
+	goals = getstructarray( "exterior_goal", "targetname" );
+
+	for ( i = 0; i < goals.size; i++ )
+	{
+		if ( isdefined( goals[ i ].script_string ) && goals[ i ].script_string == barrier_id )
+		{
+			return true;
+		}
+	}
+
+	return false;
+}
+
 assert_zone_spawn_locations_validity( spawn_locations )
 {
 	for ( i = 0; i < spawn_locations.size; i++ )
@@ -166,7 +181,7 @@ assert_zone_spawn_locations_validity( spawn_locations )
 			if ( tok != "brutus_location" && tok != "mechz_location" )
 			{
 				assert( isdefined( loc.script_string ) );
-				assert( loc.script_string == "find_flesh" );
+				assert( loc.script_string == "find_flesh" || is_exterior_goal_id( loc.script_string ) );
 			}
 		}
 	}

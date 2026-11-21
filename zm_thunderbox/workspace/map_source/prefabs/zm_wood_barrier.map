@@ -1,0 +1,80 @@
+iwmap 4
+"000_Global" flags  active
+// entity 0
+{
+"classname" "worldspawn"
+}
+// entity 1
+{
+"classname" "node_negotiation_begin"
+"origin" "-4 -35 16"
+"target" "pf389_auto2110"
+"animscript" "zm_mantle_over_40"
+"angles" "0 90 0"
+"targetname" "tb_barrier_south"
+"script_string" "tb_baricade_south"
+}
+// entity 2
+{
+"classname" "zbarrier_zmcore_BasicWoodBarrier"
+"origin" "-4 -35 48"
+"angles" "0 90 0"
+"targetname" "tb_barrier_south"
+"script_string" "tb_baricade_south"
+"type" "zmcore_BasicWoodBarrier"
+"zbarriernumboards" "6"
+"showupgradedmodel" "0"
+"showalternatemodel" "0"
+"barrieranimtime" "0"
+"zbarrierboardmodel1" "p6_anim_zm_barricade_board_01"
+"zbarrierupgradedboardmodel1" "p6_anim_zm_barricade_board_01_upgrade"
+"zbarriertearanim1" "o_zombie_board_1_pull"
+"zbarrierboardanim1" "o_zombie_board_1_repair"
+"zbarrierboardmodel2" "p6_anim_zm_barricade_board_02"
+"zbarrierupgradedboardmodel2" "p6_anim_zm_barricade_board_02_upgrade"
+"zbarriertearanim2" "o_zombie_board_2_pull"
+"zbarrierboardanim2" "o_zombie_board_2_repair"
+"zbarrierboardmodel3" "p6_anim_zm_barricade_board_03"
+"zbarrierupgradedboardmodel3" "p6_anim_zm_barricade_board_03_upgrade"
+"zbarriertearanim3" "o_zombie_board_3_pull"
+"zbarrierboardanim3" "o_zombie_board_3_repair"
+"zbarrierboardmodel4" "p6_anim_zm_barricade_board_04"
+"zbarrierupgradedboardmodel4" "p6_anim_zm_barricade_board_04_upgrade"
+"zbarriertearanim4" "o_zombie_board_4_pull"
+"zbarrierboardanim4" "o_zombie_board_4_repair"
+"zbarrierboardmodel5" "p6_anim_zm_barricade_board_05"
+"zbarrierupgradedboardmodel5" "p6_anim_zm_barricade_board_05_upgrade"
+"zbarriertearanim5" "o_zombie_board_5_pull"
+"zbarrierboardanim5" "o_zombie_board_5_repair"
+"zbarrierboardmodel6" "p6_anim_zm_barricade_board_06"
+"zbarrierupgradedboardmodel6" "p6_anim_zm_barricade_board_06_upgrade"
+"zbarriertearanim6" "o_zombie_board_6_pull"
+"zbarrierboardanim6" "o_zombie_board_6_repair"
+}
+// entity 3
+{
+"classname" "script_struct"
+"origin" "-4 -38 12"
+"angles" "0 90 0"
+"targetname" "exterior_goal"
+"target" "tb_barrier_south"
+"script_string" "tb_baricade_south"
+}
+// entity 4
+{
+"classname" "script_struct"
+"origin" "-4 9 12"
+"angles" "0 90 0"
+"targetname" "tb_barrier_south"
+"script_string" "tb_baricade_south"
+"radius" "36"
+"height" "64"
+}
+// entity 5
+{
+"classname" "node_negotiation_end"
+"origin" "-4 45 16"
+"targetname" "pf389_auto2110"
+"angles" "0 90 0"
+"script_string" "tb_baricade_south"
+}
