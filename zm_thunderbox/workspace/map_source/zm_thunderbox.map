@@ -1414,3 +1414,23 @@ iwmap 4
 "origin" "60 -1476 -1272"
 "light" "1.0"
 }
+// entity 135
+{
+"classname" "reflection_probe"
+"origin" "-65.912 -1705.24 -1387.82"
+}
+// entity 136
+{
+"classname" "reflection_probe"
+"origin" "-25.912 -1521.24 -1387.82"
+}
+// entity 137
+{
+"classname" "reflection_probe"
+"origin" "-153.912 -1601.24 -1387.82"
+}
+// entity 138
+{
+"classname" "reflection_probe"
+"origin" "86.088 -1585.24 -1387.82"
+}
