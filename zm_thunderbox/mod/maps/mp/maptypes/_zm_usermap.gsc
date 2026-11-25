@@ -567,7 +567,9 @@ add_zombie_weapon2( weapon_name, upgrade_name, hint, cost, weaponvo, weaponvores
 	struct.ammo_cost = ammo_cost;
 	level.zombie_weapons[weapon_name] = struct;
 
-	if ( isdefined( level.zombiemode_reusing_pack_a_punch ) && level.zombiemode_reusing_pack_a_punch && isdefined( upgrade_name ) )
+	// zm/pap_attach.csv gives each upgraded weapon its default attachment (the Galil's reflex sight, ...);
+	// stock only reads it when repacking is on, which left Pack-a-Punched weapons bare
+	if ( isdefined( upgrade_name ) )
 		add_attachments( weapon_name, upgrade_name );
 
 	if ( isdefined( create_vox ) )

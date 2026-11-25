@@ -1434,3 +1434,56 @@ iwmap 4
 "classname" "reflection_probe"
 "origin" "86.088 -1585.24 -1387.82"
 }
+// entity 139
+{
+"classname" "trigger_multiple"
+"targetname" "ambient_package"
+"script_ambientroom" "thunderbox_room"
+"script_ambientpriority" "2"
+"spawnflags" "128"
+// brush 0
+{
+ ( 185 -1335 -1448 ) ( -329 -1335 -1448 ) ( -329 -1881 -1448 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -329 -1881 -1248 ) ( -329 -1335 -1248 ) ( 185 -1335 -1248 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -329 -1881 -1248 ) ( 185 -1881 -1248 ) ( 185 -1881 -1448 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 185 -1881 -1248 ) ( 185 -1335 -1248 ) ( 185 -1335 -1448 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( 185 -1335 -1248 ) ( -329 -1335 -1248 ) ( -329 -1335 -1448 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+ ( -329 -1335 -1248 ) ( -329 -1881 -1248 ) ( -329 -1881 -1448 ) trigger 64 64 0 0 0 0 lightmap_gray 16384 16384 0 0 0 0
+}
+}
+// entity 140
+{
+"classname" "script_struct"
+"origin" "-760 -1600 -1440"
+"angles" "0 0 0"
+"targetname" "start_zone_spawners"
+"script_noteworthy" "dog_location"
+"script_string" "find_flesh"
+}
+// entity 141
+{
+"classname" "script_struct"
+"origin" "-72 -760 -1440"
+"angles" "0 270 0"
+"targetname" "start_zone_spawners"
+"script_noteworthy" "dog_location"
+"script_string" "find_flesh"
+}
+// entity 142
+{
+"classname" "script_struct"
+"origin" "-72 -2480 -1440"
+"angles" "0 90 0"
+"targetname" "start_zone_spawners"
+"script_noteworthy" "dog_location"
+"script_string" "find_flesh"
+}
+// entity 143
+{
+"classname" "script_struct"
+"origin" "-540 -1600 -1440"
+"angles" "0 0 0"
+"targetname" "start_zone_spawners"
+"script_noteworthy" "dog_location"
+"script_string" "find_flesh"
+}

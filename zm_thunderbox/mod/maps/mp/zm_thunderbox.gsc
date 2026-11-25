@@ -9,6 +9,7 @@
 main()
 {
 	replaceFunc( getFunction( "maps/mp/zombies/_zm", "round_think" ), ::thunderbox_round_think );
+	replaceFunc( getFunction( "maps/mp/zombies/_zm_weapons", "has_weapon_or_attachments" ), ::thunderbox_has_weapon_or_attachments );
 
 	maps\mp\maptypes\_zm_usermap::setup_zombie_defaults();
 	level.raygun2_included = 0;
@@ -188,6 +189,23 @@ thunderbox_offhand_weapon_override()
 	register_melee_weapon_for_level( "knife_zm" );
 	level.zombie_melee_weapon_player_init = "knife_zm";
 	level.zombie_equipment_player_init = undefined;
+}
+
+thunderbox_has_weapon_or_attachments( weaponname )
+{
+	if ( self hasweapon( weaponname ) )
+		return true;
+
+	weaponname = get_base_name( tolower( weaponname ) );
+	weapons = self getweaponslist( 1 );
+
+	foreach ( weapon in weapons )
+	{
+		if ( get_base_name( tolower( weapon ) ) == weaponname )
+			return true;
+	}
+
+	return false;
 }
 
 thunderbox_round_think( restart )

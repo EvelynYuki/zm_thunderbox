@@ -3,6 +3,7 @@
 #include clientscripts\mp\zombies\_zm_weapons;
 #include clientscripts\mp\zombies\_zm_utility;
 #include clientscripts\mp\_music;
+#include clientscripts\mp\_ambientpackage;
 
 main()
 {
@@ -26,6 +27,7 @@ main()
 	level._override_eye_fx = level._effect["blue_eyes"];
 
 	clientscripts\mp\maptypes\_zm_usermap::start_zombie_mode();
+	thunderbox_ambience();
 
 	level.legacy_cymbal_monkey = 1;
 	clientscripts\mp\zombies\_zm_weap_cymbal_monkey::init();
@@ -34,6 +36,18 @@ main()
 
 	waitforclient( 0 );
 	println( "*** Client : '" + level.script + "' map running..." );
+}
+
+// reverb presets come from zmb_thunderbox.all; the map's "ambient_package" trigger switches the room
+thunderbox_ambience()
+{
+	declareambientroom( "outdoor", 1 );
+	setambientroomreverb( "outdoor", "socotra_outdoor", 1, 1 );
+	setambientroomcontext( "outdoor", "ringoff_plr", "outdoor" );
+
+	declareambientroom( "thunderbox_room" );
+	setambientroomreverb( "thunderbox_room", "socotra_mediumroom", 1, 1 );
+	setambientroomcontext( "thunderbox_room", "ringoff_plr", "indoor" );
 }
 
 // the zombies round scripts switch to these music states; an undeclared one asserts in _music::updatemusic

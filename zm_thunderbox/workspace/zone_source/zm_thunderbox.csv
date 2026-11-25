@@ -3360,7 +3360,6 @@ xanim,fxanim_gp_roofvent_small_wobble_anim
 fxeffectdef,maps/zombie/fx_zmb_impact_noharm
 techset,mc_skycubemaphdr_1f117w7u
 xmodel,skybox_zm_thunderbox_nt
-sndbank,zmb_nuked_real.all
 techset,mc_lit_sm_b0c0s0_q94f27qw
 techset,mc_sw4_3d_thermal_char_17f49w63
 techset,mc_sw4_3d_char_eye_cornea_2eww29wu
