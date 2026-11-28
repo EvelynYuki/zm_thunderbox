@@ -1,9 +1,10 @@
 // zm_thunderbox - client script
+#include clientscripts\mp\_music;
+#include clientscripts\mp\_audio;
 #include clientscripts\mp\_utility;
+#include clientscripts\mp\_ambientpackage;
 #include clientscripts\mp\zombies\_zm_weapons;
 #include clientscripts\mp\zombies\_zm_utility;
-#include clientscripts\mp\_music;
-#include clientscripts\mp\_ambientpackage;
 
 main()
 {
@@ -29,6 +30,11 @@ main()
 	clientscripts\mp\maptypes\_zm_usermap::start_zombie_mode();
 	thunderbox_ambience();
 
+	// keep vision/zm_thunderbox.vision (TranZit's base grade) on, as TranZit does; with none registered the game
+	// falls back to its default grade, and to "undefined" after last stand, which blows out the perk and box fx
+	init_fog_vol_to_visionset_monitor( "zm_thunderbox", 0 );
+	fog_vol_to_visionset_set_suffix( "" );
+
 	level.legacy_cymbal_monkey = 1;
 	clientscripts\mp\zombies\_zm_weap_cymbal_monkey::init();
 
@@ -36,6 +42,31 @@ main()
 
 	waitforclient( 0 );
 	println( "*** Client : '" + level.script + "' map running..." );
+
+	level thread thunderbox_wind();
+}
+
+// wind over the wasteland: Nuketown's desolate wind loops round the bunker, and gusts blowing through at random
+thunderbox_wind()
+{
+	soundloopemitter( "amb_nuked_wind_line_l", ( -900, -900, -1300 ) );
+	soundloopemitter( "amb_nuked_wind_line_r", ( 800, -2300, -1300 ) );
+	soundloopemitter( "amb_spooky_wind_l", ( -900, -2400, -1320 ) );
+	soundloopemitter( "amb_spooky_wind_r", ( 800, -800, -1320 ) );
+
+	gusts = [];
+	gusts[0] = "amb_nuked_wind_gust";
+	gusts[1] = "amb_nuked_wind_gust_whistle";
+	gusts[2] = "amb_nuked_wind_gust_metal";
+
+	for ( ;; )
+	{
+		wait randomfloatrange( 5, 12 );
+		angle = randomfloatrange( 0, 360 );
+		distance = randomfloatrange( 450, 1200 );
+		origin = ( -72 + cos( angle ) * distance, -1600 + sin( angle ) * distance, -1300 + randomfloatrange( 0, 200 ) );
+		playsound( 0, gusts[randomint( gusts.size )], origin );
+	}
 }
 
 // reverb presets come from zmb_thunderbox.all; the map's "ambient_package" trigger switches the room

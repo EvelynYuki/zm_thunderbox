@@ -1,0 +1,4 @@
+a0,b1,c2,d3,e4,f5,g6,h7,i8,j9,k10,l11,m12,n13,o14,p15,q16,r17,s18,t19
+maxnum_map,1,,,,,,,,,,,,,,,,,,
+zm_thunderbox,cdc,cia,ZMUI_THUNDERBOX,menu_zm_map_signpost_nuketown,0,ZMUI_DESC_MAP_THUNDERBOX,compass_overlay_map_nuked,SMALL,NO,YES,0,ZMUI_CDC_SHORT,ZMUI_CIA_SHORT,faction_cdc,faction_cia,80,30,0,top
+default,cdc,cia,,,,,,,,,,,,,,,,,

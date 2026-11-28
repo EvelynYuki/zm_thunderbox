@@ -16,6 +16,8 @@ init()
 
     // bolt death
     maps\mp\zombies\_zm_spawner::register_zombie_damage_callback( ::b2_scavenger_bolt_damage_response );
+    // the damage callbacks only run for hits a zombie survives; a bolt that kills outright needs the death event
+    maps\mp\zombies\_zm_spawner::register_zombie_death_event_callback( ::b2_scavenger_bolt_death_event );
     level thread b2_scavenger_bolt_on_player_connect();
 
     // thermal scope
@@ -48,8 +50,30 @@ b2_scavenger_bolt_damage_response( mod, hit_location, hit_origin, player, amount
     return 0;
 }
 
+b2_scavenger_bolt_death_event()
+{
+    if ( isdefined( self.b2_bolt_misted ) )
+    {
+        return;
+    }
+
+    if ( self b2_scavenger_bolt_is_damage( self.damagemod ) )
+    {
+        self.b2_bolt_misted = 1;
+        origin = self gettagorigin( "J_SpineLower" );
+
+        if ( !isdefined( origin ) )
+        {
+            origin = self.origin;
+        }
+
+        playfx( level._effect["b2_scavenger_bolt_death_mist"], origin );
+    }
+}
+
 b2_scavenger_bolt_mist()
 {
+    self.b2_bolt_misted = 1;
     origin = self gettagorigin( "J_SpineLower" );
 
     if ( !isdefined( origin ) )
@@ -61,7 +85,7 @@ b2_scavenger_bolt_mist()
 
     if ( isdefined( self ) )
     {
-        self dodamage( self.health + 666, self.origin );
+        self delete();
     }
 }
 

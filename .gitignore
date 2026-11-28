@@ -2,7 +2,8 @@
 *.ipak
 *.ff
 *.iwd
-*.bak*.sabl
+*.bak
+*.sabl
 *.sabs
-zm_thunderbox/soundbank/zone_out/
-zm_thunderbox/soundbank/zone_source/
+zm_thunderbox/oat_mod/zone_out/
+zm_thunderbox/oat_mod/zone_source/

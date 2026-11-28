@@ -4,12 +4,15 @@
 #include maps\mp\zombies\_zm_utility;
 #include maps\mp\zombies\_zm_weapons;
 #include maps\mp\zombies\_zm_zonemgr;
+#include maps\mp\zombies\_zm_blocker;
 #include maps\mp\_zm_b2_sniperexplosive_zm;
 
 main()
 {
 	replaceFunc( getFunction( "maps/mp/zombies/_zm", "round_think" ), ::thunderbox_round_think );
 	replaceFunc( getFunction( "maps/mp/zombies/_zm_weapons", "has_weapon_or_attachments" ), ::thunderbox_has_weapon_or_attachments );
+
+	replaceFunc( getFunction( "maps/mp/zombies/_zm_blockers", "blocker_trigger_think" ), ::thunderbox_trigger_think );
 
 	maps\mp\maptypes\_zm_usermap::setup_zombie_defaults();
 	level.raygun2_included = 0;
@@ -336,5 +339,180 @@ thunderbox_round_think( restart )
         level maps\mp\zombies\_zm::round_over();
         level notify( "between_round_over" );
         restart = 0;
+    }
+}
+
+thunderbox_trigger_think()
+{
+    self endon( "blocker_hacked" );
+
+    if ( isdefined( level.no_board_repair ) && level.no_board_repair )
+        return;
+
+/#
+    println( "ZM >> TRIGGER blocker_trigger_think " );
+#/
+    level endon( "stop_blocker_think" );
+    cost = 10;
+
+    if ( isdefined( self.zombie_cost ) )
+        cost = self.zombie_cost;
+
+    original_cost = cost;
+
+    if ( !isdefined( self.unitrigger_stub ) )
+    {
+        radius = 94.21;
+        height = 94.21;
+
+        if ( isdefined( self.trigger_location ) )
+            trigger_location = self.trigger_location;
+        else
+            trigger_location = self;
+
+        if ( isdefined( trigger_location.radius ) )
+            radius = trigger_location.radius;
+
+        if ( isdefined( trigger_location.height ) )
+            height = trigger_location.height;
+
+        trigger_pos = groundpos( trigger_location.origin ) + vectorscale( ( 0, 0, 1 ), 4.0 );
+        self.unitrigger_stub = spawnstruct();
+        self.unitrigger_stub.origin = trigger_pos;
+        self.unitrigger_stub.radius = radius;
+        self.unitrigger_stub.height = height;
+        self.unitrigger_stub.script_unitrigger_type = "unitrigger_radius";
+        self.unitrigger_stub.hint_string = get_hint_string( self, "default_reward_barrier_piece" );
+        self.unitrigger_stub.cursor_hint = "HINT_NOICON";
+        self.unitrigger_stub.trigger_target = self;
+        maps\mp\zombies\_zm_unitrigger::register_static_unitrigger( self.unitrigger_stub, ::blocker_unitrigger_think );
+        maps\mp\zombies\_zm_unitrigger::unregister_unitrigger( self.unitrigger_stub );
+
+        if ( !isdefined( trigger_location.angles ) )
+            trigger_location.angles = ( 0, 0, 0 );
+
+        self.unitrigger_stub.origin = groundpos( trigger_location.origin ) + vectorscale( ( 0, 0, 1 ), 4.0 ) + anglestoforward( trigger_location.angles ) * -11;
+    }
+
+    self thread trigger_delete_on_repair();
+    thread maps\mp\zombies\_zm_unitrigger::register_static_unitrigger( self.unitrigger_stub, ::blocker_unitrigger_think );
+/#
+    if ( getdvarint( #"zombie_debug" ) > 0 )
+        thread debug_blocker( trigger_pos, radius, height );
+#/
+
+    while ( true )
+    {
+        self waittill( "trigger", player );
+        has_perk = player has_blocker_affecting_perk();
+
+        if ( all_chunks_intact( self, self.barrier_chunks ) )
+        {
+            self notify( "all_boards_repaired" );
+            return;
+        }
+
+        if ( no_valid_repairable_boards( self, self.barrier_chunks ) )
+        {
+            self notify( "no valid boards" );
+            return;
+        }
+
+        if ( isdefined( level._zm_blocker_trigger_think_return_override ) )
+        {
+            if ( self [[ level._zm_blocker_trigger_think_return_override ]]( player ) )
+                return;
+        }
+
+        while ( true )
+        {
+            players = get_players();
+
+            if ( player_fails_blocker_repair_trigger_preamble( player, players, self.unitrigger_stub.trigger, 0 ) )
+                break;
+
+            if ( isdefined( self.zbarrier ) )
+            {
+                chunk = get_random_destroyed_chunk( self, self.barrier_chunks );
+                self thread replace_chunk( self, chunk, has_perk, true );
+            }
+            else
+            {
+                chunk = get_random_destroyed_chunk( self, self.barrier_chunks );
+
+                if ( isdefined( chunk.script_parameter ) && chunk.script_parameters == "repair_board" || chunk.script_parameters == "barricade_vents" )
+                {
+                    if ( isdefined( chunk.unbroken_section ) )
+                    {
+                        chunk show();
+                        chunk solid();
+                        chunk.unbroken_section self_delete();
+                    }
+                }
+                else
+                    chunk show();
+
+                if ( !isdefined( chunk.script_parameters ) || chunk.script_parameters == "board" || chunk.script_parameters == "repair_board" || chunk.script_parameters == "barricade_vents" )
+                {
+                    if ( !( isdefined( level.use_clientside_board_fx ) && level.use_clientside_board_fx ) )
+                    {
+                        if ( !isdefined( chunk.material ) || isdefined( chunk.material ) && chunk.material != "rock" )
+                            chunk play_sound_on_ent( "rebuild_barrier_piece" );
+
+                        playsoundatposition( "zmb_cha_ching", ( 0, 0, 0 ) );
+                    }
+                }
+
+                if ( chunk.script_parameters == "bar" )
+                {
+                    chunk play_sound_on_ent( "rebuild_barrier_piece" );
+                    playsoundatposition( "zmb_cha_ching", ( 0, 0, 0 ) );
+                }
+
+                if ( isdefined( chunk.script_parameters ) )
+                {
+                    if ( chunk.script_parameters == "bar" )
+                    {
+                        if ( isdefined( chunk.script_noteworthy ) )
+                        {
+                            if ( chunk.script_noteworthy == "5" )
+                                chunk hide();
+                            else if ( chunk.script_noteworthy == "3" )
+                                chunk hide();
+                        }
+                    }
+                }
+
+                self thread replace_chunk( self, chunk, has_perk, true );
+            }
+
+            if ( isdefined( self.clip ) )
+            {
+                self.clip enable_trigger();
+                self.clip disconnectpaths();
+            }
+            else
+                blocker_disconnect_paths( self.neg_start, self.neg_end );
+
+            bbprint( "zombie_uses", "playername %s playerscore %d round %d cost %d name %s x %f y %f z %f type %s", player.name, player.score, level.round_number, original_cost, self.target, self.origin, "repair" );
+            self do_post_chunk_repair_delay( has_perk );
+
+            if ( !is_player_valid( player ) )
+                break;
+
+            player handle_post_board_repair_rewards( cost, self );
+
+            if ( all_chunks_intact( self, self.barrier_chunks ) )
+            {
+                self notify( "all_boards_repaired" );
+                return;
+            }
+
+            if ( no_valid_repairable_boards( self, self.barrier_chunks ) )
+            {
+                self notify( "no valid boards" );
+                return;
+            }
+        }
     }
 }

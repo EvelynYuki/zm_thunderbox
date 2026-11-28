@@ -15,7 +15,7 @@ clipmap,maps/mp/zm_thunderbox.d3dbsp
 stringtable,zm/zm_weapons.csv
 stringtable,zm/include_fx.csv
 stringtable,zm/include_powerups.csv
-//rawfile,vision/zm_thunderbox.vision
+rawfile,vision/zm_thunderbox.vision
 
 footsteptabledef,default_1st_person
 footsteptabledef,default_3rd_person

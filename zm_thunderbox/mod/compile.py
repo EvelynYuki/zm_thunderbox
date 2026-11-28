@@ -7,6 +7,14 @@ CWD = os.path.dirname(os.path.abspath(__file__))
 LOCALAPPDATA = os.environ.get("LOCALAPPDATA") or ""
 PLUTO_MODS_DIR = os.path.join(LOCALAPPDATA, "Plutonium-oldstable", "storage", "t6", "mods")
 
+# UI scripts the mod changes: copy a file from dev-resources/t6-lua-scripts/ZM into ui/ or ui_mp/ here, at the same
+# path (ui_mp/t6/zombie/selectmapzombie.lua, ...), edit it, and it goes into mod.iwd at that path
+LUA_FOLDERS = ["ui", "ui_mp"]
+
+# what oat_mod/build.py makes: mod.ff and the sound banks go beside mod.iwd, and its own mod.iwd (the
+# Scavenger's images and the load screen) is merged into ours, since a mod has one of each
+OAT_OUT = os.path.join(CWD, "..", "oat_mod", "zone_out", "mod")
+
 IWD_FILES = [
     "maps\\mp\\zm_thunderbox.gsc",
     "clientscripts\\mp\\zm_thunderbox.csc",
@@ -44,6 +52,30 @@ def create_mod_iwd():
             zf.write(source_path, arcname=rel_path)
             print(f"Added \"{rel_path}\"")
 
+        written = {name.replace("\\", "/").lower() for name in zf.namelist()}
+        for folder in LUA_FOLDERS:
+            for dirpath, _, files in os.walk(os.path.join(CWD, folder)):
+                for name in files:
+                    if not name.lower().endswith(".lua"):
+                        continue
+                    rel_path = os.path.relpath(os.path.join(dirpath, name), CWD)
+                    zf.write(os.path.join(dirpath, name), arcname=rel_path)
+                    written.add(rel_path.replace("\\", "/").lower())
+                    print(f"Added \"{rel_path}\"")
+
+        oat_iwd = os.path.join(OAT_OUT, "mod.iwd")
+        if os.path.exists(oat_iwd):
+            with zipfile.ZipFile(oat_iwd) as oat:
+                merged = 0
+                for entry in oat.infolist():
+                    if entry.filename.replace("\\", "/").lower() in written or entry.is_dir():
+                        continue
+                    zf.writestr(entry, oat.read(entry))
+                    merged += 1
+            print(f"Merged {merged} files from oat_mod's mod.iwd")
+        else:
+            print(f"Warning: oat_mod's mod.iwd not found, run oat_mod/build.py: \"{oat_iwd}\"")
+
     print("Created mod.iwd")
 
 def copy_to_pluto():
@@ -56,6 +88,18 @@ def copy_to_pluto():
 
     for name in ("mod.iwd", "mod.json"):
         shutil.copyfile(os.path.join(CWD, name), os.path.join(pluto_mod_folder, name))
+
+    # launch configs: "exec zm_thunderbox" starts Classic with the map's own start location set
+    for name in sorted(os.listdir(CWD)):
+        if name.endswith(".cfg"):
+            shutil.copyfile(os.path.join(CWD, name), os.path.join(pluto_mod_folder, name))
+            print(f"Copied \"{name}\"")
+
+    if os.path.isdir(OAT_OUT):
+        for name in sorted(os.listdir(OAT_OUT)):
+            if name == "mod.ff" or name.endswith((".sabl", ".sabs")):
+                shutil.copyfile(os.path.join(OAT_OUT, name), os.path.join(pluto_mod_folder, name))
+                print(f"Copied \"{name}\"")
 
 def main():
     print("")
