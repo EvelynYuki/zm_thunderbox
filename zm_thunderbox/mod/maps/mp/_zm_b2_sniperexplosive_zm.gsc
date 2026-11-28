@@ -85,7 +85,7 @@ b2_scavenger_bolt_mist()
 
     if ( isdefined( self ) )
     {
-        self delete();
+        self dodamage( self.health + 1, self.origin );
     }
 }
 
